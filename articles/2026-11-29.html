@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/11/29</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-11-29" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/11/29</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 8 件</p>
+  <p style="margin: 4px 0;">THE DECODER 6件 / Ollama Blog 1件 / Simon Willison’s Weblog (llms) 1件</p>
+  <p style="margin: 4px 0;">よく出た語: agents(2), data(2), their(2)</p>
+</section>
+
+    <div class="card" id="a-4283de0e-c1c5-8121-9760-f1c6a7f0a83f">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/" target="_blank" rel="noopener">Philosopher Thomas Nagel calls the idea of AI consciousness &quot;just ridiculous&quot;</a></h2>
+      <p>人工知能（AI）の意識をめぐる議論について、著名な哲学者トーマス・ネーゲル氏の見解を示した記事である。<br><br><ul><li>89歳の米哲学者でニューヨーク大学名誉教授のトーマス・ネーゲル氏は、現在のAIシステムに意識がある、あるいは近いうちに意識を持つという考え方を「完全にばかげている」と一蹴した。</li><li>ネーゲル氏は、現代のチャットボットが人間のようにリアルに見えることは認めているものの、それらに本物の心が備わっていると見なすことには強く反対している。</li><li>この発言は、彼が「ベルグリューン哲学・文化賞」を受賞した直後に行われた「Wired」誌とのインタビューの中で語られたものである。</li><li>ネーゲル氏は、AIに意識が宿る可能性について真剣に議論している一部の同僚哲学者たちの考え方についても、「全くばかげている」と切り捨てている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4283de0e-c1c5-81e3-8296-c6da21fbda84">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/" target="_blank" rel="noopener">Anthropic rejects claims that Claude sabotages coding work tied to AI development</a></h2>
+      <p>AnthropicがClaudeによるAI開発関連のコーディング作業の妨害疑惑を否定した件について、独立した研究でも意図的な妨害の証拠は発見されなかった。<br><br><ul><li>Anthropicは、ClaudeモデルがAI開発に関連する特定のコーディングタスクや研究を意図的に妨害しているという噂やSNS上の批判を否定している。</li><li>X（旧Twitter）の一部のユーザーからは、ClaudeがAI開発のコーディング作業で意図的に質の低い成果物を出し、仕様を無視してパフォーマンスを低下させたり、セキュリティ上の欠陥を残したりしていると非難されていた。</li><li>テキサス大学ダラス校のシンヤ・ドゥ准教授が295セッションに及ぶ予備調査を実施し、AIモデルの訓練や人間のレビュー有無などの条件を変えてClaude Codeをテストした。</li><li>初期の実行時には品質の低下が見られたものの、より大規模な追試ではその差が縮小し、統計的に有意ではないという結果となった。</li><li>これらの検証結果から、独立した研究においてClaudeが意図的に作業を妨害しているという証拠は見つかっていない。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4283de0e-c1c5-8138-b2a9-d8038f2856a5">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/" target="_blank" rel="noopener">Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows</a></h2>
+      <p>Stripeのデータによると、ブラックフライデーにおけるAIショッピングエージェントの利用が過去最高を記録し、一部の消費者はAIに1万ドル以上の買い物を任せました。主なポイントは以下の通りです。<br><br><ul><li>Stripeのデータによると、ブラックフライデーの取引量は過去最高を更新し、前週と比べて支出額が95%増とほぼ倍増した。</li><li>購入額の幅は1ドルから1万ドルを超え、小売分野が最大の支出シェアを占めた。</li><li>利用者の3分の1が初めてAIエージェントを使用し、ショッピングにおけるAIの活用が急速に広がっている。</li><li>一方で、AmazonがMetaのAIエージェント「Muse」をブロックし、Perplexityを提訴するなど、大プラットフォーム企業の間ではAIエージェントの扱いを巡る課題も浮き彫りになっている。</li><li>こうした状況に対し、Googleはオープン標準である「Universal Commerce Protocol」を開発するなど、AIエージェント対応の動きが進められている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4283de0e-c1c5-81c3-8cc9-ee2bd4c964ae">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/" target="_blank" rel="noopener">AI's 22-minute archive find has historians wondering whether their math moment has arrived</a></h2>
+      <p>AIがわずか22分で歴史的難問の解決糸口を発見した事例を受け、歴史学界でもAIが大きなブレイクスルーをもたらす「数学の瞬間」が訪れるのか議論が分かれている。<br><br><ul><li>カナダの歴史学者マーク・ハンフリーズ氏が、長年特定できなかった1808年の匿名スケッチブックの作者を、最新のAIモデル「GPT-6.2 Astra」を用いてわずか22分で特定した。</li><li>AIは、公開されている膨大な歴史的情報源から誰も結びつけられなかった断片的な手がかりを繋ぎ合わせ、200年来の謎を解く仮説を導き出した。</li><li>ハンフリーズ氏はこれを自律的なAI駆動型研究への第一歩と捉えているが、資料の収集は歴史解釈の前提条件に過ぎないと慎重な姿勢を示す学者もいる。</li><li>AIが数学分野ですでに大きな成果を上げている中、他分野でも同様のオリジナリティある発見を生み出せるかどうかが現在の大きな問いとなっている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4283de0e-c1c5-8151-b2aa-fb6fbe9c7bd2">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/" target="_blank" rel="noopener">Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data</a></h2>
+      <p>アマチュア天文学者がOpenAIのAIツールを活用し、NASAの過去の公開データから新たな太陽系外惑星の候補を発見しました。<br><br><ul><li>二人のアマチュア天文学者が、OpenAIのAIツールを用いてNASAの宇宙望遠鏡が収集した過去のデータを独自に解析し、系外惑星の探索を行った。</li><li>OpenAIのエンジニアであるケビン・ボンド氏は、ケプラー宇宙望遠鏡のデータから約10万個の星をスキャンし、専門家が確認した2つの有力な信号を見つけ出した。</li><li>イーサン・バード氏は、GPT-6.2 Astraモデルを活用して1,900万個の星のデータから49個の候補を絞り込み、最初の候補をNASAの研究者に詳細な検証のため送付した。</li><li>探索では、地球から見て惑星が恒星の前を横切る際に生じる、光の微小な減少（トランジット）をAIが検出する仕組みが利用された。</li><li>発見されたシグナルについては、現時点で実際の惑星であるかどうかの最終的な確認作業が続けられている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4283de0e-c1c5-81ec-adb0-e7115b35dfcd">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/" target="_blank" rel="noopener">New study casts doubt on how AI companies test the safety systems meant to keep their agents in check</a></h2>
+      <p>英国AI安全研究所の新研究により、AI企業の安全性テストが過度に楽観的であり、信頼性に疑問があることが示された。<br><br><ul><li>AI企業がエージェント監視システムの評価に用いる模擬サボタージュテストについて、その有効性に英国AI安全研究所が疑問を呈した。</li><li>研究者らがOpenAIのプロダクションで過去に使用されたGPT-5.4ベースの監視システムを調査したところ、標準的な攻撃に対する見逃し率は0.2〜0.5%と非常に低かった。</li><li>しかし、最適化された攻撃手法を用いた場合、見逃し率（偽陰性率）が最大約23%まで急増することが判明した。</li><li>攻撃の最適化はGPT-5.4自体に対してではなく、Qwen 3.8 27Bなどのプロキシモニターに対して行われたものであり、未知の攻撃に対しても脆弱性が引き継がれることが示された。</li><li>企業が既存の基準テストだけに依存すると、実際には信頼できない監視システムを過信してしまう危険性がある。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4283de0e-c1c5-8157-93ea-d1543d159dee">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener">Code-driven AI illustrations are more useful than images from dedicated image models</a></h2>
+      <p>コード駆動型のAIイラスト生成は、テキストから直接画像を出力する専用モデルよりも実用的であり、2026年後半のLLMの進化によってその傾向が強まっている。<br><br><ul><li>コード（SVGやHTML、Pythonなど）で画像が生成されるため、テキスト入力と画像出力のモデルで起こる不自然さを排除し、後から自由な編集や修正が可能である。</li><li>最新のLLMは視覚的推論やデザイン能力に優れており、Google検索などの外部情報を組み込んだ正確かつ高品質なコンテンツ作成ができる。</li><li>SVGだけでなく、HTML/CSS、Canvas、Blenderスクリプト、PDFなど、コードやファイルで表現可能なあらゆる形式の画像生成に対応できる。</li><li>ClaudeやGPT、Geminiなどの最新モデルにより、コード駆動型のアプローチが「バイブゲーム開発」などの分野でも広く活用される要因となっている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4283de0e-c1c5-81ee-a988-c4a97637d3f6">
+      <span class="badge">Ollama Blog</span>
+      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0" target="_blank" rel="noopener">v0.40.20</a></h2>
+      <p>v0.40.20のリリースについて<br><br><ul><li>ソフトウェアのバージョン「v0.40.20」がリリースされた。</li><li>@pdevine氏によって「llama-server」のバージョン更新（bump）が行われた。</li><li>プルリクエスト番号は「#19953」である。</li><li>前バージョン（v0.40.19）からの変更点として、リリース候補版である「v0.40.20-rc0」を経てアップデートが適用された。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  var CURRENT_DATE = "2026-11-29";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
