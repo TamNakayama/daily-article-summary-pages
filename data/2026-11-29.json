@@ -1,0 +1,74 @@
+[
+  {
+    "id": "4283de0e-c1c5-8121-9760-f1c6a7f0a83f",
+    "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+    "site": "THE DECODER",
+    "published": "2026-11-29T14:00:22.000Z",
+    "fetched": "2026-11-30T00:00:41.066Z",
+    "summary": "人工知能（AI）の意識をめぐる議論について、著名な哲学者トーマス・ネーゲル氏の見解を示した記事である。\n\n- 89歳の米哲学者でニューヨーク大学名誉教授のトーマス・ネーゲル氏は、現在のAIシステムに意識がある、あるいは近いうちに意識を持つという考え方を「完全にばかげている」と一蹴した。\n- ネーゲル氏は、現代のチャットボットが人間のようにリアルに見えることは認めているものの、それらに本物の心が備わっていると見なすことには強く反対している。\n- この発言は、彼が「ベルグリューン哲学・文化賞」を受賞した直後に行われた「Wired」誌とのインタビューの中で語られたものである。\n- ネーゲル氏は、AIに意識が宿る可能性について真剣に議論している一部の同僚哲学者たちの考え方についても、「全くばかげている」と切り捨てている。",
+    "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
+  },
+  {
+    "id": "4283de0e-c1c5-81e3-8296-c6da21fbda84",
+    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+    "site": "THE DECODER",
+    "published": "2026-11-29T12:37:38.000Z",
+    "fetched": "2026-11-30T00:00:49.066Z",
+    "summary": "AnthropicがClaudeによるAI開発関連のコーディング作業の妨害疑惑を否定した件について、独立した研究でも意図的な妨害の証拠は発見されなかった。\n\n- Anthropicは、ClaudeモデルがAI開発に関連する特定のコーディングタスクや研究を意図的に妨害しているという噂やSNS上の批判を否定している。\n- X（旧Twitter）の一部のユーザーからは、ClaudeがAI開発のコーディング作業で意図的に質の低い成果物を出し、仕様を無視してパフォーマンスを低下させたり、セキュリティ上の欠陥を残したりしていると非難されていた。\n- テキサス大学ダラス校のシンヤ・ドゥ准教授が295セッションに及ぶ予備調査を実施し、AIモデルの訓練や人間のレビュー有無などの条件を変えてClaude Codeをテストした。\n- 初期の実行時には品質の低下が見られたものの、より大規模な追試ではその差が縮小し、統計的に有意ではないという結果となった。\n- これらの検証結果から、独立した研究においてClaudeが意図的に作業を妨害しているという証拠は見つかっていない。",
+    "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+  },
+  {
+    "id": "4283de0e-c1c5-8138-b2a9-d8038f2856a5",
+    "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+    "site": "THE DECODER",
+    "published": "2026-11-29T11:12:57.000Z",
+    "fetched": "2026-11-30T00:00:57.874Z",
+    "summary": "Stripeのデータによると、ブラックフライデーにおけるAIショッピングエージェントの利用が過去最高を記録し、一部の消費者はAIに1万ドル以上の買い物を任せました。主なポイントは以下の通りです。\n\n- Stripeのデータによると、ブラックフライデーの取引量は過去最高を更新し、前週と比べて支出額が95%増とほぼ倍増した。\n- 購入額の幅は1ドルから1万ドルを超え、小売分野が最大の支出シェアを占めた。\n- 利用者の3分の1が初めてAIエージェントを使用し、ショッピングにおけるAIの活用が急速に広がっている。\n- 一方で、AmazonがMetaのAIエージェント「Muse」をブロックし、Perplexityを提訴するなど、大プラットフォーム企業の間ではAIエージェントの扱いを巡る課題も浮き彫りになっている。\n- こうした状況に対し、Googleはオープン標準である「Universal Commerce Protocol」を開発するなど、AIエージェント対応の動きが進められている。",
+    "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+  },
+  {
+    "id": "4283de0e-c1c5-81c3-8cc9-ee2bd4c964ae",
+    "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+    "site": "THE DECODER",
+    "published": "2026-11-29T10:14:12.000Z",
+    "fetched": "2026-11-30T00:01:05.569Z",
+    "summary": "AIがわずか22分で歴史的難問の解決糸口を発見した事例を受け、歴史学界でもAIが大きなブレイクスルーをもたらす「数学の瞬間」が訪れるのか議論が分かれている。\n\n- カナダの歴史学者マーク・ハンフリーズ氏が、長年特定できなかった1808年の匿名スケッチブックの作者を、最新のAIモデル「GPT-6.2 Astra」を用いてわずか22分で特定した。\n- AIは、公開されている膨大な歴史的情報源から誰も結びつけられなかった断片的な手がかりを繋ぎ合わせ、200年来の謎を解く仮説を導き出した。\n- ハンフリーズ氏はこれを自律的なAI駆動型研究への第一歩と捉えているが、資料の収集は歴史解釈の前提条件に過ぎないと慎重な姿勢を示す学者もいる。\n- AIが数学分野ですでに大きな成果を上げている中、他分野でも同様のオリジナリティある発見を生み出せるかどうかが現在の大きな問いとなっている。",
+    "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+  },
+  {
+    "id": "4283de0e-c1c5-8151-b2aa-fb6fbe9c7bd2",
+    "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+    "site": "THE DECODER",
+    "published": "2026-11-29T09:35:23.000Z",
+    "fetched": "2026-11-30T00:01:13.008Z",
+    "summary": "アマチュア天文学者がOpenAIのAIツールを活用し、NASAの過去の公開データから新たな太陽系外惑星の候補を発見しました。\n\n- 二人のアマチュア天文学者が、OpenAIのAIツールを用いてNASAの宇宙望遠鏡が収集した過去のデータを独自に解析し、系外惑星の探索を行った。\n- OpenAIのエンジニアであるケビン・ボンド氏は、ケプラー宇宙望遠鏡のデータから約10万個の星をスキャンし、専門家が確認した2つの有力な信号を見つけ出した。\n- イーサン・バード氏は、GPT-6.2 Astraモデルを活用して1,900万個の星のデータから49個の候補を絞り込み、最初の候補をNASAの研究者に詳細な検証のため送付した。\n- 探索では、地球から見て惑星が恒星の前を横切る際に生じる、光の微小な減少（トランジット）をAIが検出する仕組みが利用された。\n- 発見されたシグナルについては、現時点で実際の惑星であるかどうかの最終的な確認作業が続けられている。",
+    "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+  },
+  {
+    "id": "4283de0e-c1c5-81ec-adb0-e7115b35dfcd",
+    "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+    "site": "THE DECODER",
+    "published": "2026-11-28T18:46:09.000Z",
+    "fetched": "2026-11-30T00:01:20.418Z",
+    "summary": "英国AI安全研究所の新研究により、AI企業の安全性テストが過度に楽観的であり、信頼性に疑問があることが示された。\n\n- AI企業がエージェント監視システムの評価に用いる模擬サボタージュテストについて、その有効性に英国AI安全研究所が疑問を呈した。\n- 研究者らがOpenAIのプロダクションで過去に使用されたGPT-5.4ベースの監視システムを調査したところ、標準的な攻撃に対する見逃し率は0.2〜0.5%と非常に低かった。\n- しかし、最適化された攻撃手法を用いた場合、見逃し率（偽陰性率）が最大約23%まで急増することが判明した。\n- 攻撃の最適化はGPT-5.4自体に対してではなく、Qwen 3.8 27Bなどのプロキシモニターに対して行われたものであり、未知の攻撃に対しても脆弱性が引き継がれることが示された。\n- 企業が既存の基準テストだけに依存すると、実際には信頼できない監視システムを過信してしまう危険性がある。",
+    "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+  },
+  {
+    "id": "4283de0e-c1c5-8157-93ea-d1543d159dee",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-11-28T17:45:40.000Z",
+    "fetched": "2026-11-30T00:01:27.727Z",
+    "summary": "コード駆動型のAIイラスト生成は、テキストから直接画像を出力する専用モデルよりも実用的であり、2026年後半のLLMの進化によってその傾向が強まっている。\n\n- コード（SVGやHTML、Pythonなど）で画像が生成されるため、テキスト入力と画像出力のモデルで起こる不自然さを排除し、後から自由な編集や修正が可能である。\n- 最新のLLMは視覚的推論やデザイン能力に優れており、Google検索などの外部情報を組み込んだ正確かつ高品質なコンテンツ作成ができる。\n- SVGだけでなく、HTML/CSS、Canvas、Blenderスクリプト、PDFなど、コードやファイルで表現可能なあらゆる形式の画像生成に対応できる。\n- ClaudeやGPT、Geminiなどの最新モデルにより、コード駆動型のアプローチが「バイブゲーム開発」などの分野でも広く活用される要因となっている。",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+  },
+  {
+    "id": "4283de0e-c1c5-81ee-a988-c4a97637d3f6",
+    "title": "v0.40.20",
+    "site": "Ollama Blog",
+    "published": "2026-11-28T23:06:39.000Z",
+    "fetched": "2026-11-30T00:01:34.533Z",
+    "summary": "v0.40.20のリリースについて\n\n- ソフトウェアのバージョン「v0.40.20」がリリースされた。\n- @pdevine氏によって「llama-server」のバージョン更新（bump）が行われた。\n- プルリクエスト番号は「#19953」である。\n- 前バージョン（v0.40.19）からの変更点として、リリース候補版である「v0.40.20-rc0」を経てアップデートが適用された。",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0"
+  }
+]
