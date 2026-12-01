@@ -1,0 +1,65 @@
+[
+  {
+    "id": "4293de0e-c1c5-814a-8761-d0243be5483e",
+    "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+    "site": "THE DECODER",
+    "published": "2026-11-30T14:55:18.000Z",
+    "fetched": "2026-12-01T00:00:39.530Z",
+    "summary": "Anthropicがフロンティアモデルのリリースを一時停止し、安全対策に100名以上のスタッフを再配置\n\n- Anthropicは、AIの悪用防止やモデル重みのセキュリティ強化のため、次世代AIの事前学習を少なくとも6週間延期し、状況次第では期間の延長も検討している。\n- 制御不能な再帰的自己改善を防ぐため、厳重に隔離された計算クラスターの構築や、新しいフロンティアモデルの14日間保留ルール（自己の次世代研究への使用禁止）を導入する。\n- ダリオ・アモデイCEOは、AI開発企業を対象とした拘束力のある法制化を求めており、エッセイ「We Must Pace the Frontier, Part 2」でその方針を示している。\n- 提案された5つのガイドラインには、安全性に関する政府のテストおよび公開停止権限、銀行規制を手本とした独立系監査人、法的義務に基づく開発一時停止などが含まれる。",
+    "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
+  },
+  {
+    "id": "4293de0e-c1c5-8162-a6e9-e250ef6346fa",
+    "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+    "site": "THE DECODER",
+    "published": "2026-11-30T14:23:14.000Z",
+    "fetched": "2026-12-01T00:00:47.404Z",
+    "summary": "AIチェイサーの誤判定によってAI使用の疑いをかけられた作家シムバラシェ・クンディゼザ氏について、ケイン賞委員会が初期ドラフトやメール、インタビューなどの証拠を調査し、無実を証明して疑いを晴らした。\n\n- ジンバブエの作家シムバラシェ・クンディゼザ氏の短編小説「The Blue Fighter」がケイン賞を受賞した直後、米誌『The Atlantic』の報道でAI検出ツール「Pangram」がテキストのほぼ全体をAI生成と判定し、AI使用の疑いがかけられた。\n- ケイン賞委員会は調査において信頼性の低いAI検出器の使用を意図的に避け、初期ドラフトのメタデータやタイムスタンプ、メールのやり取り、編集者へのインタビューなどを詳細に検証して無実を証明した。\n- クンディゼザ氏は、自身の使用ツールはWordのスペルチェッカーのみであると主張し、不正確なAI検出器が作家側に無実の証明を強制する逆転現象を強く批判している。\n- 同氏は、文学機関に対して遡及的な処罰や不当なスタイルの批判を行う前に、どの執筆ツールの使用が許可されるのかについて明確な事前ルールを策定するよう求めている。",
+    "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/"
+  },
+  {
+    "id": "4293de0e-c1c5-81ab-8f89-edaaa40a4082",
+    "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+    "site": "THE DECODER",
+    "published": "2026-11-30T13:57:13.000Z",
+    "fetched": "2026-12-01T00:00:54.728Z",
+    "summary": "AmazonがAIによる文書作成の自動化を見据え、12月から独自のAIオフィスツールを順次展開する\n\n- AWSは文書・表計算・プレゼン作成を支援するAIツール「AWS Quick」を拡充し、独自のカーソルでファイル内を直接編集するAIエージェント機能を導入する\n- 「Quick Docs」のプレビュー版が12月に公開され、続いて表計算とプレゼン用ツールが2027年1月にリリース予定で、WordやExcel、PowerPointのインポート・exportにも対応する\n- 既存の月額20ドルおよび40ドルのプランに含まれ、7つの業界特化型エージェントや音声モード、コードエージェント「Kiro」との連携も追加される\n- 本ツールはMicrosoft 365やGoogle Workspaceの完全な代替ではなく、Microsoft CopilotやOpenAI、Anthropicのツールと同様に、AIエージェントが大部分の文書作成や管理を担う未来を見据えている",
+    "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/"
+  },
+  {
+    "id": "4293de0e-c1c5-8107-9e78-e5ff1bccc5ed",
+    "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+    "site": "THE DECODER",
+    "published": "2026-11-30T13:56:35.000Z",
+    "fetched": "2026-12-01T00:01:02.603Z",
+    "summary": "Amazonが自社製AIチップ「Trainium」を外部データセンター向けに直接販売する計画や、競合対抗に向けた取り組みについて解説しています。要約は以下の通りです。\n\nAmazonは、Nvidia、AMD、Googleに対抗するため、自社製AIチップ「Trainium」を2027年後半から外部データセンターへ直接販売する計画を進めています。これまで同社はAWSデータセンター経由でのチップレンタルのみを提供していましたが、今後は他社への直接供給に踏み切ります。\nアンディ・ジャシーCEOによると、Amazonがこれまで自社およびAWS向けにチップを直接販売していれば、その事業規模は500億ドルに達していたとされており、現在の急成長を踏まえると2027年末には100億ドル規模に倍増する可能性があるとBloombergは報じています。\nNvidiaのCUDAプラットフォームに対抗するため、AIコーディングエージェントを活用してハードウェアを精密制御するモードと、PyTorchコードをTrainium用に自動翻訳するモードという2つの新しい制御ツールを開発しました。\nさらに、AI関連の技術力強化としてスタートアップ「Decart AI」の技術とチームを75億ドルで買収し、Pinterest、Uber、Nasdaqなどの顧客を獲得しています。\n一方で、チップ製造を担当するTSMCの供給能力が依然として大きなハードルになっており、詳細についてはAWSのre:Inventカンファレンスで発表される見込みです。",
+    "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
+  },
+  {
+    "id": "4293de0e-c1c5-8103-b99b-c9bc433117b0",
+    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-11-29T23:58:09.000Z",
+    "fetched": "2026-12-01T00:01:10.199Z",
+    "summary": "Lenny's Podcast: コーディングは解決された——次は何をするのか？ - Simon Willison\n\n- サイモン・ウィリソン氏がLenny Rachitskyのポッドキャストに出演し、コーディングエージェントの普及によって過去1年間でソフトウェアエンジニアリングがどう変化したかを語った。\n- プログラミングにおいてコードをタイピングする作業は薄れつつあるが、何を作るべきかの判断、トレードオフの考慮、パフォーマンスやセキュリティの確保といったエンジニアの専門的スキルは依然として重要である。\n- AIエージェントには人間のような「主体性（エイジェンシー）」がないため、世界をどう変えたいか意志を持ち行動するのは人間固有の特性である。\n- 人間は適応能力に優れているため、AIの脅威に対しても社会全体で悪影響を相殺するよう反応できるという楽観的な見解を示している。\n- エピソード内では、AIブームやゲーム開発のアドバイスなど、多岐にわたる興味深いトピックが語られた。",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+  },
+  {
+    "id": "4293de0e-c1c5-8190-9551-ed5d47b2dad9",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "site": "Hugging Face Blog",
+    "published": "2026-11-30T13:56:10.000Z",
+    "fetched": "2026-12-01T00:01:17.428Z",
+    "summary": "AutoFA: ターゲットを絞ったAI改善へのアプローチ\n\n- AIモデルの評価において、単なる「スコア」はモデルが失敗したこと教えてくれても、なぜ失敗したのかその原因までは示してくれないという課題がある。\n- 「失敗モード（failure mode）」を明確に定義し、ベンチマークの傾向に過剰適応してしまうケースや、タスクに存在しない独自のルールを勝手に作り出してしまう挙動などを分析する。\n- 優れた失敗モードの定義には、互いを検証し合う2つの視点や、継続的に進化し続ける分類体系（タクソノミー）が必要となる。\n- AutoFAの評価を通じて、単なる数値的改善を超えたターゲットを絞ったAIの品質向上を目指す。\n- 共同作業や将来のロードマップを視野に入れたシステム設計により、AIモデル開発の効率化と改善を促進する。",
+    "url": "https://huggingface.co/blog/nvidia/autofa"
+  },
+  {
+    "id": "4293de0e-c1c5-81de-8486-c0bd5bcb187b",
+    "title": "Edge AI in wonderland",
+    "site": "Hugging Face Blog",
+    "published": "2026-11-30T11:16:32.000Z",
+    "fetched": "2026-12-01T00:01:24.756Z",
+    "summary": "Edge AIの進化とモバイルデバイスでの実用性\n\n- エッジAIは、インターネット接続がない環境でもデバイス単体で高度な処理を可能にし、いつでもどこでも知能を持ち歩くことを実現する。\n- シェンセンで開催された「Arm Create」では、Arm AI Portalを活用してArmベースのデバイス向けに最適化されたAIモデルの進歩が紹介された。\n- vivo X300 Androidスマートフォン上で動作する「Qwen3-TTS 0.6B Base」モデルを使用し、自身の声で自然な中国語のプレゼンテーションを行うデモが実証された。\n- 「Qwen3-TTS 0.6B Custom Voice」や、わずか3100万パラメータの「Phonon-31M」など、小型かつ高性能な音声合成（TTS）モデルがオープンソースで登場している。\n- これらの先進的なAIモデルは、クラウドに依存せず、Arm CPUを搭載したエッジデバイス上でリアルタイムかつ完全にオンデバイスで実行できる。",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+  }
+]
