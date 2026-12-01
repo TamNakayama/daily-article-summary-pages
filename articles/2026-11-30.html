@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/11/30</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-11-30" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/11/30</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 7 件</p>
+  <p style="margin: 4px 0;">THE DECODER 4件 / Hugging Face Blog 2件 / Simon Willison’s Weblog (llms) 1件</p>
+  <p style="margin: 4px 0;">よく出た語: amazon(2)</p>
+</section>
+
+    <div class="card" id="a-4293de0e-c1c5-814a-8761-d0243be5483e">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/" target="_blank" rel="noopener">Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation</a></h2>
+      <p>Anthropicがフロンティアモデルのリリースを一時停止し、安全対策に100名以上のスタッフを再配置<br><br><ul><li>Anthropicは、AIの悪用防止やモデル重みのセキュリティ強化のため、次世代AIの事前学習を少なくとも6週間延期し、状況次第では期間の延長も検討している。</li><li>制御不能な再帰的自己改善を防ぐため、厳重に隔離された計算クラスターの構築や、新しいフロンティアモデルの14日間保留ルール（自己の次世代研究への使用禁止）を導入する。</li><li>ダリオ・アモデイCEOは、AI開発企業を対象とした拘束力のある法制化を求めており、エッセイ「We Must Pace the Frontier, Part 2」でその方針を示している。</li><li>提案された5つのガイドラインには、安全性に関する政府のテストおよび公開停止権限、銀行規制を手本とした独立系監査人、法的義務に基づく開発一時停止などが含まれる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4293de0e-c1c5-8162-a6e9-e250ef6346fa">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/" target="_blank" rel="noopener">Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong</a></h2>
+      <p>AIチェイサーの誤判定によってAI使用の疑いをかけられた作家シムバラシェ・クンディゼザ氏について、ケイン賞委員会が初期ドラフトやメール、インタビューなどの証拠を調査し、無実を証明して疑いを晴らした。<br><br><ul><li>ジンバブエの作家シムバラシェ・クンディゼザ氏の短編小説「The Blue Fighter」がケイン賞を受賞した直後、米誌『The Atlantic』の報道でAI検出ツール「Pangram」がテキストのほぼ全体をAI生成と判定し、AI使用の疑いがかけられた。</li><li>ケイン賞委員会は調査において信頼性の低いAI検出器の使用を意図的に避け、初期ドラフトのメタデータやタイムスタンプ、メールのやり取り、編集者へのインタビューなどを詳細に検証して無実を証明した。</li><li>クンディゼザ氏は、自身の使用ツールはWordのスペルチェッカーのみであると主張し、不正確なAI検出器が作家側に無実の証明を強制する逆転現象を強く批判している。</li><li>同氏は、文学機関に対して遡及的な処罰や不当なスタイルの批判を行う前に、どの執筆ツールの使用が許可されるのかについて明確な事前ルールを策定するよう求めている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4293de0e-c1c5-81ab-8f89-edaaa40a4082">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/" target="_blank" rel="noopener">Amazon starts rolling out AI office tools in December, betting AI will take over most document work</a></h2>
+      <p>AmazonがAIによる文書作成の自動化を見据え、12月から独自のAIオフィスツールを順次展開する<br><br><ul><li>AWSは文書・表計算・プレゼン作成を支援するAIツール「AWS Quick」を拡充し、独自のカーソルでファイル内を直接編集するAIエージェント機能を導入する</li><li>「Quick Docs」のプレビュー版が12月に公開され、続いて表計算とプレゼン用ツールが2027年1月にリリース予定で、WordやExcel、PowerPointのインポート・exportにも対応する</li><li>既存の月額20ドルおよび40ドルのプランに含まれ、7つの業界特化型エージェントや音声モード、コードエージェント「Kiro」との連携も追加される</li><li>本ツールはMicrosoft 365やGoogle Workspaceの完全な代替ではなく、Microsoft CopilotやOpenAI、Anthropicのツールと同様に、AIエージェントが大部分の文書作成や管理を担う未来を見据えている</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4293de0e-c1c5-8107-9e78-e5ff1bccc5ed">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/" target="_blank" rel="noopener">Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027</a></h2>
+      <p>Amazonが自社製AIチップ「Trainium」を外部データセンター向けに直接販売する計画や、競合対抗に向けた取り組みについて解説しています。要約は以下の通りです。<br><br>Amazonは、Nvidia、AMD、Googleに対抗するため、自社製AIチップ「Trainium」を2027年後半から外部データセンターへ直接販売する計画を進めています。これまで同社はAWSデータセンター経由でのチップレンタルのみを提供していましたが、今後は他社への直接供給に踏み切ります。<br>アンディ・ジャシーCEOによると、Amazonがこれまで自社およびAWS向けにチップを直接販売していれば、その事業規模は500億ドルに達していたとされており、現在の急成長を踏まえると2027年末には100億ドル規模に倍増する可能性があるとBloombergは報じています。<br>NvidiaのCUDAプラットフォームに対抗するため、AIコーディングエージェントを活用してハードウェアを精密制御するモードと、PyTorchコードをTrainium用に自動翻訳するモードという2つの新しい制御ツールを開発しました。<br>さらに、AI関連の技術力強化としてスタートアップ「Decart AI」の技術とチームを75億ドルで買収し、Pinterest、Uber、Nasdaqなどの顧客を獲得しています。<br>一方で、チップ製造を担当するTSMCの供給能力が依然として大きなハードルになっており、詳細についてはAWSのre:Inventカンファレンスで発表される見込みです。<br></p>
+    </div>
+
+    <div class="card" id="a-4293de0e-c1c5-8103-b99b-c9bc433117b0">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" target="_blank" rel="noopener">Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</a></h2>
+      <p>Lenny's Podcast: コーディングは解決された——次は何をするのか？ - Simon Willison<br><br><ul><li>サイモン・ウィリソン氏がLenny Rachitskyのポッドキャストに出演し、コーディングエージェントの普及によって過去1年間でソフトウェアエンジニアリングがどう変化したかを語った。</li><li>プログラミングにおいてコードをタイピングする作業は薄れつつあるが、何を作るべきかの判断、トレードオフの考慮、パフォーマンスやセキュリティの確保といったエンジニアの専門的スキルは依然として重要である。</li><li>AIエージェントには人間のような「主体性（エイジェンシー）」がないため、世界をどう変えたいか意志を持ち行動するのは人間固有の特性である。</li><li>人間は適応能力に優れているため、AIの脅威に対しても社会全体で悪影響を相殺するよう反応できるという楽観的な見解を示している。</li><li>エピソード内では、AIブームやゲーム開発のアドバイスなど、多岐にわたる興味深いトピックが語られた。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4293de0e-c1c5-8190-9551-ed5d47b2dad9">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/nvidia/autofa" target="_blank" rel="noopener">AutoFA: Towards Targeted AI Improvement</a></h2>
+      <p>AutoFA: ターゲットを絞ったAI改善へのアプローチ<br><br><ul><li>AIモデルの評価において、単なる「スコア」はモデルが失敗したこと教えてくれても、なぜ失敗したのかその原因までは示してくれないという課題がある。</li><li>「失敗モード（failure mode）」を明確に定義し、ベンチマークの傾向に過剰適応してしまうケースや、タスクに存在しない独自のルールを勝手に作り出してしまう挙動などを分析する。</li><li>優れた失敗モードの定義には、互いを検証し合う2つの視点や、継続的に進化し続ける分類体系（タクソノミー）が必要となる。</li><li>AutoFAの評価を通じて、単なる数値的改善を超えたターゲットを絞ったAIの品質向上を目指す。</li><li>共同作業や将来のロードマップを視野に入れたシステム設計により、AIモデル開発の効率化と改善を促進する。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4293de0e-c1c5-81de-8486-c0bd5bcb187b">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland" target="_blank" rel="noopener">Edge AI in wonderland</a></h2>
+      <p>Edge AIの進化とモバイルデバイスでの実用性<br><br><ul><li>エッジAIは、インターネット接続がない環境でもデバイス単体で高度な処理を可能にし、いつでもどこでも知能を持ち歩くことを実現する。</li><li>シェンセンで開催された「Arm Create」では、Arm AI Portalを活用してArmベースのデバイス向けに最適化されたAIモデルの進歩が紹介された。</li><li>vivo X300 Androidスマートフォン上で動作する「Qwen3-TTS 0.6B Base」モデルを使用し、自身の声で自然な中国語のプレゼンテーションを行うデモが実証された。</li><li>「Qwen3-TTS 0.6B Custom Voice」や、わずか3100万パラメータの「Phonon-31M」など、小型かつ高性能な音声合成（TTS）モデルがオープンソースで登場している。</li><li>これらの先進的なAIモデルは、クラウドに依存せず、Arm CPUを搭載したエッジデバイス上でリアルタイムかつ完全にオンデバイスで実行できる。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  var CURRENT_DATE = "2026-11-30";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
