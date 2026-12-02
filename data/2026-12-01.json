@@ -1,0 +1,56 @@
+[
+  {
+    "id": "42a3de0e-c1c5-810a-b063-fc03ba46aaec",
+    "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+    "site": "THE DECODER",
+    "published": "2026-12-01T13:29:36.000Z",
+    "fetched": "2026-12-02T00:00:41.218Z",
+    "summary": "OpenAIが巨額の損失と高すぎる企業評価額を背景に、200億ドルの資金調達に苦戦している\n\n- OpenAIは当初300億ドルの調達を目指していたが、需要の低迷により目標額を200億ドルに引き下げ、投資家の期限も延長している\n- 競合であるAnthropicが過去最大規模のIPOで1000億ドル以上を調達した一方、OpenAIは高すぎるバリュエーションや巨額の損失（135億ドル）に対する投資家の懸念に直面している\n- 財務面では、2025年に約130億ドルだった売上高を、2026年には350億ドル、2027年には1050億ドルへと急拡大させる予測を立てている\n- 第3四半期には年換算の売上ランレートが70%以上増加し、週間のアクティブユーザー数は12億人に達するなど、強固なユーザー基盤と事業成長を示している\n- 両社に出資する複数の投資家によると、株式報酬を含めたOpenAIの営業損失はAnthropicを大きく上回っており、これが資金調達における慎重な姿勢を招く一因となっている",
+    "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+  },
+  {
+    "id": "42a3de0e-c1c5-819f-8754-c1be457b8174",
+    "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+    "site": "THE DECODER",
+    "published": "2026-12-01T12:31:34.000Z",
+    "fetched": "2026-12-02T00:00:48.390Z",
+    "summary": "NvidiaとSpaceX、軌道上でAI処理を行う宇宙用システム「Kyber Galaxy」を発表\n\n- NvidiaとSpaceXは、72基のRubin GPUと36基のVera CPUを搭載した宇宙用AIシステム「Kyber Galaxy」を発表し、来年ソーラー搭載のSpaceX製衛星に搭載して打ち上げる予定である。\n- 本システムは、従来の標準的なサーバーラックと同等の計算密度を維持しながら、体積を3分の1にまで小型化しており、衛星データの軌道上処理や地球からのAI推論ワークロードを処理する。\n- 気候モニタリング、災害対応、地理空間研究などの用途が想定されているが、発表された機能の多くは現在も開発段階にある。\n- SpaceXの400億ドルの負債取引を支える融資団は、担保として利用されている高価なAIチップが宇宙空間へ打ち上げられることに対して懸念を示し、十分な担保保全策を求めている。",
+    "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/"
+  },
+  {
+    "id": "42a3de0e-c1c5-8129-9163-e626390493c6",
+    "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+    "site": "THE DECODER",
+    "published": "2026-12-01T12:28:12.000Z",
+    "fetched": "2026-12-02T00:00:55.551Z",
+    "summary": "OpenAIのコーディングエージェント「Codex」が、ブラウザおよびデスクトップの操作機能を獲得し、Webアプリの自律的な構築やテストが可能になりました。\n\n- Codexは「Codex Cloud」上でブラウザやデスクトップを制御できるようになり、PCを閉じてもOpenAIの仮想マシン（VM）上でタスクが継続実行される。\n- ユーザーはCodexの作業をリアルタイムで監視でき、プライベートプレビューリンクを通じたアプリの試用や、VMへの直接SSH接続が可能。\n- デモでは2D格闘ゲームの構築や、サポートチケットの再現手順をもとにしたブラウザ上でのバグ診断といったユースケースが示されている。\n- プラス、プロ、ビジネスの各プランの顧客は、Webまたはデスクトップアプリからリポジトリなしの標準環境を起動できるようになる。\n- 開発者向けイベント（DevDay）以降、GitLabやGitHub Enterprise Cloudへの対応、Tailscaleによる内部データベースアクセス、OIDC経由の短命認証情報なども拡充されている。",
+    "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/"
+  },
+  {
+    "id": "42a3de0e-c1c5-813e-96d5-ceaa0de57015",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "site": "Hugging Face Blog",
+    "published": "2026-11-30T22:15:02.000Z",
+    "fetched": "2026-12-02T00:01:02.686Z",
+    "summary": "Hugging Faceにおける2026年秋のオープンソースAI動向\n\n- オープンソースAIの発展ペースが加速しており、Qwen3.8-27Bが公開1ヶ月で1万3千以上の「いいね」を獲得するなど、過去最速の普及を記録した。\n- 中国の研究所（Qwen、Kimi、DeepSeekなど）が開発したモデルが、最も支持を集めるオープンモデルの大部分を占めている。\n- 現在、オープンモデルの性能はプロプライエタリ（独自）の最先端モデルにわずか数ヶ月遅れているのみでありながら、コストは約10分の1に抑えられている。\n- オープンソースエコシステムでは、モデルだけでなく、オープンデータセット、エージェントへの貢献、ライセンスの動向、サイバー分野、ロボット工学や科学分野へのフロンティア拡大など、多岐にわたる領域で成長が見られる。\n- 欧米のオープンフロンティアにおいても、2026年秋にはコミュニティで人気を集める多くのモデルが新たに発表された。",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+  },
+  {
+    "id": "42a3de0e-c1c5-817e-8576-ee4fb6887afe",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "site": "Hugging Face Blog",
+    "published": "2026-11-30T15:10:01.000Z",
+    "fetched": "2026-12-02T00:01:09.691Z",
+    "summary": "Granite Docling V2：エンドツーエンド文書変換のためのコンパクトな視覚言語モデル\n\n- IBMのDoclingチームは、文書を構造化データへ一括変換するコンパクトなオープンモデル「Granite Docling V2（500Mおよび2B）」を発表した。\n- 2Bモデルは10のベンチマークで最高精度を誇り、複雑な表や数式、高密度なページを高精度で読み取る。\n- 500MモデルはH100で秒間18.49ページを処理する高速性を持ち、大規模な文書コレクションの変換に最適化されている。\n- 両モデルともオープン形式「DocLang」を採用し、見出しや表、図などの要素や読順を維持したまま、MarkdownやJSONなどへ容易に変換できる。\n- モデルはApache 2.0ライセンスの下で公開されており、Hugging Face TransformersやvLLMで利用可能である。",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+  },
+  {
+    "id": "42a3de0e-c1c5-8103-96fd-e5ba635b47e9",
+    "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-11-30T17:00:00.000Z",
+    "fetched": "2026-12-02T00:01:16.797Z",
+    "summary": "NVIDIA Nemotron 3.5 Super VLを用いた特化型コンピュータ操作エージェントの事後学習\n\n- NVIDIA Nemotron 3.5 Super VLは、画面の視覚情報と指示を理解し、ブラウザベースのサポート業務などの操作を実行するマルチモーダルモデルである。\n- NeMo GymとNeMo RLを活用することで、業務ワークフローを検証可能な環境へと変換し、グループ相対ポリシー最適化を用いてモデルのトレーニングと評価を行う。\n- サポート業務用のデータセットを用いたトレーニングにより、20のテストタスクにおける成功率が従来の50%から85%へと大幅に向上した。\n- 元のモデルでは失敗していた優先度の設定ミスなどの課題を、カスタマイズされたモデルでは正確に処理できるようになり、タスクの完了精度が改善している。\n- チュートリアルやNeMo Gym、NeMo RLのリポジトリを通じて、ベースラインの構築からモデルのトレーニング、ロールアウトの検証までを実践的に学ぶことができる。",
+    "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/"
+  }
+]
