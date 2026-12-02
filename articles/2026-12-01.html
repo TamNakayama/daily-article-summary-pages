@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/01</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-01" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/01</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 6 件</p>
+  <p style="margin: 4px 0;">THE DECODER 3件 / Hugging Face Blog 2件 / NVIDIA Developer Blog 1件</p>
+  <p style="margin: 4px 0;">よく出た語: balk(2), nvidia(2)</p>
+</section>
+
+    <div class="card" id="a-42a3de0e-c1c5-810a-b063-fc03ba46aaec">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/" target="_blank" rel="noopener">OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss</a></h2>
+      <p>OpenAIが巨額の損失と高すぎる企業評価額を背景に、200億ドルの資金調達に苦戦している<br><br><ul><li>OpenAIは当初300億ドルの調達を目指していたが、需要の低迷により目標額を200億ドルに引き下げ、投資家の期限も延長している</li><li>競合であるAnthropicが過去最大規模のIPOで1000億ドル以上を調達した一方、OpenAIは高すぎるバリュエーションや巨額の損失（135億ドル）に対する投資家の懸念に直面している</li><li>財務面では、2025年に約130億ドルだった売上高を、2026年には350億ドル、2027年には1050億ドルへと急拡大させる予測を立てている</li><li>第3四半期には年換算の売上ランレートが70%以上増加し、週間のアクティブユーザー数は12億人に達するなど、強固なユーザー基盤と事業成長を示している</li><li>両社に出資する複数の投資家によると、株式報酬を含めたOpenAIの営業損失はAnthropicを大きく上回っており、これが資金調達における慎重な姿勢を招く一因となっている</li></ul></p>
+    </div>
+
+    <div class="card" id="a-42a3de0e-c1c5-819f-8754-c1be457b8174">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/" target="_blank" rel="noopener">Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral</a></h2>
+      <p>NvidiaとSpaceX、軌道上でAI処理を行う宇宙用システム「Kyber Galaxy」を発表<br><br><ul><li>NvidiaとSpaceXは、72基のRubin GPUと36基のVera CPUを搭載した宇宙用AIシステム「Kyber Galaxy」を発表し、来年ソーラー搭載のSpaceX製衛星に搭載して打ち上げる予定である。</li><li>本システムは、従来の標準的なサーバーラックと同等の計算密度を維持しながら、体積を3分の1にまで小型化しており、衛星データの軌道上処理や地球からのAI推論ワークロードを処理する。</li><li>気候モニタリング、災害対応、地理空間研究などの用途が想定されているが、発表された機能の多くは現在も開発段階にある。</li><li>SpaceXの400億ドルの負債取引を支える融資団は、担保として利用されている高価なAIチップが宇宙空間へ打ち上げられることに対して懸念を示し、十分な担保保全策を求めている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-42a3de0e-c1c5-8129-9163-e626390493c6">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/" target="_blank" rel="noopener">Codex gains browser and desktop control, letting it build and test web apps autonomously</a></h2>
+      <p>OpenAIのコーディングエージェント「Codex」が、ブラウザおよびデスクトップの操作機能を獲得し、Webアプリの自律的な構築やテストが可能になりました。<br><br><ul><li>Codexは「Codex Cloud」上でブラウザやデスクトップを制御できるようになり、PCを閉じてもOpenAIの仮想マシン（VM）上でタスクが継続実行される。</li><li>ユーザーはCodexの作業をリアルタイムで監視でき、プライベートプレビューリンクを通じたアプリの試用や、VMへの直接SSH接続が可能。</li><li>デモでは2D格闘ゲームの構築や、サポートチケットの再現手順をもとにしたブラウザ上でのバグ診断といったユースケースが示されている。</li><li>プラス、プロ、ビジネスの各プランの顧客は、Webまたはデスクトップアプリからリポジトリなしの標準環境を起動できるようになる。</li><li>開発者向けイベント（DevDay）以降、GitLabやGitHub Enterprise Cloudへの対応、Tailscaleによる内部データベースアクセス、OIDC経由の短命認証情報なども拡充されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-42a3de0e-c1c5-813e-96d5-ceaa0de57015">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026" target="_blank" rel="noopener">State of Open Source on Hugging Face: Fall 2026</a></h2>
+      <p>Hugging Faceにおける2026年秋のオープンソースAI動向<br><br><ul><li>オープンソースAIの発展ペースが加速しており、Qwen3.8-27Bが公開1ヶ月で1万3千以上の「いいね」を獲得するなど、過去最速の普及を記録した。</li><li>中国の研究所（Qwen、Kimi、DeepSeekなど）が開発したモデルが、最も支持を集めるオープンモデルの大部分を占めている。</li><li>現在、オープンモデルの性能はプロプライエタリ（独自）の最先端モデルにわずか数ヶ月遅れているのみでありながら、コストは約10分の1に抑えられている。</li><li>オープンソースエコシステムでは、モデルだけでなく、オープンデータセット、エージェントへの貢献、ライセンスの動向、サイバー分野、ロボット工学や科学分野へのフロンティア拡大など、多岐にわたる領域で成長が見られる。</li><li>欧米のオープンフロンティアにおいても、2026年秋にはコミュニティで人気を集める多くのモデルが新たに発表された。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-42a3de0e-c1c5-817e-8576-ee4fb6887afe">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models" target="_blank" rel="noopener">Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</a></h2>
+      <p>Granite Docling V2：エンドツーエンド文書変換のためのコンパクトな視覚言語モデル<br><br><ul><li>IBMのDoclingチームは、文書を構造化データへ一括変換するコンパクトなオープンモデル「Granite Docling V2（500Mおよび2B）」を発表した。</li><li>2Bモデルは10のベンチマークで最高精度を誇り、複雑な表や数式、高密度なページを高精度で読み取る。</li><li>500MモデルはH100で秒間18.49ページを処理する高速性を持ち、大規模な文書コレクションの変換に最適化されている。</li><li>両モデルともオープン形式「DocLang」を採用し、見出しや表、図などの要素や読順を維持したまま、MarkdownやJSONなどへ容易に変換できる。</li><li>モデルはApache 2.0ライセンスの下で公開されており、Hugging Face TransformersやvLLMで利用可能である。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-42a3de0e-c1c5-8103-96fd-e5ba635b47e9">
+      <span class="badge">NVIDIA Developer Blog</span>
+      <h2><a href="https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/" target="_blank" rel="noopener">Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents</a></h2>
+      <p>NVIDIA Nemotron 3.5 Super VLを用いた特化型コンピュータ操作エージェントの事後学習<br><br><ul><li>NVIDIA Nemotron 3.5 Super VLは、画面の視覚情報と指示を理解し、ブラウザベースのサポート業務などの操作を実行するマルチモーダルモデルである。</li><li>NeMo GymとNeMo RLを活用することで、業務ワークフローを検証可能な環境へと変換し、グループ相対ポリシー最適化を用いてモデルのトレーニングと評価を行う。</li><li>サポート業務用のデータセットを用いたトレーニングにより、20のテストタスクにおける成功率が従来の50%から85%へと大幅に向上した。</li><li>元のモデルでは失敗していた優先度の設定ミスなどの課題を、カスタマイズされたモデルでは正確に処理できるようになり、タスクの完了精度が改善している。</li><li>チュートリアルやNeMo Gym、NeMo RLのリポジトリを通じて、ベースラインの構築からモデルのトレーニング、ロールアウトの検証までを実践的に学ぶことができる。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  var CURRENT_DATE = "2026-12-01";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
