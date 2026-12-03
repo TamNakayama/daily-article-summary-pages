@@ -1,6 +1,6 @@
 {
   "month": "2026-08",
-  "generated_at": "2026-11-19T08:04:49Z",
+  "generated_at": "2026-12-03T08:52:48Z",
   "closed": true,
   "taxonomy_version": 1,
   "classifier": {
@@ -211,7 +211,7 @@
     {
       "id": "models",
       "count": 125,
-      "previous_count": 112
+      "previous_count": 111
     },
     {
       "id": "runtime",
@@ -238,7 +238,7 @@
     {
       "id": "models.new_release",
       "count": 59,
-      "previous_count": 48,
+      "previous_count": 47,
       "representative_ids": [
         "3bc3de0e-c1c5-8150-b547-c9f95b656037",
         "3b93de0e-c1c5-816f-8466-d3a204fe226e",
@@ -1105,7 +1105,7 @@
     ],
     "categories": {
       "models": [
-        112,
+        111,
         125
       ],
       "runtime": [
@@ -1127,7 +1127,7 @@
     },
     "subcategories": {
       "models.new_release": [
-        48,
+        47,
         59
       ],
       "models.open_weights": [
@@ -1329,11 +1329,11 @@
       {
         "site": "THE DECODER",
         "units": [
-          171,
+          170,
           206
         ],
         "collected": [
-          171,
+          170,
           206
         ]
       },
@@ -1388,17 +1388,17 @@
           2
         ],
         "collected": [
-          22,
+          18,
           29
         ]
       }
     ],
     "total_units": [
-      379,
+      378,
       450
     ],
     "total_collected": [
-      399,
+      394,
       477
     ],
     "days": {
@@ -1417,6 +1417,395 @@
       ],
       "missing": []
     }
+  },
+  "series": {
+    "months": [
+      "2026-07",
+      "2026-08"
+    ],
+    "models": [
+      {
+        "name": "Claude",
+        "org": "Anthropic",
+        "units": [
+          51,
+          44
+        ]
+      },
+      {
+        "name": "Qwen",
+        "org": "Alibaba",
+        "units": [
+          24,
+          58
+        ]
+      },
+      {
+        "name": "GPT",
+        "org": "OpenAI",
+        "units": [
+          41,
+          28
+        ]
+      },
+      {
+        "name": "DeepSeek",
+        "org": "DeepSeek",
+        "units": [
+          17,
+          28
+        ]
+      },
+      {
+        "name": "Kimi",
+        "org": "Moonshot AI",
+        "units": [
+          20,
+          16
+        ]
+      },
+      {
+        "name": "Gemini",
+        "org": "Google",
+        "units": [
+          11,
+          16
+        ]
+      },
+      {
+        "name": "GLM",
+        "org": "Zhipu AI",
+        "units": [
+          9,
+          13
+        ]
+      },
+      {
+        "name": "Llama",
+        "org": "Meta",
+        "units": [
+          6,
+          14
+        ]
+      },
+      {
+        "name": "Gemma",
+        "org": "Google",
+        "units": [
+          7,
+          8
+        ]
+      },
+      {
+        "name": "Muse",
+        "org": "Meta",
+        "units": [
+          4,
+          10
+        ]
+      },
+      {
+        "name": "Nemotron",
+        "org": "NVIDIA",
+        "units": [
+          5,
+          8
+        ]
+      },
+      {
+        "name": "MiniMax",
+        "org": "MiniMax",
+        "units": [
+          6,
+          4
+        ]
+      },
+      {
+        "name": "Mistral",
+        "org": "Mistral AI",
+        "units": [
+          9,
+          1
+        ]
+      },
+      {
+        "name": "Grok",
+        "org": "xAI",
+        "units": [
+          3,
+          3
+        ]
+      },
+      {
+        "name": "LFM",
+        "org": "Liquid AI",
+        "units": [
+          1,
+          4
+        ]
+      },
+      {
+        "name": "Inkling",
+        "org": "Thinking Machines",
+        "units": [
+          3,
+          1
+        ]
+      },
+      {
+        "name": "Suno",
+        "org": "Suno",
+        "units": [
+          0,
+          3
+        ]
+      },
+      {
+        "name": "Granite",
+        "org": "IBM",
+        "units": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "Lyria",
+        "org": "Google",
+        "units": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "Phi",
+        "org": "Microsoft",
+        "units": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "WeatherNext",
+        "org": "Google",
+        "units": [
+          0,
+          1
+        ]
+      }
+    ],
+    "others": [
+      {
+        "name": "Hugging Face",
+        "org": "Hugging Face",
+        "kind": "platform",
+        "units": [
+          37,
+          32
+        ]
+      },
+      {
+        "name": "ChatGPT",
+        "org": "OpenAI",
+        "kind": "product",
+        "units": [
+          16,
+          24
+        ]
+      },
+      {
+        "name": "GitHub",
+        "org": "GitHub",
+        "kind": "platform",
+        "units": [
+          10,
+          11
+        ]
+      },
+      {
+        "name": "DeepMind",
+        "org": "Google",
+        "kind": "platform",
+        "units": [
+          7,
+          12
+        ]
+      },
+      {
+        "name": "Codex",
+        "org": "OpenAI",
+        "kind": "product",
+        "units": [
+          10,
+          8
+        ]
+      },
+      {
+        "name": "Amazon",
+        "org": "AWS",
+        "kind": "platform",
+        "units": [
+          5,
+          10
+        ]
+      },
+      {
+        "name": "RTX",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          6,
+          9
+        ]
+      },
+      {
+        "name": "AMD",
+        "org": "AMD",
+        "kind": "platform",
+        "units": [
+          3,
+          7
+        ]
+      },
+      {
+        "name": "CUDA",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          5,
+          3
+        ]
+      },
+      {
+        "name": "Unsloth",
+        "org": "Unsloth",
+        "kind": "infra",
+        "units": [
+          3,
+          5
+        ]
+      },
+      {
+        "name": "Copilot",
+        "org": "Microsoft",
+        "kind": "product",
+        "units": [
+          5,
+          2
+        ]
+      },
+      {
+        "name": "AWS",
+        "org": "AWS",
+        "kind": "platform",
+        "units": [
+          4,
+          2
+        ]
+      },
+      {
+        "name": "DGX",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          1,
+          3
+        ]
+      },
+      {
+        "name": "Huawei",
+        "org": "Huawei",
+        "kind": "platform",
+        "units": [
+          2,
+          1
+        ]
+      },
+      {
+        "name": "TensorRT",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          0,
+          3
+        ]
+      },
+      {
+        "name": "NIM",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Cloudflare",
+        "org": "Cloudflare",
+        "kind": "platform",
+        "units": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "DSX",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "ElevenLabs",
+        "org": "ElevenLabs",
+        "kind": "product",
+        "units": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "MLX",
+        "org": "Apple",
+        "kind": "infra",
+        "units": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "Trainium",
+        "org": "AWS",
+        "kind": "infra",
+        "units": [
+          0,
+          1
+        ]
+      }
+    ],
+    "kinds": [
+      {
+        "id": "model",
+        "label": "モデル"
+      },
+      {
+        "id": "product",
+        "label": "製品・サービス"
+      },
+      {
+        "id": "infra",
+        "label": "基盤・ツール"
+      },
+      {
+        "id": "platform",
+        "label": "プラットフォーム・企業"
+      }
+    ],
+    "coverage": [
+      0.4444,
+      0.4556
+    ]
   },
   "terms": {
     "characteristic": [
@@ -1484,18 +1873,18 @@
       },
       {
         "term": "claude",
-        "previous_count": 30,
+        "previous_count": 29,
         "count": 22
-      },
-      {
-        "term": "anthropic",
-        "previous_count": 35,
-        "count": 30
       },
       {
         "term": "ceo",
         "previous_count": 8,
         "count": 2
+      },
+      {
+        "term": "anthropic",
+        "previous_count": 34,
+        "count": 30
       },
       {
         "term": "chinese",
