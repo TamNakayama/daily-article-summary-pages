@@ -1,6 +1,6 @@
 {
   "month": "2026-09",
-  "generated_at": "2026-11-19T07:31:22Z",
+  "generated_at": "2026-12-03T08:53:06Z",
   "closed": true,
   "taxonomy_version": 1,
   "classifier": {
@@ -211,7 +211,7 @@
     {
       "id": "models",
       "count": 124,
-      "previous_count": 126
+      "previous_count": 125
     },
     {
       "id": "runtime",
@@ -231,7 +231,7 @@
     {
       "id": "safety",
       "count": 115,
-      "previous_count": 80
+      "previous_count": 78
     }
   ],
   "subcategories": [
@@ -386,7 +386,7 @@
     {
       "id": "models.commercial",
       "count": 5,
-      "previous_count": 4,
+      "previous_count": 3,
       "representative_ids": [
         "3e43de0e-c1c5-8107-80c5-ea69e140fb47",
         "3e43de0e-c1c5-81d8-b9ec-d0b258098d02",
@@ -774,7 +774,7 @@
     {
       "id": "safety.misuse",
       "count": 17,
-      "previous_count": 16,
+      "previous_count": 15,
       "representative_ids": [
         "3e13de0e-c1c5-8184-85e0-dadfaff27bed",
         "3d93de0e-c1c5-8191-8315-ed4354883a81",
@@ -834,7 +834,7 @@
     {
       "id": "safety.research",
       "count": 28,
-      "previous_count": 11,
+      "previous_count": 10,
       "representative_ids": [
         "3d83de0e-c1c5-81be-abdb-c948cf7b5f9f",
         "3de3de0e-c1c5-814b-a0ae-f40a33a3c89f",
@@ -1018,7 +1018,7 @@
     {
       "id": "out_of_scope.datacenter",
       "count": 16,
-      "previous_count": 24,
+      "previous_count": 23,
       "representative_ids": [
         "3e03de0e-c1c5-8169-a175-cc4f653a51b1",
         "3e43de0e-c1c5-813d-92c6-d9a1036f4dfe",
@@ -1121,8 +1121,8 @@
     ],
     "categories": {
       "models": [
-        112,
-        126,
+        111,
+        125,
         124
       ],
       "runtime": [
@@ -1142,13 +1142,13 @@
       ],
       "safety": [
         80,
-        80,
+        78,
         115
       ]
     },
     "subcategories": {
       "models.new_release": [
-        48,
+        47,
         59,
         52
       ],
@@ -1169,7 +1169,7 @@
       ],
       "models.commercial": [
         5,
-        4,
+        3,
         5
       ],
       "models.benchmark": [
@@ -1244,7 +1244,7 @@
       ],
       "safety.misuse": [
         9,
-        16,
+        15,
         17
       ],
       "safety.reliability": [
@@ -1254,7 +1254,7 @@
       ],
       "safety.research": [
         4,
-        11,
+        10,
         28
       ],
       "safety.regulation": [
@@ -1284,7 +1284,7 @@
       ],
       "out_of_scope.datacenter": [
         17,
-        24,
+        23,
         16
       ],
       "out_of_scope.economy": [
@@ -1300,7 +1300,7 @@
     },
     "out_of_scope": [
       86,
-      110,
+      109,
       89
     ],
     "unclassified": [
@@ -1383,13 +1383,13 @@
       {
         "site": "THE DECODER",
         "units": [
-          171,
-          209,
+          170,
+          206,
           221
         ],
         "collected": [
-          171,
-          209,
+          170,
+          206,
           221
         ]
       },
@@ -1410,12 +1410,12 @@
         "site": "NVIDIA Developer Blog",
         "units": [
           20,
-          36,
+          35,
           42
         ],
         "collected": [
           20,
-          36,
+          35,
           42
         ]
       },
@@ -1453,20 +1453,20 @@
           4
         ],
         "collected": [
-          22,
-          33,
+          18,
+          29,
           30
         ]
       }
     ],
     "total_units": [
-      379,
-      454,
+      378,
+      450,
       476
     ],
     "total_collected": [
-      399,
-      485,
+      394,
+      477,
       502
     ],
     "days": {
@@ -1485,6 +1485,495 @@
       ],
       "missing": []
     }
+  },
+  "series": {
+    "months": [
+      "2026-07",
+      "2026-08",
+      "2026-09"
+    ],
+    "models": [
+      {
+        "name": "Claude",
+        "org": "Anthropic",
+        "units": [
+          51,
+          44,
+          56
+        ]
+      },
+      {
+        "name": "Qwen",
+        "org": "Alibaba",
+        "units": [
+          24,
+          58,
+          38
+        ]
+      },
+      {
+        "name": "GPT",
+        "org": "OpenAI",
+        "units": [
+          41,
+          28,
+          46
+        ]
+      },
+      {
+        "name": "DeepSeek",
+        "org": "DeepSeek",
+        "units": [
+          17,
+          28,
+          13
+        ]
+      },
+      {
+        "name": "Gemini",
+        "org": "Google",
+        "units": [
+          11,
+          16,
+          22
+        ]
+      },
+      {
+        "name": "Kimi",
+        "org": "Moonshot AI",
+        "units": [
+          20,
+          16,
+          2
+        ]
+      },
+      {
+        "name": "GLM",
+        "org": "Zhipu AI",
+        "units": [
+          9,
+          13,
+          9
+        ]
+      },
+      {
+        "name": "Llama",
+        "org": "Meta",
+        "units": [
+          6,
+          14,
+          8
+        ]
+      },
+      {
+        "name": "Muse",
+        "org": "Meta",
+        "units": [
+          4,
+          10,
+          13
+        ]
+      },
+      {
+        "name": "Nemotron",
+        "org": "NVIDIA",
+        "units": [
+          5,
+          8,
+          9
+        ]
+      },
+      {
+        "name": "Gemma",
+        "org": "Google",
+        "units": [
+          7,
+          8,
+          5
+        ]
+      },
+      {
+        "name": "Mistral",
+        "org": "Mistral AI",
+        "units": [
+          9,
+          1,
+          3
+        ]
+      },
+      {
+        "name": "Grok",
+        "org": "xAI",
+        "units": [
+          3,
+          3,
+          5
+        ]
+      },
+      {
+        "name": "Jev",
+        "org": "Jev",
+        "units": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "name": "MiniMax",
+        "org": "MiniMax",
+        "units": [
+          6,
+          4,
+          0
+        ]
+      },
+      {
+        "name": "LFM",
+        "org": "Liquid AI",
+        "units": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "name": "Suno",
+        "org": "Suno",
+        "units": [
+          0,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "Inkling",
+        "org": "Thinking Machines",
+        "units": [
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "Granite",
+        "org": "IBM",
+        "units": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "name": "Lyria",
+        "org": "Google",
+        "units": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "name": "WeatherNext",
+        "org": "Google",
+        "units": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "AlphaGenome",
+        "org": "Google",
+        "units": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "name": "MiniCPM",
+        "org": "面壁智能",
+        "units": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "name": "Phi",
+        "org": "Microsoft",
+        "units": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "Stable Diffusion",
+        "org": "Stability AI",
+        "units": [
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "others": [
+      {
+        "name": "Hugging Face",
+        "org": "Hugging Face",
+        "kind": "platform",
+        "units": [
+          37,
+          32,
+          30
+        ]
+      },
+      {
+        "name": "ChatGPT",
+        "org": "OpenAI",
+        "kind": "product",
+        "units": [
+          16,
+          24,
+          27
+        ]
+      },
+      {
+        "name": "Codex",
+        "org": "OpenAI",
+        "kind": "product",
+        "units": [
+          10,
+          8,
+          17
+        ]
+      },
+      {
+        "name": "DeepMind",
+        "org": "Google",
+        "kind": "platform",
+        "units": [
+          7,
+          12,
+          14
+        ]
+      },
+      {
+        "name": "GitHub",
+        "org": "GitHub",
+        "kind": "platform",
+        "units": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "name": "RTX",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          6,
+          9,
+          12
+        ]
+      },
+      {
+        "name": "Amazon",
+        "org": "AWS",
+        "kind": "platform",
+        "units": [
+          5,
+          10,
+          3
+        ]
+      },
+      {
+        "name": "CUDA",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          5,
+          3,
+          7
+        ]
+      },
+      {
+        "name": "AMD",
+        "org": "AMD",
+        "kind": "platform",
+        "units": [
+          3,
+          7,
+          4
+        ]
+      },
+      {
+        "name": "Copilot",
+        "org": "Microsoft",
+        "kind": "product",
+        "units": [
+          5,
+          2,
+          5
+        ]
+      },
+      {
+        "name": "AWS",
+        "org": "AWS",
+        "kind": "platform",
+        "units": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "name": "TensorRT",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          0,
+          3,
+          5
+        ]
+      },
+      {
+        "name": "Unsloth",
+        "org": "Unsloth",
+        "kind": "infra",
+        "units": [
+          3,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "DGX",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "name": "Huawei",
+        "org": "Huawei",
+        "kind": "platform",
+        "units": [
+          2,
+          1,
+          3
+        ]
+      },
+      {
+        "name": "MLX",
+        "org": "Apple",
+        "kind": "infra",
+        "units": [
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "name": "NIM",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "DSX",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ElevenLabs",
+        "org": "ElevenLabs",
+        "kind": "product",
+        "units": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "name": "Intel",
+        "org": "Intel",
+        "kind": "platform",
+        "units": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "name": "Mozilla",
+        "org": "Mozilla",
+        "kind": "platform",
+        "units": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "name": "Trainium",
+        "org": "AWS",
+        "kind": "infra",
+        "units": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Cloudflare",
+        "org": "Cloudflare",
+        "kind": "platform",
+        "units": [
+          1,
+          0,
+          1
+        ]
+      }
+    ],
+    "kinds": [
+      {
+        "id": "model",
+        "label": "モデル"
+      },
+      {
+        "id": "product",
+        "label": "製品・サービス"
+      },
+      {
+        "id": "infra",
+        "label": "基盤・ツール"
+      },
+      {
+        "id": "platform",
+        "label": "プラットフォーム・企業"
+      }
+    ],
+    "coverage": [
+      0.4444,
+      0.4556,
+      0.4265
+    ]
   },
   "terms": {
     "characteristic": [
@@ -1541,14 +2030,14 @@
         "count": 13
       },
       {
-        "term": "nvidia",
-        "previous_count": 48,
-        "count": 36
-      },
-      {
         "term": "times",
         "previous_count": 6,
         "count": 0
+      },
+      {
+        "term": "nvidia",
+        "previous_count": 47,
+        "count": 36
       },
       {
         "term": "agentic",
@@ -1566,17 +2055,17 @@
         "count": 4
       },
       {
+        "term": "open",
+        "previous_count": 23,
+        "count": 14
+      },
+      {
         "term": "ai-generated",
         "previous_count": 5,
         "count": 0
       },
       {
         "term": "glimmer",
-        "previous_count": 5,
-        "count": 0
-      },
-      {
-        "term": "unsloth",
         "previous_count": 5,
         "count": 0
       }
