@@ -1,6 +1,6 @@
 {
   "month": "2026-07",
-  "generated_at": "2026-11-19T08:23:08Z",
+  "generated_at": "2026-12-03T08:52:29Z",
   "closed": true,
   "taxonomy_version": 1,
   "classifier": {
@@ -1288,6 +1288,299 @@
       ],
       "missing": []
     }
+  },
+  "series": {
+    "months": [
+      "2026-07"
+    ],
+    "models": [
+      {
+        "name": "Claude",
+        "org": "Anthropic",
+        "units": [
+          51
+        ]
+      },
+      {
+        "name": "GPT",
+        "org": "OpenAI",
+        "units": [
+          41
+        ]
+      },
+      {
+        "name": "Qwen",
+        "org": "Alibaba",
+        "units": [
+          24
+        ]
+      },
+      {
+        "name": "Kimi",
+        "org": "Moonshot AI",
+        "units": [
+          20
+        ]
+      },
+      {
+        "name": "DeepSeek",
+        "org": "DeepSeek",
+        "units": [
+          17
+        ]
+      },
+      {
+        "name": "Gemini",
+        "org": "Google",
+        "units": [
+          11
+        ]
+      },
+      {
+        "name": "GLM",
+        "org": "Zhipu AI",
+        "units": [
+          9
+        ]
+      },
+      {
+        "name": "Mistral",
+        "org": "Mistral AI",
+        "units": [
+          9
+        ]
+      },
+      {
+        "name": "Gemma",
+        "org": "Google",
+        "units": [
+          7
+        ]
+      },
+      {
+        "name": "Llama",
+        "org": "Meta",
+        "units": [
+          6
+        ]
+      },
+      {
+        "name": "MiniMax",
+        "org": "MiniMax",
+        "units": [
+          6
+        ]
+      },
+      {
+        "name": "Nemotron",
+        "org": "NVIDIA",
+        "units": [
+          5
+        ]
+      },
+      {
+        "name": "Muse",
+        "org": "Meta",
+        "units": [
+          4
+        ]
+      },
+      {
+        "name": "Grok",
+        "org": "xAI",
+        "units": [
+          3
+        ]
+      },
+      {
+        "name": "Inkling",
+        "org": "Thinking Machines",
+        "units": [
+          3
+        ]
+      },
+      {
+        "name": "LFM",
+        "org": "Liquid AI",
+        "units": [
+          1
+        ]
+      },
+      {
+        "name": "Lyria",
+        "org": "Google",
+        "units": [
+          1
+        ]
+      }
+    ],
+    "others": [
+      {
+        "name": "Hugging Face",
+        "org": "Hugging Face",
+        "kind": "platform",
+        "units": [
+          37
+        ]
+      },
+      {
+        "name": "ChatGPT",
+        "org": "OpenAI",
+        "kind": "product",
+        "units": [
+          16
+        ]
+      },
+      {
+        "name": "Codex",
+        "org": "OpenAI",
+        "kind": "product",
+        "units": [
+          10
+        ]
+      },
+      {
+        "name": "GitHub",
+        "org": "GitHub",
+        "kind": "platform",
+        "units": [
+          10
+        ]
+      },
+      {
+        "name": "DeepMind",
+        "org": "Google",
+        "kind": "platform",
+        "units": [
+          7
+        ]
+      },
+      {
+        "name": "RTX",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          6
+        ]
+      },
+      {
+        "name": "Amazon",
+        "org": "AWS",
+        "kind": "platform",
+        "units": [
+          5
+        ]
+      },
+      {
+        "name": "CUDA",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          5
+        ]
+      },
+      {
+        "name": "Copilot",
+        "org": "Microsoft",
+        "kind": "product",
+        "units": [
+          5
+        ]
+      },
+      {
+        "name": "AWS",
+        "org": "AWS",
+        "kind": "platform",
+        "units": [
+          4
+        ]
+      },
+      {
+        "name": "AMD",
+        "org": "AMD",
+        "kind": "platform",
+        "units": [
+          3
+        ]
+      },
+      {
+        "name": "Unsloth",
+        "org": "Unsloth",
+        "kind": "infra",
+        "units": [
+          3
+        ]
+      },
+      {
+        "name": "Huawei",
+        "org": "Huawei",
+        "kind": "platform",
+        "units": [
+          2
+        ]
+      },
+      {
+        "name": "Cloudflare",
+        "org": "Cloudflare",
+        "kind": "platform",
+        "units": [
+          1
+        ]
+      },
+      {
+        "name": "DGX",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          1
+        ]
+      },
+      {
+        "name": "ElevenLabs",
+        "org": "ElevenLabs",
+        "kind": "product",
+        "units": [
+          1
+        ]
+      },
+      {
+        "name": "MLX",
+        "org": "Apple",
+        "kind": "infra",
+        "units": [
+          1
+        ]
+      },
+      {
+        "name": "NIM",
+        "org": "NVIDIA",
+        "kind": "infra",
+        "units": [
+          1
+        ]
+      }
+    ],
+    "kinds": [
+      {
+        "id": "model",
+        "label": "モデル"
+      },
+      {
+        "id": "product",
+        "label": "製品・サービス"
+      },
+      {
+        "id": "infra",
+        "label": "基盤・ツール"
+      },
+      {
+        "id": "platform",
+        "label": "プラットフォーム・企業"
+      }
+    ],
+    "coverage": [
+      0.4444
+    ]
   },
   "terms": {
     "characteristic": [],

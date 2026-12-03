@@ -21,6 +21,7 @@ td.name{white-space:normal;min-width:7em;max-width:14em}
 /* 推移の表の大分類の色の縦線は内側の影で描く（枠線だと表の外へはみ出して数えられ、収集状況の表と列がずれるため） */
 table.aligned th.name,table.aligned td.name{box-sizing:border-box}
 td.name.cat{padding-left:13px}
+tr.cov td{font-size:.75rem;color:#666} td.kind{white-space:nowrap;font-size:.8rem;color:#555} th small{font-weight:normal;font-size:.7rem}
 td.n{text-align:right} td.hm{text-align:center;min-width:40px} td.up{color:#2E7D32} td.down{color:#C62828}
 tr.total td{border-top:2px solid #DDD;font-weight:bold}
 /* 大分類ごとの詳細・対象外の内訳の表：小分類名の列と月の列を固定幅にし、大分類が違っても列の位置を揃える。長い名前は折り返す */
@@ -129,7 +130,7 @@ nav.pages{font-size:.85rem;line-height:1.9;position:sticky;top:0;z-index:5;backg
 <span><span class="sp-only ix-label">最も多かった大分類 </span>モデル・アーキテクチャ</span>
 <span><span class="sp-only ix-label">最も増えた小分類 </span>—</span>
 <span><span class="sp-only ix-label">特徴語 </span>—</span>
-<span class="note">version 1・2026-11-19</span>
+<span class="note">version 1・2026-12-03</span>
 </div>
 </div>
 <p class="note" style="margin-top:3em">各行の値は、その月を最後に公開・更新したときのもの（分類体系の version と更新日）。分類体系を変えた後に作り直していない月は、古い version のまま並ぶ。</p>
