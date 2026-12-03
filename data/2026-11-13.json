@@ -1,14 +1,5 @@
 [
   {
-    "id": "4183de0e-c1c5-8188-b1ef-dc687b685679",
-    "title": "Claude Meetings lets Anthropic's AI join your video calls",
-    "site": "THE DECODER",
-    "published": "2026-11-12T20:26:50.000Z",
-    "fetched": "2026-11-14T00:01:07.965Z",
-    "summary": "Anthropic社がビデオ通話にAIを参加させる新機能「Claude Meetings」を発表\n\n- Claude Meetingsは、Anthropic社のAI「Claude」がビデオ通話に可視化された参加者として加わり、質問への回答、文書やホワイトボードの作成、議事録やアクションアイテムの記録を行う機能である。\n- 通話中はデフォルトでテキスト形式で応答し、許可を与えれば接続されたツールにアクセスすることが可能で、終了後にはすべてのノートやトランスクリプト、生成ドキュメントがclaude.aiの専用ページに保存される。\n- プライバシー保護のため、外部参加者のいる通話にはデフォルトで参加しない仕様になっており、セキュリティに配慮されている。\n- 現在はTeamおよびEnterpriseプラン向けのベータ版として提供されており、対応プラットフォームはGoogle Meetのみだが、今後他プラットフォームへの対応も予定されている。\n- HIPAA（医療保険の相互運用性と責任に関する法律）や顧客管理型暗号化を設定している組織では、現時点でこの機能を利用することはできない。",
-    "url": "https://the-decoder.com/claude-meetings-lets-anthropics-ai-join-your-video-calls/"
-  },
-  {
     "id": "4183de0e-c1c5-81ed-a488-c757255a0474",
     "title": "llm-gemini 0.37",
     "site": "Simon Willison’s Weblog (llms)",
@@ -25,15 +16,6 @@
     "fetched": "2026-11-14T00:01:22.048Z",
     "summary": "llama.cpp v1.0.0：ローカルAIエコシステムのためのより強固な基盤\n\n- llama.cppおよびggmlのバージョン1.0.0がリリースされ、ライブラリの安定性と柔軟性が向上した。\n- 消費者向けPCからエンタープライズサーバーまで幅広いハードウェアで、マルチモーダルLLMの実行を可能にする軽量かつ汎用性の高いプラットフォーム。\n- 今後はセマンティックバージョニングを採用し、パブリックC APIに互換性のない変更がある場合はメジャーバージョンを更新する方針。\n- リリースには「llama.cpp v1.0.0（libllama）」と「ggml v1.0.0（libggml）」が含まれる。\n- Linux、macOS、Windows、Android、iOS向けのプレリリース成果物やDockerなど、多様な配布チャネルの拡大を目指している。",
     "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
-  },
-  {
-    "id": "4183de0e-c1c5-8188-9fd9-c86a0fa56e08",
-    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-    "site": "Hugging Face Blog",
-    "published": "2026-11-12T19:07:35.000Z",
-    "fetched": "2026-11-14T00:01:29.436Z",
-    "summary": "LLMON：LLM向けに開発されたネイティブマークアップ言語「Granite 4.1」の3Bおよび8Bモデルを発表\n\n- LLMON（LLM Object Notation）は、LLMへ構造や意味を明示的に伝えるために開発されたLLMネイティブのマークアップ言語であり、従来のJSONなどが抱えるコンテキスト理解の曖昧さを解消する。\n- 特殊なトークンデリミタで囲まれた意味のあるタグや一意のIDを使用することで、プログラミング言語のように指示とデータペイロードを正確に結びつけることが可能になる。\n- ユーザーデータに隠された間接的なプロンプトインジェクション攻撃に対し、指示とデータを明確に分離することで高い耐性を発揮する。\n- IBMのGranite 4.1ベースモデルを微調整した実験的なプレビュー版として、「granite-4.1-3b-LLMON-preview」と「granite-4.1-8b-LLMON-preview」の2モデルがリリースされた。\n- ワークフローの例やテンプレート、LLMONを扱うためのツールキットが含まれるGitHubリポジトリも同時に公開されている。",
-    "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite"
   },
   {
     "id": "4183de0e-c1c5-81cb-891e-ccd3afa295cb",
