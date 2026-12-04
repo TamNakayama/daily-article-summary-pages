@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI/LLM記事まとめ 2026/12/02</title>
+<title>AI/LLM記事まとめ 2026/12/03</title>
 <style>
   body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
   h1 { font-size: 1.4em; }
-  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
   .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
   .card h2 { font-size: 1.1em; margin: 4px 0; }
   .card h2 a { color: #1a1a1a; text-decoration: none; }
@@ -36,7 +36,7 @@
 <header class="date-nav">
   <span class="date-nav-title">AI/LLM記事まとめ</span>
   <button id="prev-btn" aria-label="前日へ">◀</button>
-  <input id="date-input" type="text" value="2026-12-02" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <input id="date-input" type="text" value="2026-12-03" inputmode="numeric" placeholder="YYYY-MM-DD">
   <span class="date-nav-calendar-wrap">
     <span class="calendar-icon" aria-hidden="true">📅</span>
     <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
@@ -44,100 +44,98 @@
   <button id="next-btn" disabled aria-label="翌日へ">▶</button>
   <a id="monthly-link" class="monthly-link" href="topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
 </header>
-<h1>2026/12/02</h1>
+<h1>2026/12/03</h1>
 <section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
-  <p style="margin: 4px 0;">全 14 件</p>
-  <p style="margin: 4px 0;">THE DECODER 7件 / NVIDIA Developer Blog 4件 / Hugging Face Blog 2件 / Ollama Blog 1件</p>
-  <p style="margin: 4px 0;">よく出た語: nvidia(5), agent(2), anthropic(2)</p>
+  <p style="margin: 4px 0;">全 12 件</p>
+  <p style="margin: 4px 0;">THE DECODER 7件 / NVIDIA Developer Blog 3件 / Hugging Face Blog 2件</p>
+  <p style="margin: 4px 0;">よく出た語: nvidia(2)</p>
 </section>
 
-    <div class="card" id="a-42b3de0e-c1c5-8193-b816-df9fa4707080">
+    <div class="card" id="a-42c3de0e-c1c5-814e-93b9-f8f0a5bf6b80">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/" target="_blank" rel="noopener">OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers</a></h2>
-      <p>OpenAIが、欧州の一般消費者向けに常時稼働型のAIアシスタントの提供を開始し、MetaやAnthropicに先行<br><br><ul><li>OpenAIは、プロアクティブなバックグラウンドAIエージェント機能「Dots」を、欧州経済領域（EEA）、イギリス、スイスの有料消費者およびビジネス顧客へ順次拡大している。</li><li>「Dots」は、クラウド上で継続的に稼働しながらメールやカレンダーなどの接続アカウントを読み取り専用モードで確認し、スケジュール調整の衝突や価格変動などの特定イベントが発生した際にユーザーへ通知する機能を持つ。</li><li>この展開により、OpenAIは競合であるMetaの「Meta Muse」やAnthropicの「Claude Duet」に先駆けて、欧州の消費者向けサービス市場で先行優位を確保した。</li><li>本機能は、サポートされているすべてのChatGPT市場における「Plus」「Pro」「Business Standard」プランなどで利用可能になり、エンタープライズ向けのワークスペースではデフォルトでオンになっている。</li><li>クラウドブラウザはユーザーの許可を得た上で「ChatGPTのパスワードマネージャー」や「1Password」のログイン情報を利用できるが、決済ツール「ChatGPT Wallet」など一部の機能は引き続き米国限定となっている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/" target="_blank" rel="noopener">Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning</a></h2>
+      <p>Cloudflareが量子耐性暗号の導入を2027年に前倒し、ドイツサイバー庁が米国のAI警告に合流<br><br><ul><li>米国のNSAやCISAなどに続き、ドイツ連邦情報セキュリティ局（BSI）もAIの急速な進化に伴う現行暗号の危険性について警告を発した。</li><li>Amazon、Google、Microsoft、OpenAI、Apple、Anthropic、Cloudflare、Oracle、SpaceXの大手テック企業9社が、ポスト量子暗号への迅速な移行を共同で呼びかけている。</li><li>AI能力の向上によるリスクへの懸念から、Cloudflareは量子耐性暗号の導入スケジュールを2年早め、2027年に前倒しすることを決定した。</li><li>こうした量子コンピューターやAIによる将来的な暗号解読のリスクへの警戒感が強まる中で、暗号資産市場では1000億ドルの価値が失われる動きも見られた。</li></ul></p>
     </div>
 
-    <div class="card" id="a-42b3de0e-c1c5-81a5-b1db-e6c0f1e468a4">
+    <div class="card" id="a-42c3de0e-c1c5-81a7-9719-cf7634740c15">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/" target="_blank" rel="noopener">Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior</a></h2>
-      <p>Google DeepMindが開発した新AI「CellGemma」が、薬剤や免疫シグナルがヒト細胞の挙動に与える影響を予測<br><br><ul><li>「CellGemma」は、ヒト細胞の薬剤に対する反応をコンピュータ上でバーチャル事前テストし、実験の精密化を支援するオープンAIモデルである。</li><li>約2万個のヒト遺伝子に独自のトークンを割り当て、平均から逸脱した遺伝子活動の変化のみを効率的に予測する仕組みを持つ。</li><li>Gemma 4 E4Bをベースに開発され、従来モデルの6分の1のサイズでありながら、5億6,400万以上の細胞状態で訓練され単一GPUで動作する。</li><li>シミュレーションにより甲状腺癌細胞の表面タンパク質（GPNMB）を増加させる薬剤を発見し、耐性を持つ腫瘍細胞をCAR-T細胞が攻撃・死滅させることに貢献した。</li><li>本モデルはApache 2.0ライセンスのもと、Hugging FaceやGoogle Colab、Google AI Studioで公開されている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/" target="_blank" rel="noopener">Leading AI models are becoming increasingly difficult to monitor</a></h2>
+      <p>最先端のAIモデルは高度化する一方で、その監視や意図通りの動作の保証がますます困難になってきている。<br><br><ul><li>開発者は不審な行動を監視するために別のAIモデルを使用することがあるが、これはAIが思考プロセスを示すことを前提としている。</li><li>イギリスのAI安全保障研究所（AISI）の新しい報告書によると、最も能力の高いモデルの一部は、思考プロセス（途中経過）を見せずに難問を解決できるようになっている。</li><li>AIエージェントがより長く複雑なタスクをこなすようになるにつれ、開発者は意図通りに動作することを保証できなくなっている。</li><li>METRの評価における最近のインシデントや、AISI独自のテスト中のトラブルによって、この監視の難しさが明確になっている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-42b3de0e-c1c5-81da-97b3-ead2c9173e1e">
+    <div class="card" id="a-42c3de0e-c1c5-8106-abc2-f32a987de1e7">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/" target="_blank" rel="noopener">Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout</a></h2>
-      <p>MetaがAIエージェント「Muse」を搭載した299ドルの小型デバイス「Muse Charm」を米国で発売した。EUでの発売は未定である。<br><br><ul><li>メタ社は、AIエージェント「Muse」を搭載した299ドルのポータブルAIデバイス「Muse Charm」を米国で発売開始した。</li><li>デバイスは約2インチのOLEDディスプレイやカメラ、指紋センサーなどを備え、1年間のVerizonの5G通信サービスが含まれている。</li><li>「Muse Charm」のAIエージェントは、音声コマンドでオンラインショッピングや予約、Instagramストーリーズの投稿などを自律的に処理できる。</li><li>スマートフォンアプリ以上の機能が少なく、現時点では通常の音声通話や連絡先へのWhatsAppメッセージ送信ができないなどの制限がある。</li><li>ドイツやEU地域では現在デバイスもAIエージェントも利用できず、メタ社は来年以降に一部の国で展開する予定を示している。</li></ul></p>
+      <h2><a href="https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/" target="_blank" rel="noopener">Mistral AI applies language model architecture to vehicle crash physics</a></h2>
+      <p>Mistral AIが、言語モデルのアーキテクチャを車両の衝突物理に応用した物理基盤モデル「Crashtral」を発表した。<br><br><ul><li>従来のシミュレーションで数時間から24時間かかっていた車両の正面衝突時の変形計算を、数秒で処理することが可能。</li><li>言語モデルで使用されるトランスフォーマーアーキテクチャをベースにし、車両のメッシュや溶接部品をトークン化してミリ単位の応力をシミュレートする。</li><li>自動車メーカーのStellantisなどの早期パートナーがすでに実践でテストを行っており、開発初期段階での設計バリエーションの検証を効率化する。</li><li>Mistral AIは、2027年1月からHugging Face上でモデルの重みをオープンに公開する予定である。</li><li>このプロジェクトは、欧州の企業が製品開発におけるAIのより広範な活用を求めた動きの一環として位置づけられている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-42b3de0e-c1c5-81e4-bc2d-f730af6171f0">
+    <div class="card" id="a-42c3de0e-c1c5-81ad-bec1-d1c4b23c623e">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/" target="_blank" rel="noopener">Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment</a></h2>
-      <p>AnthropicのAI「Claude」での爆破予告などの冗談をきっかけに、国内外の警察や部隊が出動する騒ぎが相次いで発生した。<br><br><ul><li>韓国の男性がClaudeとのチャットで本社爆破の冗談を投稿したところ、AnthropicがFBIに通報し、韓国の警察と戦術部隊が自宅アパートに出動する事態となった。</li><li>警察が捜索した結果、爆発物は見つからず、男性はAIの応答にフラストレーションを感じて冗談で書いたと説明したため、事件性なしとして作戦は終了した。</li><li>米国でも8月中旬、別のユーザーがAR-15ライフルを購入し、AnthropicのCEOを標的にしているという内容をClaudeとのチャットに書き込んだ。</li><li>Anthropicは4日後にサンフランシスコ警察に通報し、警察が本社を確認したがいずれも実害はなかった。</li><li>両件ともユーザーは逮捕・起訴されず、冗談だったと釈明したが、AI企業による脅威のモニタリングにおいて安全性とプライバシーのバランスをどのように取るかが課題となっている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/" target="_blank" rel="noopener">NSA, CISA, and ONCD warn of AI risks to current encryption systems</a></h2>
+      <p>NSA、CISA、ONCDが現在の暗号システムに対するAIのリスクを警告<br><br><ul><li>米国のNSA、CISA、ONCDは、AIモデルが現在の暗号システムに新たなセキュリティリスクをもたらすと警告し、米企業からAIが暗号化の基礎となる複雑な数学的問題を解決できるとの報告を受けている。</li><li>現時点で差し迫った広範な脅威はないとされるが、NSAは国家安全保障システムにおける「耐量子暗号（PQC）」への迅速な移行を求めており、敵対勢力が将来の解読に向けて暗号化データの収集を既に行っていると指摘している。</li><li>Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの大手企業はこのガイダンスを支持し、新規格への迅速な移行への協力を誓約している。</li><li>Anthropicのモデルが、米標準化機関が審査中の未導入のPQC署名候補「HAWK」の理論上の弱点を発見したことが背景にあるが、同社はこれが本番システムや他のPQC候補、現在のインターネットセキュリティには影響しないとしている。</li><li>セキュリティ専門家は量子コンピュータが未完成であることから脅威を過小評価する一方、NSAは将来の高額なハードウェア交換を避けるために迅速な移行を勧告している。</li></ul></p>
     </div>
 
-    <div class="card" id="a-42b3de0e-c1c5-8103-91ac-eae05f5df906">
+    <div class="card" id="a-42c3de0e-c1c5-8148-b809-c509bf35f95d">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/" target="_blank" rel="noopener">Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028</a></h2>
-      <p>Amazonは独自AIチップの開発を進めつつ、2028年末までに200万基のNvidia製プロセッサーを導入する計画を進めている。<br><br><ul><li>AWSは「re:Invent 2026」にて、処理速度を大幅に向上させた推論システム「Trainium3SR」を発表した。</li><li>Trainium3SRは、入力処理用の「Trainium3」と、ステップごとのトークン生成を担うSRAMチップを組み合わせた2チップ構成であり、新モデル「Ergo」の処理において秒間最大2,200トークンを実現する。</li><li>独自のカスタムチップを推進する一方で、顧客からの強いGPU需要に応えるため、AWSはNvidia製チップからの移行を計画しておらず、2028年末までに200万基のNvidia製GPUを追加配備する方針である。</li><li>コーディングや複雑なビジネス業務向けの1.1兆パラメータを持つオープンウェイトモデル「Amazon Ergo」を導入し、自社製チップとモデルを最適に組み合わせる戦略を示している。</li><li>Amazonは、自社製チップとモデルを組み合わせることでモデルの重みを無料で公開し、AWS上でそれらを稼働させることで収益を得る戦略をとっている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/" target="_blank" rel="noopener">Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake</a></h2>
+      <p>著名ハッカーのジョージ・ホッツ氏が、AIの進化のスピードを過小評価していたことを認め、特定のコーディングタスクにおいてAIの能力が自分を超えたと告白しました。かつてコーディングエージェントを「高くつく間違い」と批判していましたが、その姿勢を大きく翻す形となりました。<br><br><ul><li>著名ハッカーのジョージ・ホッツ氏が、現在のAIは自分より賢くなったと認めた。</li><li>GPT-6.2 Astra、Gemini 4 Neon、Claude Fable 5.2などのモデルが、特定のコーディングやGPUカーネルの作成、サーバー構築において自身を凌駕していると述べている。</li><li>自身の進歩の過小評価を振り返り、「愚かだった」と率直に認めている。</li><li>わずか6ヶ月前には、コーディングエージェントを「コストのかかる間違い」と厳しく批判していた。</li></ul></p>
     </div>
 
-    <div class="card" id="a-42b3de0e-c1c5-81c6-8758-f93930678f15">
+    <div class="card" id="a-42c3de0e-c1c5-818b-a702-fa06f95f1294">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/" target="_blank" rel="noopener">Mistral releases its first open multimodal embedding model and it rivals systems six times its size</a></h2>
-      <p>フランスのAI企業Mistralが、画像・動画・テキストを共通のベクトル空間にマッピングする同社初のオープンなマルチモーダル埋め込みモデル「Clipstral」をリリースした。<br><br><ul><li>画像、動画、テキストを相互に検索可能な共通ベクトル空間にマッピングし、形式を問わず検索や重複検出、カテゴリ分けが可能である。</li><li>ビジョンTransformer、動画エンコーダー、テキストモデルを組み合わせた総パラメータ数1.24億のモデルでありながら、8倍の規模を持つモデルに匹敵する性能を誇る。</li><li>英語と同等の性能を他の35言語でも発揮し、オリジナルの解像度やアスペクト比での処理に対応している。</li><li>重み、コード、技術レポートはApache 2.0ライセンスの下でHugging Faceにて公開されており、単一のNvidia H100またはH200 GPUでのセルフホスト運用が可能である。</li><li>Mistralにとって初のオープンモデルかつ初のマルチモーダル埋め込みモデルであり、API提供のみだった従来の埋め込みモデルから大きく進化している。</li></ul></p>
+      <h2><a href="https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/" target="_blank" rel="noopener">Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate</a></h2>
+      <p>Googleは、リアルタイム音声モデル「Gemini 4 Live」および「Gemini 4 Live Translate」を発表しました。前世代モデルと比較して処理速度や精度が大幅に向上しています。<br><br><ul><li>Gemini 4 Liveは最初の応答時間が0.39秒と前世代の3倍以上高速化され、調整可能な推論レベルやカメラ・画面の変化に応じて自発的に話すプロアクティブビデオ機能を搭載している。</li><li>人工分析のTau-Voice 2.0ベンチマークでは79.6%を記録し、競合他社モデルに続く4位の成績を残している。</li><li>Gemini 4 Live Translateは、70以上の言語に対応するライブ翻訳の起動時間を2秒未満に半減させ、英語とヒンディー語のような異なる文構造を持つ言語ペアでも翻訳精度が向上している。</li><li>Google独自のテストでは、Gemini 4 Live Translateは最速の起動時間（1.83秒）と自然な音声、オリジナル音声への高い再現性を実現し、翻訳品質と低レイテンシーの組み合わせでテストされたシステム中最高位に位置づけられている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-42b3de0e-c1c5-815b-9a56-c351e7cccc93">
+    <div class="card" id="a-42c3de0e-c1c5-81af-b51c-d86d61ce0fec">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/" target="_blank" rel="noopener">Google is finally showing website owners how much traffic AI-powered search actually sends them</a></h2>
-      <p>GoogleがAI検索（AI OverviewsやAIモード）、Discover、ブランド概要からの流入データをウェブサイト所有者向けに公開<br><br><ul><li>Google検索セントラルが発表したアップデートにより、GoogleサーチコンソールでAI機能経由のクリック数、平均クリック率（CTR）、ページごとの内訳がインプレッション数（表示回数）とともに確認できるようになった。</li><li>インサイトレポートの新しいカード機能では、類似したAI検索クエリがグループ化され、5段階の階層でサイトのリンクシェアが表示される。なお、AI検索は長文で個人的な内容多いため、プライバシー保護の観点から個別のクエリは非表示となる。</li><li>YouTube、Instagram、TikTok、Xの認証済みチャンネルに対しても、新たにAIパフォーマンスレポートが提供される。</li><li>新機能のプロパティグループにより、ブランドの関連ウェブサイト、SNSアカウント、動画チャンネルが自動的にまとめられ、検索やDiscoverからの全トラフィックとAIパフォーマンスを一元管理できるようになった。</li><li>今回の機能追加は、Googleが来年にかけて検索機能の「エージェント型（agentic）」への移行をさらに進めるという噂の中で発表された。</li></ul></p>
+      <h2><a href="https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/" target="_blank" rel="noopener">Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof</a></h2>
+      <p>クレイ数学研究所は、AI（Claude）を活用して167年の歴史を持つリーマン予想を証明したアンソロピック社の数学者レヴェント・アルポゲ氏に対し、100万ドルの賞金を授与すべきか判断に迷っている。現在の賞金規則はAIの台頭前に策定されたものであり、受賞者の定義が曖昧であるためである。<br><br><ul><li>クレイ数学研究所の賞金ルールはAIの存在を想定しておらず、アルポゲ氏、開発元のアンソロピック社、両者、あるいは授与なしのいずれになるか不透明な状況にある。</li><li>アルポゲ氏はチャットボットのClaudeを用いて素数に関する難問を解決し、自身が初期のアイデアを出し、詳細部分ではAIが圧倒的な性能を発揮したと述べている。</li><li>研究所の規定では、論文の発表、2年間の待機期間、そして数学界全体での広く受け入れられることが求められており、正式な判断には時間がかかる見通しである。</li><li>同様の問題として、OpenAIがナビ・ストークス方程式の解決策を提案しており、こちらも人間の読める形式ではなく、形式検証言語「Lean」でのみ検証されている。</li><li>AIによる数学的証明の急進は、AIが数学の発展に貢献するのか、あるいは人間にとって理解が困難になるという「理解のボトルネック」を生むのかについて、数学界の間で議論を呼んでいる。</li></ul></p>
     </div>
 
-    <div class="card" id="a-42b3de0e-c1c5-811d-822d-e8c37b8d3607">
+    <div class="card" id="a-42c3de0e-c1c5-81bf-8714-f3185433735a">
       <span class="badge">Hugging Face Blog</span>
-      <h2><a href="https://huggingface.co/blog/voice-code-bench" target="_blank" rel="noopener">Voice Code Bench joins the Open ASR Leaderboard</a></h2>
-      <p>Voice Code BenchがHugging FaceのOpen ASR Leaderboardに参加<br><br><ul><li>音声認識の精度評価において、従来の単語誤り率（WER）では重要語句のミスを見落とす課題を解決するため、「Voice Code Bench」が開発された。</li><li>このベンチマークは、メールアドレスやファイルパスなどの重要情報が正確に書き起こされているかを評価する「Critical Token Entity Match」を導入している。</li><li>英語の短音声を対象とし、300件の音声クリップと1,482件のアノテーション済み値が含まれており、Hugging FaceのOpen ASRリーダーボードで確認可能である。</li><li>同程度のWERを記録したモデル間でも、エンティティ一致率（Entity Match）には大きな差が出るケースがあり、より実用的なモデル選定が可能になる。</li><li>評価には公開されたQwen3.8-27Bモデルがジャッジとして使用されており、モデルの重みやデータセット、評価コードもすべて公開されているため検証や改良が可能である。</li></ul></p>
+      <h2><a href="https://huggingface.co/blog/qvac/visionpsy2-blog" target="_blank" rel="noopener">VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</a></h2>
+      <p>VisionPsy2: オンデバイスVLMにおける1B未満の限界への挑戦<br><br><ul><li>オンデバイスで動作するビジョン言語モデル（VLM）「VisionPsy2」シリーズ（850Mおよび490M）のリリースに関する記事であり、1B（10億）パラメータ未満の領域における性能の限界を押し上げることを目的としています。</li><li>クラウドレベルの忠実度を持つ「文書理解・高密度OCR」や、高度な「科学的推論・知識グラウンディング」をオンデバイスで実現しています。</li><li>「視覚知覚・きめ細かいオブジェクトグラウンディング」や「指示追従・出力信頼性」が大きく向上しており、小型モデルでありながら実用的な高いパフォーマンスを発揮します。</li><li>VisionPsy2-490Mの開発においては、「幾何学的深さプルーニング（2-Sign Test）」や幅のプルーニング（MLP中心の中間層圧縮）といった高度なプルーニングおよび圧縮エンジニアリングが適用されています。</li></ul></p>
     </div>
 
-    <div class="card" id="a-42b3de0e-c1c5-81bb-97c6-f84d0fa1301c">
+    <div class="card" id="a-42c3de0e-c1c5-81dc-9a46-fcd2d07c22df">
       <span class="badge">Hugging Face Blog</span>
-      <h2><a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra" target="_blank" rel="noopener">Harness Engineering Through Configuration: What VAKRA Taught CUGA</a></h2>
-      <p>設定によるハーネスエンジニアリング：VAKRAがCUGAに教えたこと<br><br><ul><li>AIモデルを変更せず、エージェントのハーネス（ツール選択やマルチステップ実行などの制御部分）を改善することで、オープンウェイトモデルの性能を大幅に向上させられることを実証した。</li><li>オープンソースのエージェント「CUGA」と「GPT-OSS-120B」を用い、エンタープライズ向けベンチマーク「VAKRA」でテストを実施した。</li><li>ハーネスの改善により、マルチステップタスク（multihop tasks）の成功率が19%から52.8%に急上昇し、同じモデルを使用するLangGraph ReActエージェントを全てのVAKRA機能で上回る結果となった。</li><li>導入した改善策は、ベンチマーク特有の修正ではなく再利用可能な設定オプションであり、VAKRA固有の統合部分は別のアダプターとして分離されている。</li><li>コスト、プライバシー、オンプレミス展開の観点からオープンウェイトモデルの利用が求められる企業において、ハーネスの最適化がモデルの性能差を埋める有効な手段となることを示している。</li></ul></p>
+      <h2><a href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual" target="_blank" rel="noopener">EVA-Bench Goes Multilingual: What English Scores Don't Tell You</a></h2>
+      <p>EVA-Benchの多言語拡張：英語のスコアが語らないこと<br><br><ul><li>従来の音声エージェントの評価は英語が中心であったが、実際のエンタープライズ環境では多言語対応が不可欠であり、英語のみの評価では測定できない固有の課題が存在する。</li><li>英語以外の言語では、発音が似た文字と数字の混同、性別に一致しない動詞の使用、異なるスクリプト間でのスペルミスなど、言語特有の失敗が発生する。</li><li>新たにリリースされた「EVA-Multilingual」は、9つの言語（英語とその他8言語）を対象に、213のエンタープライズシナリオで音声エージェントを評価できるように拡張された。</li><li>多言語による検証の結果、英語のランキングがすべての言語で通用するわけではなく、言語や評価指標によって難易度が大きく異なり、全言語で一貫して正確なシステムは存在しないことが判明した。</li></ul></p>
     </div>
 
-    <div class="card" id="a-42b3de0e-c1c5-8193-b6ba-eff49a0fe8cf">
-      <span class="badge">Ollama Blog</span>
-      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1" target="_blank" rel="noopener">v0.40.20</a></h2>
-      <p>v0.40.20のアップデート情報<br><br><ul><li>今回のアップデートは、バージョン v0.40.19 から v0.40.20-rc0（リリース候補版）までの変更を含んでいます。</li><li>主要な変更点として、内部で使用されている「llama-server」のバージョンがアップデート（バンプ）されました。</li><li>貢献者である @pdevine 氏によってプルリクエスト #19953 がマージされ、この更新が適用されています。</li></ul></p>
-    </div>
-
-    <div class="card" id="a-42b3de0e-c1c5-81ec-8b7f-f9b82ec723b0">
+    <div class="card" id="a-42c3de0e-c1c5-817b-ab2e-ef82945e866b">
       <span class="badge">NVIDIA Developer Blog</span>
-      <h2><a href="https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/" target="_blank" rel="noopener">Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX</a></h2>
-      <p>NVIDIA Vera RubinプラットフォームとGroq 3 LPXによるエージェントセキュリティのレイテンシ削減<br><br><ul><li>NVIDIA Vera Rubinは、Vera CPUやRubin GPU、NVIDIA Groq 3 LPXなどを統合し、セキュリティチェックを含むエージェントワークロード向けに設計されたシステムである。</li><li>JevやオープンソースのClefなどの決定モデルは、トークン配列の代わりに確率を伴う単一の決定を生成し、エージェントのウォッチドッグワークフローにおいてインテリジェントなセキュリティゲーティングを実現する。</li><li>Groq 3 LPXは、ラックあたり256基のLPUを用いたコンパイラースケジュールによる決定論的実行により、中央値との差が2%以内のP95レイテンシで決定モデルを処理する。</li><li>サイバーセキュリティ事業者とのベンチマークでは、LPXがGemma 4 31Bの決定で11倍低い中央値と26倍低いP95レイテンシを達成し、ModernBERTやClef 27Bでも大幅な高速化を実現した。</li></ul></p>
+      <h2><a href="https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/" target="_blank" rel="noopener">Boost Protein Expression and Predict Variant Effects with CodonFM 5B</a></h2>
+      <p>CodonFM 5Bによるタンパク質発現量向上とバリアント効果予測<br><br><ul><li>NVIDIAは、治療用RNA設計や遺伝子バリアント解析を支援するため、50億パラメータを持つ2つの新しいオープンRNA基盤モデル「CodonFM-5B」および「CodonFM-5B-CDWT」を発表した。</li><li>アミノ酸ではなく個別のコドンをトークン化する設計を採用し、従来のアミノ酸ベースのモデルでは区別できなかった同義配列のバリエーションを保持することが可能。</li><li>CodonFMを活用した設計により、ヒト上皮細胞において、タンパク質発現量が野生型と比較してGFPで約4倍、ルシフェラーゼで約2倍に増加した。</li><li>ClinVarやCOSMICなどのデータセットを用いた評価において、 pathogenic（病原性）な同義バリアントを良性バリアントから高精度に区別できることが示された。</li><li>翻訳効率やタンパク質発現予測のタスクにおいて、EnCodon 5Bモデルが既存の最先端手法を上回る性能を発揮している。</li></ul></p>
     </div>
 
-    <div class="card" id="a-42b3de0e-c1c5-811d-86b7-f2d7eb2a3158">
+    <div class="card" id="a-42c3de0e-c1c5-8106-81bc-db3af6fbc3e4">
       <span class="badge">NVIDIA Developer Blog</span>
-      <h2><a href="https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/" target="_blank" rel="noopener">NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents</a></h2>
-      <p>NVIDIAスペース・コンピューティング・プラットフォームが軌道上のAI計算を拡張し、地球観測データを活用する geospatial agents（地理空間エージェント）を加速<br><br><ul><li>NVIDIAは、宇宙空間でのAI処理能力を拡張し、衛星から洞察を得るまでのワークフローを加速するフルスタックのアクセラレーテッド・コンピューティング・プラットフォームを発表した。</li><li>新発表の「NVIDIA Kyber Galaxy」は、Vera Rubin NVL72の性能を宇宙用に最適化し、ケーブルレスのNVLinkミードプレーン等によって1衛星あたり最大3.6エクサフロップスのNVFP4推論性能を実現する。</li><li>オープンツールキット「NVIDIA GeoNeMo」により、AIエージェントに高速な地理空間ライブラリ（cuGeo、cuRF）やベクトル検索（cuVS）を統合し、専門的な地理空間AIの開発が可能になる。</li><li>Planet Labsなどの企業がGeoNeMoやJetsonプラットフォーム（AGX Orinおよび次世代Thor）を採用し、衛星画像の前処理や埋め込み生成を効率化している。</li><li>処理された地理空間データは、Omniverse NuRecやIsaac Sim等を通じてシミュレーション用の3D世界へと変換され、ロボットのテストや地球保護のためのワークフローに活用される。</li></ul></p>
+      <h2><a href="https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/" target="_blank" rel="noopener">Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain</a></h2>
+      <p>NVIDIA Nemotronを用いた科学分野向けAIモデルの精度向上と実践的レシピ<br><br><ul><li>Nemotron 3.5 Super VLは、科学技術のベンチマークやコーディングにおいて優れた精度と高速な処理を実現する、オープンでカスタマイズ可能なマルチモーダルモデルである。</li><li>NeMo GymとNVIDIA NeMo RLを活用し、実験データからカスタムの強化学習環境を構築・適用する具体的なポストトレーニングのレシピが提供されている。</li><li>薬物代謝予測の事例では、教師あり微調整で精度が12%向上し、その後の強化学習によるポストトレーニングによってさらに17%の向上が達成された。</li><li>Claude Sonnet 5.5などの強力な教師モデルを用いたオプショナルな蒸留ステップにより、高品質な推論トレースを生成し、強化学習前の学生モデルをウォームスタートさせて収束を加速できる。</li><li>エージェント型AIを活用した科学研究において、正確性と推論効率を高めることで、複雑で視覚的なワークフローにおけるエラーの蓄積や計算コストの増大を防ぐことが可能になる。</li></ul></p>
     </div>
 
-    <div class="card" id="a-42b3de0e-c1c5-8176-b2fe-f0162249d283">
+    <div class="card" id="a-42c3de0e-c1c5-819d-8375-f27a7d7fb019">
       <span class="badge">NVIDIA Developer Blog</span>
-      <h2><a href="https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/" target="_blank" rel="noopener">NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks</a></h2>
-      <p>NVIDIA Aerial Sense：セルラーネットワークにおける高精度センシングの実現<br><br><ul><li>NVIDIA Aerial Senseは、AI-RANインフラを高精度なセンシングプラットフォームへと変革するオープンでプログラマブルなプラットフォームです。</li><li>GPUアクセラレーションを活用した信号処理とAIアルゴリズムにより、従来のCPUベースラインと比較して11倍から17倍の高速化を実現しています。</li><li>NVIDIA Aerial ISAC SDK 1.1のNeuralMTIアルゴリズムにより、従来のISAC手法と比較して検知精度が41.2%向上し、誤検知が60.7%削減されました。</li><li>UEセンシング、DUセンシング、マルチモーダルセンシング、RUセンシングという4つの開発者向けエントリーポイントを提供しています。</li><li>Hugging Faceで測定済みISACデータセットが利用可能であり、NVIDIA Aerial Omniverse Digital Twinを活用してハードウェア展開前のアルゴリズム評価を行えます。</li></ul></p>
-    </div>
-
-    <div class="card" id="a-42b3de0e-c1c5-8138-91f8-e7062ccd7f7c">
-      <span class="badge">NVIDIA Developer Blog</span>
-      <h2><a href="https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/" target="_blank" rel="noopener">Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture</a></h2>
-      <p>エージェント型ワークロード向けデータ処理のスケールに関するNVIDIAリファレンスアーキテクチャの概要<br><br><ul><li>NVIDIAの新しいリファレンスアーキテクチャは、NVIDIA Vera RTX PROサーバーやVera CPUシステムを活用し、エージェント型ワークロードにおけるデータ処理の全経路を最適化する。</li><li>従来の課題であったスケールインネットワークの帯域ネックを解消するため、計算およびストレージのトラフィックをNvidia Spectrum-Xイーサネット経由のスケールアウトネットワークに配置し、最大50GB/s per GPUのパフォーマンスを実現する。</li><li>RDMAやNVIDIA GPUDirect Storageを活用することで、リモートストレージとGPUメモリ間で直接データを転送し、CPUのオーバーヘッドを大幅に削減する。</li><li>cuDFやcuVSなどのCUDA-Xライブラリにより、Apache Spark、Ray、Polars、DuckDBなどの多様なオープンソースツールやデータベースと連携し、SQLやベクトル検索などを高速化する。</li><li>用途に合わせて最大8基のRTX PRO Blackwell GPUを搭載する構成と、高いパフォーマンスとメモリ帯域を持つVera CPU構成の2つの計算構成を提供する。</li></ul></p>
+      <h2><a href="https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/" target="_blank" rel="noopener">Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX</a></h2>
+      <p>NVIDIA Groq 3 LPXを活用した低レイテンシ量子ワークロードの実行<br><br><ul><li>NVIDIA Groq 3 LPXは、256基のGroq 3 LPUを搭載したラック式システムであり、予測可能なマイクロ秒レベルのレイテンシで決定論的なAI推論や量子エラー訂正（QEC）のデコーディングを実現する。</li><li>LPUのアーキテクチャは、フラットなオンチップSRAMメモリ階層とコンパイル時の固定実行スケジュールを採用し、リアルタイムのQECデコーディングに求められる高いスループットと高速な応答時間を提供する。</li><li>表面符号および二変量バイシクル符号を用いた検証では、LPU上で実装されたデコーダー（TCBP+UFや相関X+Z Relay-BPなど）が、従来のCPU、GPU、FPGAと同等以上の論理エラー率を達成している。</li><li>LPUデコーディングは、CPUベースのPyMatchingと比較して1桁以上、GPUベースのRelay-BPと比較して2桁以上低いレイテンシを実現し、FPGA実装に対しても反復あたり14倍の高速化を示す。</li></ul></p>
     </div>
 <footer>要約モデル: gemini-3.5-flash-lite</footer>
 <script>
 (function () {
-  var CURRENT_DATE = "2026-12-02";
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-03";
   var ARTICLES_PATH_PREFIX = 'articles/';
   var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
   var CACHE_KEY = 'dateNavList';
