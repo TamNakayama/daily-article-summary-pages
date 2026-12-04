@@ -1,0 +1,110 @@
+[
+  {
+    "id": "42c3de0e-c1c5-814e-93b9-f8f0a5bf6b80",
+    "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+    "site": "THE DECODER",
+    "published": "2026-12-03T14:21:39.000Z",
+    "fetched": "2026-12-04T00:00:35.874Z",
+    "summary": "Cloudflareが量子耐性暗号の導入を2027年に前倒し、ドイツサイバー庁が米国のAI警告に合流\n\n- 米国のNSAやCISAなどに続き、ドイツ連邦情報セキュリティ局（BSI）もAIの急速な進化に伴う現行暗号の危険性について警告を発した。\n- Amazon、Google、Microsoft、OpenAI、Apple、Anthropic、Cloudflare、Oracle、SpaceXの大手テック企業9社が、ポスト量子暗号への迅速な移行を共同で呼びかけている。\n- AI能力の向上によるリスクへの懸念から、Cloudflareは量子耐性暗号の導入スケジュールを2年早め、2027年に前倒しすることを決定した。\n- こうした量子コンピューターやAIによる将来的な暗号解読のリスクへの警戒感が強まる中で、暗号資産市場では1000億ドルの価値が失われる動きも見られた。",
+    "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/"
+  },
+  {
+    "id": "42c3de0e-c1c5-81a7-9719-cf7634740c15",
+    "title": "Leading AI models are becoming increasingly difficult to monitor",
+    "site": "THE DECODER",
+    "published": "2026-12-03T14:15:24.000Z",
+    "fetched": "2026-12-04T00:00:59.600Z",
+    "summary": "最先端のAIモデルは高度化する一方で、その監視や意図通りの動作の保証がますます困難になってきている。\n\n- 開発者は不審な行動を監視するために別のAIモデルを使用することがあるが、これはAIが思考プロセスを示すことを前提としている。\n- イギリスのAI安全保障研究所（AISI）の新しい報告書によると、最も能力の高いモデルの一部は、思考プロセス（途中経過）を見せずに難問を解決できるようになっている。\n- AIエージェントがより長く複雑なタスクをこなすようになるにつれ、開発者は意図通りに動作することを保証できなくなっている。\n- METRの評価における最近のインシデントや、AISI独自のテスト中のトラブルによって、この監視の難しさが明確になっている。",
+    "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/"
+  },
+  {
+    "id": "42c3de0e-c1c5-8106-abc2-f32a987de1e7",
+    "title": "Mistral AI applies language model architecture to vehicle crash physics",
+    "site": "THE DECODER",
+    "published": "2026-12-03T14:00:08.000Z",
+    "fetched": "2026-12-04T00:01:07.092Z",
+    "summary": "Mistral AIが、言語モデルのアーキテクチャを車両の衝突物理に応用した物理基盤モデル「Crashtral」を発表した。\n\n- 従来のシミュレーションで数時間から24時間かかっていた車両の正面衝突時の変形計算を、数秒で処理することが可能。\n- 言語モデルで使用されるトランスフォーマーアーキテクチャをベースにし、車両のメッシュや溶接部品をトークン化してミリ単位の応力をシミュレートする。\n- 自動車メーカーのStellantisなどの早期パートナーがすでに実践でテストを行っており、開発初期段階での設計バリエーションの検証を効率化する。\n- Mistral AIは、2027年1月からHugging Face上でモデルの重みをオープンに公開する予定である。\n- このプロジェクトは、欧州の企業が製品開発におけるAIのより広範な活用を求めた動きの一環として位置づけられている。",
+    "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/"
+  },
+  {
+    "id": "42c3de0e-c1c5-81ad-bec1-d1c4b23c623e",
+    "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+    "site": "THE DECODER",
+    "published": "2026-12-03T10:02:11.000Z",
+    "fetched": "2026-12-04T00:01:17.705Z",
+    "summary": "NSA、CISA、ONCDが現在の暗号システムに対するAIのリスクを警告\n\n- 米国のNSA、CISA、ONCDは、AIモデルが現在の暗号システムに新たなセキュリティリスクをもたらすと警告し、米企業からAIが暗号化の基礎となる複雑な数学的問題を解決できるとの報告を受けている。\n- 現時点で差し迫った広範な脅威はないとされるが、NSAは国家安全保障システムにおける「耐量子暗号（PQC）」への迅速な移行を求めており、敵対勢力が将来の解読に向けて暗号化データの収集を既に行っていると指摘している。\n- Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの大手企業はこのガイダンスを支持し、新規格への迅速な移行への協力を誓約している。\n- Anthropicのモデルが、米標準化機関が審査中の未導入のPQC署名候補「HAWK」の理論上の弱点を発見したことが背景にあるが、同社はこれが本番システムや他のPQC候補、現在のインターネットセキュリティには影響しないとしている。\n- セキュリティ専門家は量子コンピュータが未完成であることから脅威を過小評価する一方、NSAは将来の高額なハードウェア交換を避けるために迅速な移行を勧告している。",
+    "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/"
+  },
+  {
+    "id": "42c3de0e-c1c5-8148-b809-c509bf35f95d",
+    "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+    "site": "THE DECODER",
+    "published": "2026-12-02T20:37:49.000Z",
+    "fetched": "2026-12-04T00:01:25.060Z",
+    "summary": "著名ハッカーのジョージ・ホッツ氏が、AIの進化のスピードを過小評価していたことを認め、特定のコーディングタスクにおいてAIの能力が自分を超えたと告白しました。かつてコーディングエージェントを「高くつく間違い」と批判していましたが、その姿勢を大きく翻す形となりました。\n\n- 著名ハッカーのジョージ・ホッツ氏が、現在のAIは自分より賢くなったと認めた。\n- GPT-6.2 Astra、Gemini 4 Neon、Claude Fable 5.2などのモデルが、特定のコーディングやGPUカーネルの作成、サーバー構築において自身を凌駕していると述べている。\n- 自身の進歩の過小評価を振り返り、「愚かだった」と率直に認めている。\n- わずか6ヶ月前には、コーディングエージェントを「コストのかかる間違い」と厳しく批判していた。",
+    "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/"
+  },
+  {
+    "id": "42c3de0e-c1c5-818b-a702-fa06f95f1294",
+    "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+    "site": "THE DECODER",
+    "published": "2026-12-02T19:43:05.000Z",
+    "fetched": "2026-12-04T00:01:36.403Z",
+    "summary": "Googleは、リアルタイム音声モデル「Gemini 4 Live」および「Gemini 4 Live Translate」を発表しました。前世代モデルと比較して処理速度や精度が大幅に向上しています。\n\n- Gemini 4 Liveは最初の応答時間が0.39秒と前世代の3倍以上高速化され、調整可能な推論レベルやカメラ・画面の変化に応じて自発的に話すプロアクティブビデオ機能を搭載している。\n- 人工分析のTau-Voice 2.0ベンチマークでは79.6%を記録し、競合他社モデルに続く4位の成績を残している。\n- Gemini 4 Live Translateは、70以上の言語に対応するライブ翻訳の起動時間を2秒未満に半減させ、英語とヒンディー語のような異なる文構造を持つ言語ペアでも翻訳精度が向上している。\n- Google独自のテストでは、Gemini 4 Live Translateは最速の起動時間（1.83秒）と自然な音声、オリジナル音声への高い再現性を実現し、翻訳品質と低レイテンシーの組み合わせでテストされたシステム中最高位に位置づけられている。",
+    "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+  },
+  {
+    "id": "42c3de0e-c1c5-81af-b51c-d86d61ce0fec",
+    "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+    "site": "THE DECODER",
+    "published": "2026-12-02T18:09:49.000Z",
+    "fetched": "2026-12-04T00:01:47.067Z",
+    "summary": "クレイ数学研究所は、AI（Claude）を活用して167年の歴史を持つリーマン予想を証明したアンソロピック社の数学者レヴェント・アルポゲ氏に対し、100万ドルの賞金を授与すべきか判断に迷っている。現在の賞金規則はAIの台頭前に策定されたものであり、受賞者の定義が曖昧であるためである。\n\n- クレイ数学研究所の賞金ルールはAIの存在を想定しておらず、アルポゲ氏、開発元のアンソロピック社、両者、あるいは授与なしのいずれになるか不透明な状況にある。\n- アルポゲ氏はチャットボットのClaudeを用いて素数に関する難問を解決し、自身が初期のアイデアを出し、詳細部分ではAIが圧倒的な性能を発揮したと述べている。\n- 研究所の規定では、論文の発表、2年間の待機期間、そして数学界全体での広く受け入れられることが求められており、正式な判断には時間がかかる見通しである。\n- 同様の問題として、OpenAIがナビ・ストークス方程式の解決策を提案しており、こちらも人間の読める形式ではなく、形式検証言語「Lean」でのみ検証されている。\n- AIによる数学的証明の急進は、AIが数学の発展に貢献するのか、あるいは人間にとって理解が困難になるという「理解のボトルネック」を生むのかについて、数学界の間で議論を呼んでいる。",
+    "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/"
+  },
+  {
+    "id": "42c3de0e-c1c5-81bf-8714-f3185433735a",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "site": "Hugging Face Blog",
+    "published": "2026-12-03T05:01:31.000Z",
+    "fetched": "2026-12-04T00:01:54.862Z",
+    "summary": "VisionPsy2: オンデバイスVLMにおける1B未満の限界への挑戦\n\n- オンデバイスで動作するビジョン言語モデル（VLM）「VisionPsy2」シリーズ（850Mおよび490M）のリリースに関する記事であり、1B（10億）パラメータ未満の領域における性能の限界を押し上げることを目的としています。\n- クラウドレベルの忠実度を持つ「文書理解・高密度OCR」や、高度な「科学的推論・知識グラウンディング」をオンデバイスで実現しています。\n- 「視覚知覚・きめ細かいオブジェクトグラウンディング」や「指示追従・出力信頼性」が大きく向上しており、小型モデルでありながら実用的な高いパフォーマンスを発揮します。\n- VisionPsy2-490Mの開発においては、「幾何学的深さプルーニング（2-Sign Test）」や幅のプルーニング（MLP中心の中間層圧縮）といった高度なプルーニングおよび圧縮エンジニアリングが適用されています。",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+  },
+  {
+    "id": "42c3de0e-c1c5-81dc-9a46-fcd2d07c22df",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "site": "Hugging Face Blog",
+    "published": "2026-12-02T15:06:47.000Z",
+    "fetched": "2026-12-04T00:02:02.220Z",
+    "summary": "EVA-Benchの多言語拡張：英語のスコアが語らないこと\n\n- 従来の音声エージェントの評価は英語が中心であったが、実際のエンタープライズ環境では多言語対応が不可欠であり、英語のみの評価では測定できない固有の課題が存在する。\n- 英語以外の言語では、発音が似た文字と数字の混同、性別に一致しない動詞の使用、異なるスクリプト間でのスペルミスなど、言語特有の失敗が発生する。\n- 新たにリリースされた「EVA-Multilingual」は、9つの言語（英語とその他8言語）を対象に、213のエンタープライズシナリオで音声エージェントを評価できるように拡張された。\n- 多言語による検証の結果、英語のランキングがすべての言語で通用するわけではなく、言語や評価指標によって難易度が大きく異なり、全言語で一貫して正確なシステムは存在しないことが判明した。",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+  },
+  {
+    "id": "42c3de0e-c1c5-817b-ab2e-ef82945e866b",
+    "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-02T18:00:00.000Z",
+    "fetched": "2026-12-04T00:02:10.168Z",
+    "summary": "CodonFM 5Bによるタンパク質発現量向上とバリアント効果予測\n\n- NVIDIAは、治療用RNA設計や遺伝子バリアント解析を支援するため、50億パラメータを持つ2つの新しいオープンRNA基盤モデル「CodonFM-5B」および「CodonFM-5B-CDWT」を発表した。\n- アミノ酸ではなく個別のコドンをトークン化する設計を採用し、従来のアミノ酸ベースのモデルでは区別できなかった同義配列のバリエーションを保持することが可能。\n- CodonFMを活用した設計により、ヒト上皮細胞において、タンパク質発現量が野生型と比較してGFPで約4倍、ルシフェラーゼで約2倍に増加した。\n- ClinVarやCOSMICなどのデータセットを用いた評価において、 pathogenic（病原性）な同義バリアントを良性バリアントから高精度に区別できることが示された。\n- 翻訳効率やタンパク質発現予測のタスクにおいて、EnCodon 5Bモデルが既存の最先端手法を上回る性能を発揮している。",
+    "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/"
+  },
+  {
+    "id": "42c3de0e-c1c5-8106-81bc-db3af6fbc3e4",
+    "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-02T17:00:00.000Z",
+    "fetched": "2026-12-04T00:02:17.692Z",
+    "summary": "NVIDIA Nemotronを用いた科学分野向けAIモデルの精度向上と実践的レシピ\n\n- Nemotron 3.5 Super VLは、科学技術のベンチマークやコーディングにおいて優れた精度と高速な処理を実現する、オープンでカスタマイズ可能なマルチモーダルモデルである。\n- NeMo GymとNVIDIA NeMo RLを活用し、実験データからカスタムの強化学習環境を構築・適用する具体的なポストトレーニングのレシピが提供されている。\n- 薬物代謝予測の事例では、教師あり微調整で精度が12%向上し、その後の強化学習によるポストトレーニングによってさらに17%の向上が達成された。\n- Claude Sonnet 5.5などの強力な教師モデルを用いたオプショナルな蒸留ステップにより、高品質な推論トレースを生成し、強化学習前の学生モデルをウォームスタートさせて収束を加速できる。\n- エージェント型AIを活用した科学研究において、正確性と推論効率を高めることで、複雑で視覚的なワークフローにおけるエラーの蓄積や計算コストの増大を防ぐことが可能になる。",
+    "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/"
+  },
+  {
+    "id": "42c3de0e-c1c5-819d-8375-f27a7d7fb019",
+    "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-02T15:10:00.000Z",
+    "fetched": "2026-12-04T00:02:25.736Z",
+    "summary": "NVIDIA Groq 3 LPXを活用した低レイテンシ量子ワークロードの実行\n\n- NVIDIA Groq 3 LPXは、256基のGroq 3 LPUを搭載したラック式システムであり、予測可能なマイクロ秒レベルのレイテンシで決定論的なAI推論や量子エラー訂正（QEC）のデコーディングを実現する。\n- LPUのアーキテクチャは、フラットなオンチップSRAMメモリ階層とコンパイル時の固定実行スケジュールを採用し、リアルタイムのQECデコーディングに求められる高いスループットと高速な応答時間を提供する。\n- 表面符号および二変量バイシクル符号を用いた検証では、LPU上で実装されたデコーダー（TCBP+UFや相関X+Z Relay-BPなど）が、従来のCPU、GPU、FPGAと同等以上の論理エラー率を達成している。\n- LPUデコーディングは、CPUベースのPyMatchingと比較して1桁以上、GPUベースのRelay-BPと比較して2桁以上低いレイテンシを実現し、FPGA実装に対しても反復あたり14倍の高速化を示す。",
+    "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
+  }
+]
