@@ -1,0 +1,137 @@
+[
+  {
+    "id": "42d3de0e-c1c5-81d2-bb6c-d1addb27af46",
+    "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+    "site": "THE DECODER",
+    "published": "2026-12-04T12:21:26.000Z",
+    "fetched": "2026-12-05T00:00:35.865Z",
+    "summary": "Googleがポスト量子暗号への移行を推進するため、2027年3月までにウェブサイトの暗号化をアップグレードしない場合、Google Chromeで全画面の警告が表示されるようになります。\n\n- Googleは2027年3月15日以降、ルートまたは中間証明書に「ECDSA P-256キー」を使用している証明書チェーンの信頼をChromeで停止する。\n- 対象となるサイトの運営者は、期限までに新しい証明書チェーンへの切り替えが必要であり、対応しない場合、訪問者のChromeブラウザに全画面の警告が表示される。\n- 米国当局（NSA、CISA、ONCD）やドイツのBSIなどは、AIモデルによる暗号解読のリスクを指摘し、量子耐性を持つ暗号への迅速な移行を促している。\n- サイト運営者は、サーバーキーの置き換えやハイブリッドML-KEM鍵交換の採用が推奨されており、Googleは2027年初頭に向けて量子耐性を持つ「Merkle Tree Certificates」の開発を進めている。\n- サイトが影響を受けるかどうかは、PC版Chromeのアドレスバーにあるサイト情報から証明書の詳細を開き、階層内のルートおよび中間証明書を確認することで調べることができる。",
+    "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
+  },
+  {
+    "id": "42d3de0e-c1c5-81b7-8d00-d04e063a0343",
+    "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+    "site": "THE DECODER",
+    "published": "2026-12-04T11:38:39.000Z",
+    "fetched": "2026-12-05T00:00:45.642Z",
+    "summary": "MetaがInstagramとFacebookでAI生成コンテンツの規制を強化\n\n- MetaはInstagramのレコメンド機能において、ラベルの貼られていないリアルなAIコンテンツの表示をブロックし、従来の動画・音声に加え、フォトリアルな画像にもAIラベルの付与を義務付けた。\n- クリエイター自身によるラベル付けが求められ、ラベルがない場合は投稿のリーチが制限されるほか、違反を繰り返すとプロフィール全体のレコメンド対象から外される。\n- Facebookにおいても、「AI creator」タグを「AI-generated Page」に変更し、AI生成人物を掲載しながらラベル付けをしていないページのリーチを絞る措置をとる。\n- AIコンテンツの検知にはC2PAやIPTCといった技術的標準やメタデータが活用されるが、誤判定のリスクもあるため、今後はシステムがAI信号を検知した際にクリエイターへ事前警告する機能も導入される予定である。",
+    "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
+  },
+  {
+    "id": "42d3de0e-c1c5-8193-85c0-c1f48952ebe9",
+    "title": "Confidential Anthropic and  OpenAI research prompted the call to move to post-quantum cryptography",
+    "site": "THE DECODER",
+    "published": "2026-12-04T11:27:36.000Z",
+    "fetched": "2026-12-05T00:00:53.959Z",
+    "summary": "OpenAIとAnthropicによる非公開のAI研究が、既存の暗号規格への脅威を示唆したため、ポスト量子暗号への移行を急ぐ呼びかけを引き起こした。\n\n- OpenAIとAnthropicの未公開研究の成果によって、US当局やテック企業が暗号化に関する新たな警告を発する事態となった。\n- 今回の新しい発見は、ウェブサイトやオンラインバンキングで使われている「RSA-2048」標準ではなく、現在使用されている他のアルゴリズムに影響を及ぼすものである。\n- NSA（米国家安全保障局）は以前、両社に対して暗号研究の一時停止と、局と連携する少人数チームへの限定を要請していた。\n- 脆弱性の露呈による攻撃のリスクを防ぐため、具体的な詳細については非公開とされている。\n- 当局側は差し迫った危険はないとしているが、業界関係者は懸念を解消するため、米国政府に対してさらなる明確化を強く求めている。",
+    "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+  },
+  {
+    "id": "42d3de0e-c1c5-81a7-acf0-da73290c5b1c",
+    "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+    "site": "THE DECODER",
+    "published": "2026-12-04T11:23:35.000Z",
+    "fetched": "2026-12-05T00:01:04.368Z",
+    "summary": "OpenAI、潜在的なIPOを前に自主予測の売上高を約20%下回る\n\n- OpenAIの11月末時点の年間換算売上高は500億ドルであり、社内の四半期予測を約20%下回った。\n- 売上伸び悩みの主な原因は「GPT-6.2」のロールアウトが芳しくなかったことにあるとされている。\n- 競合のAnthropicがコーディングやAI生産性ツール分野でリードし、多額の資金調達（IPO）を成功させたことで、OpenAIは厳しい状況に置かれている。\n- OpenAIは資金調達ラウンドの規模縮小を余儀なくされる一方、ChatGPTでの広告事業拡大や、サイバーセキュリティ分野向けの新型モデルの準備、EU圏でのAIエージェント「Dots」のリリースなどを進めている。",
+    "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+  },
+  {
+    "id": "42d3de0e-c1c5-817c-9878-f3ee51138d3b",
+    "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+    "site": "THE DECODER",
+    "published": "2026-12-04T10:17:36.000Z",
+    "fetched": "2026-12-05T00:01:16.252Z",
+    "summary": "Alibabaが新型オープンAIモデル「Qwen4-35B-A3B」を発表、タスク実行コストが前モデルの約6分の1に大幅低下\n\n- **低コストと高効率なタスク実行**：1タスクあたり0.55ドルで実行可能となり、前モデル（Qwen3.8-27Bの3.53ドル）の約6分の1の安さを実現した。\n- **モデルの構造と特徴**：フラグシップモデル「Qwen4-Max」と同じアーキテクチャを共有しつつ、35億のアクティブパラメータ（総パラメータ数350億）を採用。最大100万トークンの入力処理に対応し、推論の度合いを段階的に調整できる。\n- **優れた性能とベンチマーク**：Artificial Analysisのインテリジェンスインデックスで25点を獲得し、150億パラメータ未満（※原文の翻訳に基づく）のモデルの中で最も強力とされる。\n- **利用形態とライセンス**：Apache 2.0ライセンスの下で重み（ウェイト）が公開されており、OllamaやvLLM、SGLangを使用してローカル環境での実行が可能であるほか、Qwen Cloud経由でAPIも提供されている。",
+    "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"
+  },
+  {
+    "id": "42d3de0e-c1c5-81c7-9654-eac415cc56e8",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "site": "Hugging Face Blog",
+    "published": "2026-12-04T00:00:00.000Z",
+    "fetched": "2026-12-05T00:01:30.655Z",
+    "summary": "AlibabaのQwenチームが、「Qwen4-35B-A3B」をHugging Faceでリリースしたことを発表する記事です。\n\n- 次世代のハイブリッド設計を採用した、ネイティブマルチモーダルなMixture-of-Experts（MoE）モデルである。\n- パラメータ数は総計約35Bで、1トークンあたり約3.8Bがアクティブになる効率的な設計となっている。\n- Transformers、llama.cpp、MLX、SGLang、vLLMなど、多様な推論プラットフォームをサポートしている。\n- TRLを用いたサイバー防御のための強化学習パイプラインなど、高度なトレーニングや活用手法が紹介されている。\n- AWS SageMaker AIやGoogle Cloudなど、主要なクラウド環境でのデプロイに対応している。",
+    "url": "https://huggingface.co/blog/qwen4"
+  },
+  {
+    "id": "42d3de0e-c1c5-8150-a00c-f736959ce167",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "site": "Hugging Face Blog",
+    "published": "2026-12-03T15:55:32.000Z",
+    "fetched": "2026-12-05T00:01:40.230Z",
+    "summary": "Molmo 3：オープンな視覚言語モデルに3D理解とグラウンディングをもたらす\n\n- Allen Institute for AI（Ai2）が、オープンな重み、データ、コードを持つ視覚言語モデルファミリー「Molmo 3」を発表した。\n- シーンの幾何学的理解、3Dグラウンディング、空間・身体的推論を統合し、物体の距離推定、表面の向きの特定、複数カメラ間での同一地点の認識などが可能である。\n- 自然言語による指示から、ポイント、セグメンテーションマスク、3Dバウンディングボックスを用いて物体を正確に識別できる。\n- 評価において、ポイントから深度や法線を予測するタスクで一部のクローズドモデルを上回り、2D・3Dのマルチビューポインティングや空間的質問応答のベンチマークで優れた性能を示している。\n- ロボット工学、拡張現実（AR）、3D再構築など、空間把握が不可欠な分野での活用が期待される。",
+    "url": "https://huggingface.co/blog/allenai/molmo3"
+  },
+  {
+    "id": "42d3de0e-c1c5-812c-80b3-fed05267488d",
+    "title": "v0.40.21",
+    "site": "Ollama Blog",
+    "published": "2026-12-04T05:22:25.000Z",
+    "fetched": "2026-12-05T00:01:47.528Z",
+    "summary": "v0.40.21のリリースノート\n\n- Alibabaの新しいAIモデル「Qwen4-35B-A3B」が新たに使用可能になりました。\n- CUDAのWOAプリセットに「sm120」が追加され、ビルド環境がアップデートされました。\n- llama.cppのバージョンが「b12973」に更新されました。\n- show APIのドキュメントにライセンスフィールドに関する説明が追加されました。\n- 新たに2名のコントリビューター（@mintlify[bot]氏、@sarahwu185氏）が貢献を行いました。",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21"
+  },
+  {
+    "id": "42d3de0e-c1c5-817d-af60-de38822ec049",
+    "title": "v0.40.21-rc0",
+    "site": "Ollama Blog",
+    "published": "2026-12-04T00:29:06.000Z",
+    "fetched": "2026-12-05T00:01:58.008Z",
+    "summary": "v0.40.21-rc0\n\n- llama.cppのバージョンが「b12973」に更新された\n- プルリクエスト番号「#20145」に関連するアップデートである\n- リリース候補版（rc0）としての更新内容が含まれている",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0"
+  },
+  {
+    "id": "42d3de0e-c1c5-8112-b894-c09055d688c7",
+    "title": "v0.40.20",
+    "site": "Ollama Blog",
+    "published": "2026-12-04T01:22:45.000Z",
+    "fetched": "2026-12-05T00:02:08.823Z",
+    "summary": "v0.40.20\n\n- Googleの高度な医療用AIモデル「Medgemma 2」が追加され、コマンドで簡単に実行可能になった。\n- Ai2のオープンな視覚言語モデル「Molmo 3（4B・8B）」が追加され、マルチ画像や3D空間理解、ポインティング機能などが強化された（Apple siliconに対応）。\n- Apple silicon環境でのチャットの復元ポイント保持や、バッチリクエスト時の推論高速化など、パフォーマンスが改善された。\n- Gemma 4の画像予算の拡張やツール呼び出しの仕様変更が行われた。\n- OpenAI互換の補完エンドポイントの変更や、MLX・llama.cppのアップデートが実施された。",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20"
+  },
+  {
+    "id": "42d3de0e-c1c5-818b-bf9a-ca62c84fc586",
+    "title": "v0.40.20-rc3",
+    "site": "Ollama Blog",
+    "published": "2026-12-03T19:31:14.000Z",
+    "fetched": "2026-12-05T00:02:18.233Z",
+    "summary": "v0.40.20-rc3のリリースにおける主な変更点として、サーバー機能のアップデートが実施されました。本バージョンでは、新しいビジョン言語モデルである「molmo3」のグラウンディング（画像上の位置特定）機能が新たに追加されています。このアップデートにより、サーバー側での画像認識や位置情報の処理能力が向上し、関連するAIタスクの精度や利便性の向上が期待されます。今回のリリースは、開発者やユーザーがより高度な視覚的推論機能をシステムに組み込むための重要な改善となっています。\n\n- サーバー機能に「molmo3」のグラウンディングサポートを追加\n- 画像認識や位置特定の処理能力が向上\n- 関連するAIタスクの精度と利便性の向上",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3"
+  },
+  {
+    "id": "42d3de0e-c1c5-81cb-a83b-ff7d531c4f0b",
+    "title": "v0.40.20-rc2",
+    "site": "Ollama Blog",
+    "published": "2026-12-03T16:46:00.000Z",
+    "fetched": "2026-12-05T00:02:27.994Z",
+    "summary": "v0.40.20-rc2\n\n- 機械学習フレームワークのMLXに、新しい「molmo3」モデルが新たに追加されました。\n- このアップデートにより、MLX環境下でmolmo3モデルを利用した開発や実験が可能になります。\n- 該当するプルリクエスト（#20126）が統合され、最新のリリース候補版（v0.40.20-rc2）に反映されました。",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2"
+  },
+  {
+    "id": "42d3de0e-c1c5-8176-965a-f23128bcf79a",
+    "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-03T18:00:00.000Z",
+    "fetched": "2026-12-05T00:02:38.982Z",
+    "summary": "NVIDIA CUDA 13.5におけるタイルコードとSIMTライブラリの統合機能と活用事例\n\n- CUDA 13.5のプレビュー機能により、タイルカーネルから対応するNVIDIA SIMTライブラリのデバイス関数を直接呼び出し、グローバルメモリを介した中間データのやり取りを回避できるようになった。\n- コンパイラはライブラリに含まれるtilelibファイルを使用し、MathDx Tile、NVSHMEM、NVIDIA Warpなどのライブラリから、タイル形状やデータ型、ターゲットGPUに適合する実装を選択する。\n- C++およびcuTile Pythonの両方に対応しており、Pythonではモジュールや`foreign_call`を通じてライブラリ関数を呼び出すことが可能である。\n- 3D FFTの実装では、cuFFTDxとNVSHMEMのタイルAPIを組み合わせることで、最大64基のGPUにおいて既存のcuFFTMpに匹敵するパフォーマンスを実現している。\n- 表面再構築の例では、Tensor Coreによる行列積、レイキャスティング、三角ソルブなどを単一のカーネルに統合し、TF32を使用することで実行時間を1.5倍から2.8倍に短縮している。",
+    "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/"
+  },
+  {
+    "id": "42d3de0e-c1c5-812b-ba21-dd29a0b66824",
+    "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-03T17:56:44.000Z",
+    "fetched": "2026-12-05T00:02:48.947Z",
+    "summary": "AIファクトリーのソフトウェアスタックをハードウェアの納入前に検証する方法\n\n- NVIDIA MokkaとDSX Airシミュレーションプラットフォームを使用することで、実際のGPUハードウェアが手元になくても、Kubernetes環境などでGPUソフトウェアスタックの検証が可能になる。\n- NVIDIA Mokkaは、CPUノード上でGPU、SuperNIC、スイッチファブリックなどを模擬し、「nvidia-smi」や「GPU Operator」などの未変更ツールをそのまま動作させることができる。\n- NVIDIA DSX Airプラットフォーム上でMokkaを実行することで、現実的なネットワークトポロジ、NVLinkドメイン、マルチノードのスケール感を反映したシミュレーションが行える。\n- GB300、H100、B200を含む8種類のGPUプロファイルがHelmチャートに同梱されており、仮想環境下での障害テスト（Xidエラーの注入）やスケール限界の確認、CIパイプラインによる運用テストなどを物理デプロイ前に事前実施できる。",
+    "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
+  },
+  {
+    "id": "42d3de0e-c1c5-816c-b2ce-fd7babd7f4c6",
+    "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-03T15:00:00.000Z",
+    "fetched": "2026-12-05T00:02:58.713Z",
+    "summary": "NVIDIA Alpamayoによる推論ベースのロボットナビゲーションの拡張\n\n- NVIDIA Alpamayo 2 Edgeは、カメラ映像と自然言語の指示から移動経路を予測する、20億パラメータの視覚・言語・行動モデルである。\n- 本モデルは、小規模でありながら、屋内外のナビゲーションベンチマークにおいてトップの成功率を達成している。\n- 人型ロボット向けには、Unitree G1のデモデータを用いた教師ありファインチューニングにより、目標達成率の向上が確認されている。\n- オフロードや採掘現場などの産業車両向けとしても、ゼロショットナビゲーションやファインチューニングによる軌道精度の改善を実現している。\n- 混合エキスパート（MoE）のトレーニング手法を導入し、専門的な運転エキスパートを統合することで、オフロード性能とオンロード精度の両立を図っている。",
+    "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
+  }
+]
