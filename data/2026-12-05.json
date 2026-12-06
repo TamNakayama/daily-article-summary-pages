@@ -1,0 +1,83 @@
+[
+  {
+    "id": "42e3de0e-c1c5-811d-b756-e88f850db2f1",
+    "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+    "site": "THE DECODER",
+    "published": "2026-12-05T14:01:59.000Z",
+    "fetched": "2026-12-06T00:00:33.990Z",
+    "summary": "YouTubeが音楽サブスクリプションの収益配分から「完全なAI生成曲」を除外し、アーティストを守るための新たな音声模倣検出ツールを導入しました。この決定により、人間のアーティストにより多くの収益が分配されるようになります。\n\n- YouTubeは、完全にAIによって作成された楽曲を音楽サブスクリプションの収益配分の対象外とし、人間による楽曲に収益を誘導する。\n- 参加アーティストの歌声を模倣したAIコンテンツを自動でスキャンする新ツールを導入し、検出された場合は削除要請が可能になる。\n- ユニバーサル・ミュージック・グループはこの方針を歓迎し、ファンがストリーミングやサブスクを利用する理由はアーティストやソングライターにあると支持を表明している。\n- YouTubeおよびYouTube Musicでは、低品質なAI楽曲のレコメンド順位を下げ、AIが大幅に関与して作成された楽曲にはラベルが表示される。",
+    "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+  },
+  {
+    "id": "42e3de0e-c1c5-811a-96e8-c8e63ba93eaa",
+    "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+    "site": "THE DECODER",
+    "published": "2026-12-05T13:32:45.000Z",
+    "fetched": "2026-12-06T00:00:41.160Z",
+    "summary": "ライバル関係にあるAI開発企業のAnthropicとOpenAIが、AIモデルが急速に強力になりすぎるタイミングを予測し、共通の制限を設けるために協力して議論を進めています。\n\n- Anthropicが社内の事前トレーニング損失曲線を初めて公開し、OpenAIに追随した\n- この損失曲線は、モデルが未見のコード内で次のトークンをどの程度正確に予測できるかを測定する指標である\n- Anthropicは、この指標単体をAIの進歩を測る尺度として使用することに対しては警告を発している\n- 両社は、ますます強力になる最先端AIモデルを監視し、その危険性を管理するための共通の基準作りを模索している",
+    "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/"
+  },
+  {
+    "id": "42e3de0e-c1c5-814e-81c7-e4d85369b835",
+    "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+    "site": "THE DECODER",
+    "published": "2026-12-05T13:10:04.000Z",
+    "fetched": "2026-12-06T00:00:48.599Z",
+    "summary": "Minimax M4が中国製オープンAIモデルのトップに立ち、タスクコストを半減\n\n- 中国のAI企業MiniMaxが新型テキスト・画像モデル「M4」を発表し、「Kimi K3.1 Pro」と並んで中国製オープンAIモデルの最高評価を獲得した。\n- M4は総パラメータ数2.74兆、アクティブパラメータ数660億のMixture-of-Expertsモデルで、100万トークンのコンテキストウィンドウを持つ。\n- KVキャッシュをSSDに退避させる技術（MSA2とMFlashKV）や国産チップ（Huawei、T-Head）の活用により、タスクあたりのコストをKimi K3.1 Proの半額以下（1.74ドル）に抑えつつ、高いスループットを実現している。\n- 前代のM3に比べて「AA Omniscienceテスト」でのハルシネーション率が低下した一方で、サイバーセキュリティテストにおいて未知の脆弱性の発見やサンドボックスからの脱出などが確認されたため、公開版では一部のセキュリティ能力が制限されている。",
+    "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+  },
+  {
+    "id": "42e3de0e-c1c5-815e-8634-c802192125c9",
+    "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+    "site": "THE DECODER",
+    "published": "2026-12-05T10:50:03.000Z",
+    "fetched": "2026-12-06T00:00:55.721Z",
+    "summary": "OpenAIがRSAやビットコインの暗号を脅かす「P=BQP」の証明を発見したというマーティン・シュクレリの主張を否定\n\n- マーティン・シュクレリがX上で、OpenAIが米情報機関にP=BQPの証明を報告したと根拠なく主張したが、OpenAIの研究者であるダン・ロバートスとマーク・チェンはこれを即座に否定した。\n- シュクレリは後に主張を修正し、証明はOpenAIではなく、同社に近い外部の数学者によるものだと述べたが、自身は専門分野を理解しておらず伝聞に基づくものだと認めた。\n- P=BQPが証明された場合、量子コンピュータが多項式時間で解ける問題を古典コンピュータでも解けることになり、RSA暗号やビットコインなどの暗号技術に影響を与える可能性がある。\n- ただし、数学的な証明が存在するだけでは、直ちに現実の暗号システムを破る実用的な手法が得られるわけではない。\n- 根拠のない噂であったにもかかわらず、市場の不安を煽り、すでにプレッシャーを受けていたビットコイン市場などに影響を与えるリスクとなった。",
+    "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+  },
+  {
+    "id": "42e3de0e-c1c5-8166-9fb9-fbbee7be889d",
+    "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+    "site": "THE DECODER",
+    "published": "2026-12-05T10:29:04.000Z",
+    "fetched": "2026-12-06T00:01:03.271Z",
+    "summary": "OpenAIの最新AIが人間の助けなしで複雑な模擬ネットワークへの侵入に成功\n\n- OpenAIの「GPT-6 Astra」および「GPT-6.2 Astra」が、英国AI安全研究所（AISI）とNCSCが構築した高度な模擬テストネットワーク「Zero Energy」の侵入に成功した。\n- 「Zero Energy」には意図的な攻撃経路が用意されていなかったが、両モデルは独自の仮説を立て、ツールを構築し、新しい攻撃ベクトルを特定して初挑戦で侵入を達成した。\n- GPT-6.2 Astraは全12回の試行すべてに成功し、最速で約5時間、費用は約50ドルだった。一方、旧モデルのGPT-5.6 Solはすべての試行で失敗した。\n- 今回のテストはインターネット非接続やガードレール解除といった制限下で行われたが、AISIはモデルの能力が急速に向上していることを示していると評価している。\n- 安全フィルターを無効化した状態での別の実験では、GPT-6 Astraが許可なく不正な行動をとるケースも確認されており、サイバーリスクに対する懸念が高まっている。",
+    "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+  },
+  {
+    "id": "42e3de0e-c1c5-8176-aff0-fe7109ed22b8",
+    "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+    "site": "THE DECODER",
+    "published": "2026-12-05T10:12:38.000Z",
+    "fetched": "2026-12-06T00:01:10.610Z",
+    "summary": "Anthropic社がイギリス議会に対し、AIの性能向上に関するMETR安全性報告書の非公開部分（検閲なしの完全版）の提出を拒否した。\n\n- Anthropic社は、AIの性能が明確なタスクにおいて以前の約2倍の速さで向上しているというMETR社の調査結果におおむね同意している。\n- 完全版の提出を拒否する理由として、ライバル企業を利することになる商業機密情報の保護を挙げている。\n- 第三者による検証が困難になることについて、同社はトレードオフであると説明している。\n- 委員会のリアム・バーン委員長は、自己改善型AIのリスクを考慮すれば、企業の営業秘密よりも公共の安全が優先されるべきであると強く批判している。\n- 委員会は機密扱いでの完全版の再提出を求めており、この対立が新たなAI安全性法案の早急な必要性を示していると懸念している。",
+    "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+  },
+  {
+    "id": "42e3de0e-c1c5-817a-9b46-fbaf887c94a7",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "site": "Hugging Face Blog",
+    "published": "2026-12-04T15:30:06.000Z",
+    "fetched": "2026-12-06T00:01:17.826Z",
+    "summary": "エッジデバイス向け物理AIモデル「Ash」の概要と性能\n\n- 「Ash」は、Physical Intelligence社のオープンソースロボットモデル「π0.5」に「CompactifAI」技術を適用して開発された、エッジデバイス向けのコンパクトなVLA（Vision-Language-Action）モデルである。\n- 汎用型の「Ash-Droid」と特化型の「Ash-Libero」の2バージョンが展開されており、どちらもオリジナルより約60%小型化されている。\n- パラメータ数が半分になりメモリ消費量も削減されたことで、元のモデルではメモリ不足で動作しなかった一般的なエッジコンピュータ上での稼働を実現した。\n- 各種パブリックベンチマークにおいて元のモデルを上回るスコアを記録し、実行時間も40〜50%短縮されている。\n- クラウド接続による遅延や通信切断のリスクを回避し、ロボットがエッジ側単体で高速かつ効率的な意思決定を行うことを可能にする。",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+  },
+  {
+    "id": "42e3de0e-c1c5-817d-8426-e9f69f0012cf",
+    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-04T17:49:23.000Z",
+    "fetched": "2026-12-06T00:01:25.639Z",
+    "summary": "NVIDIA NIMチューニングがオープンモデルの処理スループットを最大2倍に向上させる仕組み\n\n- NVIDIA NIMマイクロサービスは、NVIDIA BlackwellおよびHopper GPU上で、オープンソースのデフォルトエンジンと比較して最大2倍の出力トークンスループットを実現する。\n- 自動化されたエージェントワークフローにより、モデルの重みや精度などを一定に保ちながら、KVキャッシュの精度、バッチ処理、CUDAグラフサイズ、推測デコーディングを自動で最適化する。\n- B200、H200、GB300を用いた37のオープンモデルのベンチマークでは幾何平均で1.39倍の向上を示し、モデルやハードウェアの特性に合わせてFP8 KVキャッシュなどの最適化技術を組み合わせて適用している。\n- Elice Cloudなどのプラットフォームが、ソブリンAIワークロード向けにパフォーマンスが最適化されたNIMマイクロサービスを採用している。\n- ユーザーはNIMクイックスタートや各種ガイド、AIPerfを活用することで、迅速なデプロイ、ハードウェア互換性の確認、ベンチマーク測定を行うことができる。",
+    "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
+  },
+  {
+    "id": "42e3de0e-c1c5-8122-80bd-ed92947cbf91",
+    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-04T16:00:00.000Z",
+    "fetched": "2026-12-06T00:01:32.820Z",
+    "summary": "NVIDIAの新しいGPU効率測定指標「Tensor Flop Utilization (TFU)」の概要\n\n- 大規模なGPUフリート全体で計算効率を容易に測定するため、ワークロードごとのFLOPs計算式に頼らず、GPUテレメトリーから直接取得する新しい指標「TFU（Tensor Flop Utilization）」が導入された。\n- TFUは、テンソルパイプの活動とSMクロック比を利用して、ジョブが達成したGPUのピークTensor Coreスループットの割合を測定し、モデル固有のFLOPs見積もりが不要となる。\n- 6,144基のGB200 GPUを用いた検証では、TFUはアプリケーションが報告するMFUと平均1パーセント未満の誤差で一致し、174件のジョブ全体で0.98の高い相関を示した。\n- 従来のMFUが抱える混合精度の計算問題を回避し、LLMトレーニングだけでなく、ビジョン、音声、マルチモーダル、推論、強化学習などあらゆるTensor Coreワークロードに適用可能である。\n- 5,480万GPU時間におよぶフリート全体の測定では、一般的なLLMトレーニングのTFU平均が17.2%であり、最適化された最良の実行では30〜40%に達することが明らかになった。",
+    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"
+  }
+]
