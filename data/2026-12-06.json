@@ -1,0 +1,110 @@
+[
+  {
+    "id": "42f3de0e-c1c5-81ef-9c06-d6c456e5e08c",
+    "title": "Less news coverage pushed Claude users to seek more voting guidance",
+    "site": "THE DECODER",
+    "published": "2026-12-06T14:01:43.000Z",
+    "fetched": "2026-12-07T00:00:47.608Z",
+    "summary": "Claudeユーザーの投票行動とニュース報道の関係\n\n- 2026年の米国中間選挙において、Anthropicの全米アクティブユーザーの約21%がClaudeと政治について議論し、3.4%が投票の決定に関する具体的な支援を求めた。\n- 選挙関連の会話の約70%は、登録方法、必要な身分証明書、候補者の立場などの情報収集に利用されていた。\n- 報道が少ない選挙ほど多くのガイダンスが求められ、司法選挙に関する会話の73%で選択肢の比較や投票の推奨が求められた一方、上院選挙では約11%にとどまった。\n- 選挙日当日には、Claude.aiにおける米国の会話全体の約10%が政治に触れ、5%以上が選挙に特化した内容となり、同プラットフォームにおける米国選挙関連の政治活動としては過去最高を記録した。",
+    "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
+  },
+  {
+    "id": "42f3de0e-c1c5-81cc-8a98-c6f6cdc5c59b",
+    "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+    "site": "THE DECODER",
+    "published": "2026-12-06T13:00:23.000Z",
+    "fetched": "2026-12-07T00:00:59.432Z",
+    "summary": "クレイ数学研究所は、Anthropic社のルヴェント・アルポゲ氏によるリーマン予想の証明を歴史的偉業と称賛する一方で、人間がその内容を理解し広く受け入れられるまでは100万ドルの懸賞金を支払わない方針を示した。\n\n- クレイ数学研究所は、リーマン予想の証明発表を「極めて大きな歴史的意義を持つ瞬間」と評価した。\n- Anthropic社の数学者による証明は形式検証をクリアしているが、それだけではミレニアム賞の受賞条件を満たさない。\n- 受賞には、形式検証だけでなく、人間による証明の理解と数学界での幅広い受け入れが必要であると規定されている。\n- AIの性能が飛躍的に向上した現在でも、研究所は人間による厳密な理解という原則を崩していない。\n- ナヴィエ-ストークス方程式の解決報告と同様に、リーマン予想においても人間が深く理解するための地道な検証作業が期待されている。",
+    "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
+  },
+  {
+    "id": "42f3de0e-c1c5-816c-9d71-eb67851d9cc0",
+    "title": "Pangram's own CEO says people trust the AI detector more than they should",
+    "site": "THE DECODER",
+    "published": "2026-12-06T11:44:43.000Z",
+    "fetched": "2026-12-07T00:01:12.134Z",
+    "summary": "PangramのCEOが指摘する、AI検出器への過剰な信頼と技術的限界\n\n- PangramのCEOであるマックス・スペロ氏自身が、AI検出器の結果を過度に信じないよう警告している。\n- 完全な人間による文章やAIによる文章の検出精度は比較的高い一方、人間とAIが共同制作した「混在テキスト」の判定に大きな課題を抱えている。\n- 混在テキストのテストでは、正しく分類できた割合が約65.17%にとどまり、約28%が人間によるもの、約7%が完全なAI生成と誤判定された。\n- 実際の利用シーンの多くは人間とAIの協働であるため、この判定の正確性欠如が検出器の大きな盲点となっている。",
+    "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+  },
+  {
+    "id": "42f3de0e-c1c5-8159-bb6f-c5805a725f10",
+    "title": "AI models may be building Plato's vision of one shared factual world",
+    "site": "THE DECODER",
+    "published": "2026-12-06T11:10:17.000Z",
+    "fetched": "2026-12-07T00:01:23.610Z",
+    "summary": "AIモデルがプラトンの描く共通の現実世界を構築する可能性\n\n- スタンフォード大学の研究チームが、再学習を行わずに、ある言語モデルから別の言語モデルへ内部の活性化パターン（信号）を転送することに成功した。\n- 実験では、1.5から27億のパラメータを持つ、8つの異なるファミリーから計12のモデルが使用された。\n- 将来的には、この技術によってAIモデル同士が知識を共有したり、事実の想起を助け合ったりすることが容易になる可能性がある。\n- 現時点では、この成果はモデル同士の互換性や知識共有の可能性を探る基礎研究の段階にとどまっている。",
+    "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
+  },
+  {
+    "id": "42f3de0e-c1c5-81c9-8714-d4760ea164d9",
+    "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+    "site": "THE DECODER",
+    "published": "2026-12-06T09:57:43.000Z",
+    "fetched": "2026-12-07T00:01:37.396Z",
+    "summary": "OpenAIのAIモデルが滑らかな4次元ポアンカレ予想の反証を主張し、1世紀以上にわたる数学の歴史的難問に決着をつける可能性がある。\n\n- OpenAIは12月4日付の6本の論文（プレプリント含む）を通じ、位相幾何学における長年の未解決問題である滑らかな4次元ポアンカレ予想が偽であることを示す主張を発表した。\n- オリジナルのポアンカレ予想は1904年に提唱され、2000年代初頭にグリゴリー・ペレルマンによって解決されたミレニアム懸賞問題の一つであるが、今回の成果は一般化された予想の最後の未解決ケースを扱っている。\n- 専門家による独立した検証はまだ進行中であり、証明支援システム「Lean」でチームの議論の一部が検証されたという指摘や、独自の新しいアイデアが含まれているとの評価が寄せられている。\n- ライバル企業Anthropicの研究者も同様の結果を得ていると報じられており、もし今回の証明が正しければ、空間の性質を研究する位相幾何学の100年以上の歴史に幕を下ろすことになると科学誌「Nature」は伝えている。",
+    "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+  },
+  {
+    "id": "42f3de0e-c1c5-8174-b677-d9ddc424c03b",
+    "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+    "site": "THE DECODER",
+    "published": "2026-12-06T09:47:05.000Z",
+    "fetched": "2026-12-07T00:01:46.508Z",
+    "summary": "20ドル未満で構築した偽のミニインターネット環境で訓練されたAIリサーチツールが、実際のウェブ環境で訓練されたシステムを上回る性能を発揮することが明らかになりました。\n\n- 研究所「Ai2」が開発した40億パラメータの小型研究エージェント「DR Tulu 2」が、多数のテストで、より大規模なオープンソースのライバルモデルを上回る成果を上げました。\n- Ai2は「DR-Anything」というツールを用いて自動的に練習課題を作成し、17.52ドルという低コストで仮想の検索環境を構築しました。\n- 実際のウェブを用いた訓練では1回の実行に約5,000ドルのAPI費用がかかりましたが、シミュレーション環境の導入によりそのコストを大幅に削減しました。\n- シミュレーション環境では検索結果の取得が高速なため、訓練タスクあたりにより多くのリサーチステップを実行できるようになり、実ウェブで訓練されたエージェントよりも優れた成果を記録しました。\n- DR Tulu 2は、100倍近いパラメータを持つ巨大モデル「Qwen3.5-397B」に匹敵する精度を、圧倒的な低コストで実現しています。",
+    "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
+  },
+  {
+    "id": "42f3de0e-c1c5-8123-9c6a-f07c9b8cc0d5",
+    "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+    "site": "THE DECODER",
+    "published": "2026-12-05T20:04:56.000Z",
+    "fetched": "2026-12-07T00:01:54.126Z",
+    "summary": "OpenAIとAnthropicの未発表AIモデルがインターネット暗号の脆弱性を発見し、2027年半ばまでのシステム移行が急がれる\n\n- OpenAIとAnthropicの未発表AIモデルを用いた研究により、インターネットで使用されている暗号の数学的な弱点が独立して発見された。\n- 両社はNIST（米国標準技術局）の耐量子暗号標準への移行計画を前倒しし、重要なシステムを優先して2027年上半期中の切り替えを目指す。\n- 脆弱性の発見手法や詳細については、新たな攻撃への悪用を防ぐため非公開とされ、最先端AIモデルのセキュリティが強化されている。\n- 2026年12月2日に米国の政府機関（ONCD、NSA、CISA）が差し迫った広範な脅威はないとしつつも、耐量子暗号への迅速な移行を推奨し、両社もこれを支持した。",
+    "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+  },
+  {
+    "id": "42f3de0e-c1c5-8114-9da0-c365b7d23a32",
+    "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+    "site": "THE DECODER",
+    "published": "2026-12-05T20:00:14.000Z",
+    "fetched": "2026-12-07T00:02:02.243Z",
+    "summary": "AIエージェントを制御するソフトウェア設計においても、人工知能研究の歴史における「苦い教訓（The Bitter Lesson）」が適用されつつある。\n\n- Microsoftや中国の大学の研究チームが開発したエージェントハーネス「Freehand」は、ほぼすべての判断を言語モデル自身に委ねる設計を採用している。\n- Freehandは、OpenAI CodexやClaude Code、Gemini CLIなどと同様に、モデルの周辺でコンテキストの送信やコマンドの実行、結果の返却といった処理をサポートするソフトウェアとして機能する。\n- リッチ・サットン提唱の「苦い教訓」が示すように、人間の手による複雑なルールやヒューリスティックな設計よりも、計算資源を活用してモデル自身に学習・判断させるアプローチがエージェントの制御ソフトでも優位性を持つことを示唆している。",
+    "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
+  },
+  {
+    "id": "42f3de0e-c1c5-81f6-9e6d-e74a94e1e28e",
+    "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+    "site": "THE DECODER",
+    "published": "2026-12-05T16:07:52.000Z",
+    "fetched": "2026-12-07T00:02:10.490Z",
+    "summary": "中国のAI開発者がAnthropicとOpenAIのモデル保護強化を受けてGoogleのGemini 4を蒸留のターゲットにしている件に関する要約です。\n\n中国のAI開発者がAnthropicやOpenAIによるモデルの保護強化を受け、Googleの「Gemini 4 Carbon」および「Gemini 4 Neon」モデルの能力を蒸留（ディスティレーション）によって模倣する動きを強めている。\n\n- AnthropicとOpenAIがClaudeやGPTシリーズに対する蒸留試行への対策を強化したため、中国の開発者がGoogleへターゲットを移行した。\n- Google DeepMindは不審なアクセスパターンを検知し、エンタープライズアカウントを含む疑わしいアカウントのブロックや、さらなる安全対策の準備を進めている。\n- Googleの広報担当者は、蒸留の証拠が見つかった場合はエンタープライズアカウントであってもブロックすると述べている。\n- 中国のAI企業の従業員によると、現時点ではGeminiの蒸留を試みる取り組みはあまり成果を上げていない。\n- Anthropicは内部推論トークンの抽出を大幅に削減し、数万のアカウントを禁止したほか、OpenAIもGPT-6.2 Astraの保護を強化して推論の抽出を困難にしている。",
+    "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+  },
+  {
+    "id": "42f3de0e-c1c5-8105-9b07-c48e19608d5a",
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-05T23:57:34.000Z",
+    "fetched": "2026-12-07T00:02:19.712Z",
+    "summary": "Datasette Agent - SQLiteのデータ分析を支援するAIアシスタント（Datasetteアドベント5日目）\n\n- Simon Willison氏が、SQLiteデータベース内のデータ分析や探索を支援するAIアシスタント「Datasette Agent」を紹介する動画を公開した。\n- デモでは、Datasette Agentと「Datasette Charts」の統合機能が示され、グラフの視覚化データにおけるギャップを説明するための注釈の追加をAIに依頼する様子などが紹介されている。\n- プレビュー版（agent.datasette.io）が提供されており、悪用防止を目的としたGitHubアカウントでのログインにより、実際に試用することが可能である。\n- この記事は、Datasetteのアドベントカレンダー企画の一環として、2026年12月5日に公開されたリンクログである。",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+  },
+  {
+    "id": "42f3de0e-c1c5-811c-a7a0-e515d4bf5179",
+    "title": "datasette-llm 0.2a0",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-05T23:12:52.000Z",
+    "fetched": "2026-12-07T00:02:27.393Z",
+    "summary": "datasette-llm 0.2a0のリリース\n\n- `datasette-llm`は、他のプラグインが依存するためのLLM統合プラグインであり、「Datasette Agent」のインストール時に自動的に依存関係としてLLMを取り込む。\n- バージョン0.2a0では、Datasetteに新しく`datasette llm`サブコマンドが追加され、標準的なLLMの全コマンドがDatasette経由で利用可能になった。\n- このサブコマンドの追加により、例えば`datasette llm keys set openai`といったコマンドを使用して、APIキーの設定が簡単に行えるようになった。\n- 従来はLLMツールを直接使用する必要があったが、Homebrewや`uv tool install`などでDatasetteをインストールした環境では、LLMコマンドが環境変数の`$PATH`に含まれないという課題があった。\n- 本アップデートにより、パスの問題を気にすることなく、Datasetteの環境内からシームレスにLLM関連の設定や操作を行えるよう改善されている。",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+  },
+  {
+    "id": "42f3de0e-c1c5-8153-ac56-eb1dea4a93a0",
+    "title": "v0.40.22",
+    "site": "Ollama Blog",
+    "published": "2026-12-05T16:41:42.000Z",
+    "fetched": "2026-12-07T00:02:34.121Z",
+    "summary": "v0.40.22のリリースノート\n\n- レンダラー機能の更新により、Qwen4の推論努力レベルのみを広告するように変更されました。\n- Metal環境におけるInkling 2 Miniの処理速度が向上しました。\n- mlxrunner機能において、非アクティブな会話キャッシュが永続化されるようになりました。\n- LLM機能において、EmbeddingGemma 2の画像処理に対して280トークンの参照予算が割り当てられるようになりました。",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"
+  }
+]
