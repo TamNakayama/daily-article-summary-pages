@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/07</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-07" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/07</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 6 件</p>
+  <p style="margin: 4px 0;">THE DECODER 4件 / Hugging Face Blog 1件 / Simon Willison’s Weblog (llms) 1件</p>
+</section>
+
+    <div class="card" id="a-4303de0e-c1c5-811b-a363-dc94544f79a8">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/" target="_blank" rel="noopener">G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident</a></h2>
+      <p>G42のCEOが警告、国際的なAI規制は深刻なサイバーやバイオの事件を防ぐには遅すぎる<br><br><ul><li>G42のCEOであるペン・シャオ氏は、GITEX AIサミット2026において、国際的なAIルールは重大なサイバーセキュリティやバイオテクノロジーのインシデントを防ぐには間に合わないと警告した。</li><li>シャオ氏は、自律型AIエージェントや再帰的自己改善がデジタルインフラを脅かす重大なリスクであると指摘し、モデルを人間の価値観に厳密に適合させ、明確な技術的境界を設定する必要性を強調した。</li><li>AIの安全性に懸念を示す一方で、G42とアラブ首長国連邦（UAE）政府は、同国をAI能力とオープンモデルの世界的ハブとして位置づけるため、データセンターやネットワークインフラの拡張を積極的に推進している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4303de0e-c1c5-8156-845d-eec37290ae17">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/" target="_blank" rel="noopener">Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out</a></h2>
+      <p>AI開発のボトルネックはモデルやデータではなく電力不足であり、インフラ投資家マーク・ガンジ氏が米国とドイツの現状に強い懸念を示した。<br><br><ul><li>今後5年間でAI産業が最初に直面する不足資源は「電力」であり、メガワットや許可証、ファイバーの確保が課題となっている。</li><li>米国の送電網はすでに容量が限界（タップアウト）に達しており、深刻な電力不足が懸念されている。</li><li>ドイツがデータセンターに対して課している「50%再生可能エネルギー利用義務ルール」について、ガンジ氏は片足で走るようなものだと厳しく批判している。</li><li>AIの急速な普及に伴い、電力不足だけでなく、地域住民による抗議活動や脆弱なインフラストラクチャーもAIインフラの構築を大きく妨げている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4303de0e-c1c5-8145-a0f0-db1d1c7d9f19">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/" target="_blank" rel="noopener">US intelligence wants new limits on AI research that could one day help crack the internet's encryption</a></h2>
+      <p>US情報機関がインターネットの暗号解読につながるAI研究に新たな制限を求めている<br><br><ul><li>米国家安全保障局（NSA）は、AIを活用した暗号研究に対する規制や、AI業界従業員のセキュリティチェック、主要な研究成果の事前審査の導入を検討している。</li><li>OpenAI、Anthropic、Googleなどの主要AIラボは今夏以降、米政府と非公式に協議を行っており、十分な計算能力があれば暗号を解読できる可能性のある数学的手法において、予想外に急速な進展があったことを報告した。</li><li>政府はAIラボに対して研究の一時停止を要請し、NSAは予想を前倒して公的な警告を発するとともに、耐量子暗号への移行に関する具体的な推奨事項を提示した。</li><li>OpenAIとAnthropicは最近の共同声明において、インターネットの暗号システムの一部に数学的な弱点を独自に発見したと発表したが、これらは量子コンピュータの攻撃に耐える新基準には影響せず、差し迫った脅威ではないとしている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4303de0e-c1c5-8121-99f8-c5b34fcda7bf">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/" target="_blank" rel="noopener">Why you shouldn't blindly trust AI predictions from Silicon Valley</a></h2>
+      <p>シリコンバレーのAI専門家による予測や意見をそのまま鵜呑みにしてはならない。主な理由は以下の通りである。<br><br><ul><li>著名なAI研究者であるジェフリー・ヒントン氏が2016年に「AIが放射線科医をすぐに置き換える」と予測し話題になったが、のちに自身の予測が誤りであったと認めた。</li><li>ヒントン氏がその予測の根拠にしたのは、患者と接することを好まない、かつての1人の教え子という極端で限定的な事例にすぎなかった。</li><li>シリコンバレーのAI業界では閉じた環境の中で意見が過剰に肯定し合われやすく、専門家自身の限られた経験が一般化されやすい傾向がある。</li><li>予測を発信する人々は、自分たちの予測が的中すれば莫大な利益を得る立場にあるため、その発言に対しては常に懐疑的な視点を持つことが重要である。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4303de0e-c1c5-8143-956f-ff9b9c372a46">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/" target="_blank" rel="noopener">LLM UI Smells &amp; How to Avoid Them</a></h2>
+      <p>LLMが生成するUIの「悪癖（UI Smells）」とその回避法について<br><br><ul><li>LLMが生成する文章に独特の決まり文句があるように、ClaudeなどのツールでUIデザインを行う際にも、特有の不自然なパターン（UI Smells）が現れる。</li><li>Taylor FinleyがまとめたGistには、UIの悪癖として「等幅フォントの不自然な小見出し（アイブロウ）」「不要なコンテキスト情報の混入」「過剰な装飾カード」などが挙げられている。</li><li>また、すべての画面が自信なげなスタートアップのランディングページのように見える「過剰なマーケティング文言」も特徴の一つである。</li><li>これらの悪癖をまとめたGistをAIエージェントに読み込ませて監査パスを実行させることで、自作プロジェクト内の見落としがちな不自然なデザインを効率的に発見・修正できる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4303de0e-c1c5-8198-9587-e02f327bf2f3">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/harness-adapters-for-all" target="_blank" rel="noopener">Harness Adapters for All, Now!</a></h2>
+      <p>オープンウェイトモデルのツール活用力を高める「ハーネスアダプター」の重要性と、その訓練・活用法について解説している。<br><br><ul><li>ハーネスアダプターは、言語モデルに追加することで特定のツールや環境（ハーネス）の使いこなしを改善し、試行錯誤の時間を減らして性能を向上させる小さな重みセットである。</li><li>Inkling 2 Miniにアダプターを適用した検証では、ベースモデルと比較してタスクの解決率が大幅に向上（56.2%から70.8%へ上昇）することが示されている。</li><li>コミュニティではすでに約200の訓練済みランが公開されており、Hermes Agentや3Dコーディングモデルなどへの応用が進んでいる。</li><li>独自のモデルやハーネスに合わせてアダプターを訓練するレシピが公開されており、動作確認やタスクの選定、チェックポイントの評価、モデルカードへのタグ付けを経て誰でも作成・公開が可能である。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-07";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
