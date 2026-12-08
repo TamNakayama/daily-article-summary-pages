@@ -1,0 +1,56 @@
+[
+  {
+    "id": "4303de0e-c1c5-811b-a363-dc94544f79a8",
+    "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+    "site": "THE DECODER",
+    "published": "2026-12-07T12:04:44.000Z",
+    "fetched": "2026-12-08T00:00:33.647Z",
+    "summary": "G42のCEOが警告、国際的なAI規制は深刻なサイバーやバイオの事件を防ぐには遅すぎる\n\n- G42のCEOであるペン・シャオ氏は、GITEX AIサミット2026において、国際的なAIルールは重大なサイバーセキュリティやバイオテクノロジーのインシデントを防ぐには間に合わないと警告した。\n- シャオ氏は、自律型AIエージェントや再帰的自己改善がデジタルインフラを脅かす重大なリスクであると指摘し、モデルを人間の価値観に厳密に適合させ、明確な技術的境界を設定する必要性を強調した。\n- AIの安全性に懸念を示す一方で、G42とアラブ首長国連邦（UAE）政府は、同国をAI能力とオープンモデルの世界的ハブとして位置づけるため、データセンターやネットワークインフラの拡張を積極的に推進している。",
+    "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/"
+  },
+  {
+    "id": "4303de0e-c1c5-8156-845d-eec37290ae17",
+    "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+    "site": "THE DECODER",
+    "published": "2026-12-07T11:30:28.000Z",
+    "fetched": "2026-12-08T00:00:41.407Z",
+    "summary": "AI開発のボトルネックはモデルやデータではなく電力不足であり、インフラ投資家マーク・ガンジ氏が米国とドイツの現状に強い懸念を示した。\n\n- 今後5年間でAI産業が最初に直面する不足資源は「電力」であり、メガワットや許可証、ファイバーの確保が課題となっている。\n- 米国の送電網はすでに容量が限界（タップアウト）に達しており、深刻な電力不足が懸念されている。\n- ドイツがデータセンターに対して課している「50%再生可能エネルギー利用義務ルール」について、ガンジ氏は片足で走るようなものだと厳しく批判している。\n- AIの急速な普及に伴い、電力不足だけでなく、地域住民による抗議活動や脆弱なインフラストラクチャーもAIインフラの構築を大きく妨げている。",
+    "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/"
+  },
+  {
+    "id": "4303de0e-c1c5-8145-a0f0-db1d1c7d9f19",
+    "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+    "site": "THE DECODER",
+    "published": "2026-12-07T09:37:20.000Z",
+    "fetched": "2026-12-08T00:00:48.982Z",
+    "summary": "US情報機関がインターネットの暗号解読につながるAI研究に新たな制限を求めている\n\n- 米国家安全保障局（NSA）は、AIを活用した暗号研究に対する規制や、AI業界従業員のセキュリティチェック、主要な研究成果の事前審査の導入を検討している。\n- OpenAI、Anthropic、Googleなどの主要AIラボは今夏以降、米政府と非公式に協議を行っており、十分な計算能力があれば暗号を解読できる可能性のある数学的手法において、予想外に急速な進展があったことを報告した。\n- 政府はAIラボに対して研究の一時停止を要請し、NSAは予想を前倒して公的な警告を発するとともに、耐量子暗号への移行に関する具体的な推奨事項を提示した。\n- OpenAIとAnthropicは最近の共同声明において、インターネットの暗号システムの一部に数学的な弱点を独自に発見したと発表したが、これらは量子コンピュータの攻撃に耐える新基準には影響せず、差し迫った脅威ではないとしている。",
+    "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/"
+  },
+  {
+    "id": "4303de0e-c1c5-8121-99f8-c5b34fcda7bf",
+    "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+    "site": "THE DECODER",
+    "published": "2026-12-06T17:34:57.000Z",
+    "fetched": "2026-12-08T00:00:56.556Z",
+    "summary": "シリコンバレーのAI専門家による予測や意見をそのまま鵜呑みにしてはならない。主な理由は以下の通りである。\n\n- 著名なAI研究者であるジェフリー・ヒントン氏が2016年に「AIが放射線科医をすぐに置き換える」と予測し話題になったが、のちに自身の予測が誤りであったと認めた。\n- ヒントン氏がその予測の根拠にしたのは、患者と接することを好まない、かつての1人の教え子という極端で限定的な事例にすぎなかった。\n- シリコンバレーのAI業界では閉じた環境の中で意見が過剰に肯定し合われやすく、専門家自身の限られた経験が一般化されやすい傾向がある。\n- 予測を発信する人々は、自分たちの予測が的中すれば莫大な利益を得る立場にあるため、その発言に対しては常に懐疑的な視点を持つことが重要である。",
+    "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/"
+  },
+  {
+    "id": "4303de0e-c1c5-8143-956f-ff9b9c372a46",
+    "title": "LLM UI Smells & How to Avoid Them",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-07T05:33:18.000Z",
+    "fetched": "2026-12-08T00:01:04.466Z",
+    "summary": "LLMが生成するUIの「悪癖（UI Smells）」とその回避法について\n\n- LLMが生成する文章に独特の決まり文句があるように、ClaudeなどのツールでUIデザインを行う際にも、特有の不自然なパターン（UI Smells）が現れる。\n- Taylor FinleyがまとめたGistには、UIの悪癖として「等幅フォントの不自然な小見出し（アイブロウ）」「不要なコンテキスト情報の混入」「過剰な装飾カード」などが挙げられている。\n- また、すべての画面が自信なげなスタートアップのランディングページのように見える「過剰なマーケティング文言」も特徴の一つである。\n- これらの悪癖をまとめたGistをAIエージェントに読み込ませて監査パスを実行させることで、自作プロジェクト内の見落としがちな不自然なデザインを効率的に発見・修正できる。",
+    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+  },
+  {
+    "id": "4303de0e-c1c5-8198-9587-e02f327bf2f3",
+    "title": "Harness Adapters for All, Now!",
+    "site": "Hugging Face Blog",
+    "published": "2026-12-07T00:00:00.000Z",
+    "fetched": "2026-12-08T00:01:11.546Z",
+    "summary": "オープンウェイトモデルのツール活用力を高める「ハーネスアダプター」の重要性と、その訓練・活用法について解説している。\n\n- ハーネスアダプターは、言語モデルに追加することで特定のツールや環境（ハーネス）の使いこなしを改善し、試行錯誤の時間を減らして性能を向上させる小さな重みセットである。\n- Inkling 2 Miniにアダプターを適用した検証では、ベースモデルと比較してタスクの解決率が大幅に向上（56.2%から70.8%へ上昇）することが示されている。\n- コミュニティではすでに約200の訓練済みランが公開されており、Hermes Agentや3Dコーディングモデルなどへの応用が進んでいる。\n- 独自のモデルやハーネスに合わせてアダプターを訓練するレシピが公開されており、動作確認やタスクの選定、チェックポイントの評価、モデルカードへのタグ付けを経て誰でも作成・公開が可能である。",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all"
+  }
+]
