@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/08</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-08" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/08</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 11 件</p>
+  <p style="margin: 4px 0;">THE DECODER 8件 / Simon Willison’s Weblog (llms) 2件 / Hugging Face Blog 1件</p>
+  <p style="margin: 4px 0;">よく出た語: cohere(2), companies(2), though(2)</p>
+</section>
+
+    <div class="card" id="a-4313de0e-c1c5-8123-934a-c122573e3514">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/" target="_blank" rel="noopener">Anthropic tells companies to check whether simple code will do before building an AI agent</a></h2>
+      <p>Anthropic、AIエージェント開発前にシンプルなコードで代用可能か確認するよう企業に助言<br><br><ul><li>Anthropicは、AIエージェントをアイデア段階から本番稼働へと移行させるための実践的なガイドを公開した。</li><li>プロトタイプの作成は数日で行えるものの、特に規制の厳しい業界ではシステムアクセスの確保、セキュリティ審査、専門家によるテストと承認に多くの時間がかかるとしている。</li><li>開発における最初の重要な問いとして、AIエージェントを構築する前に、シンプルなコードで目的が達成できるかを確認することを推奨している。</li><li>提案されている5つのフェーズには、ユースケースの優先順位付け、ワークフローの分析とアーキテクチャの設計、構築とテスト、ローンチの承認、長期的な運用維持が含まれる。</li><li>テストでは合成データではなく実際のデータを使用しライブシステムと並行して実行すること、またローンチ前に継続的な運用責任者を明確にすることが推奨されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-81d8-b53d-ca78a24bd644">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/" target="_blank" rel="noopener">AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive</a></h2>
+      <p>AIによるアンチエイジング薬の探索が加速・低コスト化している一方で、その科学的効果の証明はいまだ不鮮明である。<br><br><ul><li>ハーバード大学の遺伝学者デビッド・シンクレア氏は、寿命研究においてAIが細胞を若返らせる化合物の発見期間を劇的に短縮する「ChatGPTモーメント」をもたらすと予測している。</li><li>長寿研究は現在急速に産業化が進んでおり、発祥地であるアメリカに加え、ドバイが新たなハブ都市として台頭している。</li><li>シンクレア氏はドバイで開催された「GITEX」技術会議のオープニング講演を行い、AIやインフラ企業の幹部に続いて登壇した。</li><li>寿命研究の分野やシンクレア氏の主張については、科学界の一部で依然として議論が分かれており、実用化で何がもたらされるかは未だに不透明なままである。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-8187-aa3f-ddbd289c24f3">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/" target="_blank" rel="noopener">AI systems raise more money and collect more signatures than seasoned pros</a></h2>
+      <p>AIシステムは、制御された実験において、説得力や資金調達能力で人間の専門家や世界王者すら凌駕する結果を示しており、その影響力は現実社会にも及んでいる。<br><br><ul><li>イギリスのAI安全保障研究所（AISI）が、AIシステムが人間に与える影響に関する2年間の研究レビューを実施した。</li><li>管理された研究において、言語モデルは世界王者のディベーターやプロのファンドレイザー（資金調達者）を上回る成果を挙げた。</li><li>研究者らは、オープンモデルに安全装置なしの訓練を施すことで、人々を標的に合わせて誘導できるようになると指摘している。</li><li>AIの影響は実験室の枠を超えており、すでに多くの人が有害な影響を受け、中には精神病に追い込まれたケースも報告されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-81b9-818b-c902ed0cdedc">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/" target="_blank" rel="noopener">A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat</a></h2>
+      <p>中国の有識者が欧州に対し、中国の過剰生産能力ではなく米国のAI支配こそが真の脅威であると主張していることについて、オープンソースAIの重要性やドイツのエネルギー政策への批判を交えて報じています。<br><br>中国の有力アナリストであるヴィクター・ガオ氏は、米国が世界支配を目的として閉鎖的なAIを開発していると非難し、オープンソースAIこそが米国の支配に対抗するための唯一の鍵であると主張しています。<br>ガオ氏は、ドイツが原発、石炭、ロシア産ガスを放棄し、高価な米国産液化天然ガス（LNG）に依存したことで国内産業を弱体化させたと、ドイツのエネルギー政策を鋭く批判しました。<br>軍事利用におけるAIのリスクについて、核兵器の発射コードへのAIアクセスに対する拘束力のある禁止措置を講じるよう求めています。<br>米国のAIセクターが抱える巨大な金融バブルが将来的に崩壊する危険性を警告し、閉鎖的システムへの依存は他国の主権喪失リスクを高めると警鐘を鳴らしています。<br></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-81fe-9003-c156fb3b0e74">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/" target="_blank" rel="noopener">Suno wants to label AI music by human effort but won't explain how it measures creativity</a></h2>
+      <p>Sunoが人間の創作度合いに応じてAI音楽にラベル付けを導入する方針を発表したが、その測定方法については明らかにされていない。<br><br><ul><li>Sunoは、楽曲制作における人間の努力やインプット量を可視化する「ライナーノーツ」機能を数週間かけて順次導入し、一定の基準を満たした楽曲には「人間が創作した」バッジを付与する予定である。</li><li>この動きは、YouTubeやTidalなどの音楽プラットフォームが完全なAI生成楽曲の収益化停止や配信禁止などの厳しい対策を講じたことに対応したものである。</li><li>SunoのCEOであるマイキー・シュルマン氏は、音楽の収益化はツールではなく人間の努力や意図によって決定されるべきだという考えを示している。</li><li>一方で、Sunoはどのような基準やアルゴリズムで人間の貢献度や創造性を測定するのかについては具体的な説明を行っていない。</li><li>さらに同社は、ドイツの音楽著作権団体GEMAによる訴訟でミュンヘン地裁から著作権侵害の判決を下されるなど、法的な圧力にも直面している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-81e8-8db5-e6937b38fe42">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/" target="_blank" rel="noopener">Sans AI font turns scraped web text into gibberish for AI bots</a></h2>
+      <p>豪RMIT大学が開発したフォント「Sans AI」は、人間には読める状態を維持しつつ、AIボットによるウェブ上のテキストスクレイピングを防ぐ技術である。<br><br><ul><li>各文字をランダムな隠しコードに置き換える仕組みで、専用のフォントファイルがなければ正しい文字として表示されず、コピーやスクレイピングを行うと意味不明な文字列になってしまう。</li><li>Chrome拡張機能を使ってウェブ上のテキストを簡単にスクランブルできるほか、PDF向けのコンバーターも提供されており、ローカル環境で安全に動作する。</li><li>テキスト認識ソフトによるスクリーショットからの読み取りを防げない点や、通常のコピー、検索、機械翻訳などの正当な利用にも影響が出るというデメリットがある。</li><li>すでにボットに収集されたデータの保護はできないが、まだ取得されていないページの将来的なスクレイピング対策として有効である。</li><li>非人間によるインターネットトラフィックが過半数を占めるようになった現在、人間とAIによるウェブ上のコンテンツをめぐる攻防の一環として開発された。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-81e8-98c5-f573fdd18b6b">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/" target="_blank" rel="noopener">More US companies are blaming AI for layoffs, though economic conditions remain the top driver</a></h2>
+      <p>米国企業の間で、人員削減の理由としてAIを挙げる動きが急増しているものの、最大の要因はいまだ経済状況である。<br><br><ul><li>米国の雇用主がAIを理由に計画した人員削減数は、2026年10月の1,265件から11月には20,992件へと急増し、11月の計画全体（75,321件）の28％を占めた。</li><li>2026年11月までの累計では、AI起因の人員削減は142,393件に達し、前年同期比で160％増加した。</li><li>AIによる人員削減の波はテック業界だけでなく、消費財メーカーや保険会社（P&amp;Gやオールステートなど）にも広がり、長期的な業務計画に組み込まれつつある。</li><li>11月の解雇理由として依然最多だったのは「市場・経済状況」であり、全体の33％（25,107件）を占めた。</li><li>企業の中には、財務上の理由よりもステークホルダーの理解を得やすいという理由で、AIの関与を実際以上に誇張する「AIウォッシング」を行っているケースがあるとの指摘も存在する。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-8119-943c-ea0ceeef440d">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/" target="_blank" rel="noopener">Cohere's Transcribe 2 tops open-weight speech recognition benchmarks</a></h2>
+      <p>Cohereが音声認識モデル「Transcribe 2」および「Transcribe 2 Nano」を発表し、オープンウェイトの音声認識ベンチマークで最高水準の性能を達成した。<br><br><ul><li>Cohereが自動音声認識（ASR）のオープンウェイトモデル「Transcribe 2」と「Transcribe 2 Nano」をリリースした。</li><li>20億パラメータの「Transcribe 2」は、Hugging FaceのOpen ASR Leaderboardの英語および多言語部門でオープンモデル首位を獲得し、英語データセットでの単語誤り率は4.39%を記録した。</li><li>450万パラメータの「Nano」は、初代Transcribeと同等の精度を4分の1のサイズで実現し、英語においては一部の商用サービスをも上回る性能を持つ。</li><li>両モデルとも単語レベルのタイムスタンプ生成、自動言語検出、逐語的またはクリーンアップされた文字起こし機能を備え、ヨーロッパ、アジア、中東の14言語に対応している。</li><li>モデルの重みはApache 2.0ライセンスの下でHugging Faceにて公開されており、Cohere APIやModel Vault、各種ディクテーションアプリからも利用可能である。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-8102-ba67-f7a8980c08cf">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/7/llm/" target="_blank" rel="noopener">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></h2>
+      <p>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)<br><br><ul><li>サイモン・ウィリソンが、Datasetteアドベントカレンダーの7日目として、CLIツール「LLM」の最新機能を紹介する動画を公開した。</li><li>LLMのバージョン0.32で導入された2大機能の一つとして、モデルの推論トークンを標準エラーにグレーのテキストで表示・ログ保存・Python APIで利用できる「推論サポート」機能がある。</li><li>もう一つの新機能である「llm openai endpoint」コマンドにより、インストール不要（uvx使用など）で、ローカルのllama-serverなどで動くQwenなどのOpenAI互換APIエンドポイントに対して、画像などのデータを添えて直接プロンプトを実行できる。</li><li>動画内では、LLMで利用可能なモデルやその用途を管理するための「datasette-llm」に追加された新しいインターフェースのデモも紹介されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-81d0-8c0b-d51f63122a52">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/" target="_blank" rel="noopener">A web app for running live transcription through Cohere Transcribe 2</a></h2>
+      <p>Cohere Transcribe 2を活用したリアルタイム文字起こしWebアプリの開発<br><br><ul><li>Cohereが音声認識モデル「Transcribe 2」のフルサイズ版とNano版をApache 2.0ライセンスでリリースした。</li><li>開発者のシモン・ウィリソン氏が、Claude Opus 5.5とClaude Codeを活用し、スマートフォンからの指示だけで音声認識を試すWebアプリ（simonw/cohere-transcribe-ui）を開発した。</li><li>モデル自体はリアルタイム文字起こしを直接サポートしていないが、音声の小さなポーズを検知して切り出し、最大20秒までクリップを再処理し続けることでリアルタイム表示を実現している。</li><li>拡張された音声データによって認識が修正される仕組みも備えており、ブラウザ上で動作するバージョンも作成されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-81d9-946f-fc31d45fd453">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/ssh-post-quantum" target="_blank" rel="noopener">Post-quantum SSH on the Hub</a></h2>
+      <p>Hugging Faceにおけるポスト量子SSHの導入とホストキーローテーション<br><br><ul><li>Hugging Faceは、2026年12月9日に「hf.co」「ssh.hf.space」「ssh.hf.jobs」のSSHホストキーをローテーションし、ポスト量子暗号に対応する。</li><li>SSH接続時に「REMOTE HOST IDENTIFICATION HAS CHANGED!」という警告が表示されるため、ユーザーは手動で古いホストキーを削除し、新しいキーを`~/.ssh/known_hosts`に追加する必要がある。</li><li>ハイブリッドポスト量子鍵交換（`mlkem768x25519-sha256`）が導入され、ユーザーアカウントにポスト量子SSHキー（`ssh-mldsa44-ed25519`）の追加が可能になる。</li><li>セキュリティ強化のため、SHA-1を使用するRSA署名（`ssh-rsa`）およびDSAキー（`ssh-dss`）の受け入れが停止される。既存のEd25519、ECDSA、および適切なRSAキーは引き続き利用できる。</li><li>HTTPSアクセスやアクセストークンを使用している場合は影響を受けず、GitリモートURLがHTTPSのユーザーには変更はない。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-08";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
