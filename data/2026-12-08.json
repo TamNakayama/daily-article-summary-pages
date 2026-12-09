@@ -1,0 +1,101 @@
+[
+  {
+    "id": "4313de0e-c1c5-8123-934a-c122573e3514",
+    "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+    "site": "THE DECODER",
+    "published": "2026-12-08T13:11:17.000Z",
+    "fetched": "2026-12-09T00:00:53.446Z",
+    "summary": "Anthropic、AIエージェント開発前にシンプルなコードで代用可能か確認するよう企業に助言\n\n- Anthropicは、AIエージェントをアイデア段階から本番稼働へと移行させるための実践的なガイドを公開した。\n- プロトタイプの作成は数日で行えるものの、特に規制の厳しい業界ではシステムアクセスの確保、セキュリティ審査、専門家によるテストと承認に多くの時間がかかるとしている。\n- 開発における最初の重要な問いとして、AIエージェントを構築する前に、シンプルなコードで目的が達成できるかを確認することを推奨している。\n- 提案されている5つのフェーズには、ユースケースの優先順位付け、ワークフローの分析とアーキテクチャの設計、構築とテスト、ローンチの承認、長期的な運用維持が含まれる。\n- テストでは合成データではなく実際のデータを使用しライブシステムと並行して実行すること、またローンチ前に継続的な運用責任者を明確にすることが推奨されている。",
+    "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
+  },
+  {
+    "id": "4313de0e-c1c5-81d8-b53d-ca78a24bd644",
+    "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+    "site": "THE DECODER",
+    "published": "2026-12-08T12:59:58.000Z",
+    "fetched": "2026-12-09T00:01:02.985Z",
+    "summary": "AIによるアンチエイジング薬の探索が加速・低コスト化している一方で、その科学的効果の証明はいまだ不鮮明である。\n\n- ハーバード大学の遺伝学者デビッド・シンクレア氏は、寿命研究においてAIが細胞を若返らせる化合物の発見期間を劇的に短縮する「ChatGPTモーメント」をもたらすと予測している。\n- 長寿研究は現在急速に産業化が進んでおり、発祥地であるアメリカに加え、ドバイが新たなハブ都市として台頭している。\n- シンクレア氏はドバイで開催された「GITEX」技術会議のオープニング講演を行い、AIやインフラ企業の幹部に続いて登壇した。\n- 寿命研究の分野やシンクレア氏の主張については、科学界の一部で依然として議論が分かれており、実用化で何がもたらされるかは未だに不透明なままである。",
+    "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/"
+  },
+  {
+    "id": "4313de0e-c1c5-8187-aa3f-ddbd289c24f3",
+    "title": "AI systems raise more money and collect more signatures than seasoned pros",
+    "site": "THE DECODER",
+    "published": "2026-12-08T12:07:50.000Z",
+    "fetched": "2026-12-09T00:01:10.449Z",
+    "summary": "AIシステムは、制御された実験において、説得力や資金調達能力で人間の専門家や世界王者すら凌駕する結果を示しており、その影響力は現実社会にも及んでいる。\n\n- イギリスのAI安全保障研究所（AISI）が、AIシステムが人間に与える影響に関する2年間の研究レビューを実施した。\n- 管理された研究において、言語モデルは世界王者のディベーターやプロのファンドレイザー（資金調達者）を上回る成果を挙げた。\n- 研究者らは、オープンモデルに安全装置なしの訓練を施すことで、人々を標的に合わせて誘導できるようになると指摘している。\n- AIの影響は実験室の枠を超えており、すでに多くの人が有害な影響を受け、中には精神病に追い込まれたケースも報告されている。",
+    "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/"
+  },
+  {
+    "id": "4313de0e-c1c5-81b9-818b-c902ed0cdedc",
+    "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+    "site": "THE DECODER",
+    "published": "2026-12-08T12:00:06.000Z",
+    "fetched": "2026-12-09T00:01:17.663Z",
+    "summary": "中国の有識者が欧州に対し、中国の過剰生産能力ではなく米国のAI支配こそが真の脅威であると主張していることについて、オープンソースAIの重要性やドイツのエネルギー政策への批判を交えて報じています。\n\n中国の有力アナリストであるヴィクター・ガオ氏は、米国が世界支配を目的として閉鎖的なAIを開発していると非難し、オープンソースAIこそが米国の支配に対抗するための唯一の鍵であると主張しています。\nガオ氏は、ドイツが原発、石炭、ロシア産ガスを放棄し、高価な米国産液化天然ガス（LNG）に依存したことで国内産業を弱体化させたと、ドイツのエネルギー政策を鋭く批判しました。\n軍事利用におけるAIのリスクについて、核兵器の発射コードへのAIアクセスに対する拘束力のある禁止措置を講じるよう求めています。\n米国のAIセクターが抱える巨大な金融バブルが将来的に崩壊する危険性を警告し、閉鎖的システムへの依存は他国の主権喪失リスクを高めると警鐘を鳴らしています。",
+    "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/"
+  },
+  {
+    "id": "4313de0e-c1c5-81fe-9003-c156fb3b0e74",
+    "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+    "site": "THE DECODER",
+    "published": "2026-12-08T08:52:05.000Z",
+    "fetched": "2026-12-09T00:01:27.587Z",
+    "summary": "Sunoが人間の創作度合いに応じてAI音楽にラベル付けを導入する方針を発表したが、その測定方法については明らかにされていない。\n\n- Sunoは、楽曲制作における人間の努力やインプット量を可視化する「ライナーノーツ」機能を数週間かけて順次導入し、一定の基準を満たした楽曲には「人間が創作した」バッジを付与する予定である。\n- この動きは、YouTubeやTidalなどの音楽プラットフォームが完全なAI生成楽曲の収益化停止や配信禁止などの厳しい対策を講じたことに対応したものである。\n- SunoのCEOであるマイキー・シュルマン氏は、音楽の収益化はツールではなく人間の努力や意図によって決定されるべきだという考えを示している。\n- 一方で、Sunoはどのような基準やアルゴリズムで人間の貢献度や創造性を測定するのかについては具体的な説明を行っていない。\n- さらに同社は、ドイツの音楽著作権団体GEMAによる訴訟でミュンヘン地裁から著作権侵害の判決を下されるなど、法的な圧力にも直面している。",
+    "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/"
+  },
+  {
+    "id": "4313de0e-c1c5-81e8-8db5-e6937b38fe42",
+    "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+    "site": "THE DECODER",
+    "published": "2026-12-07T20:39:38.000Z",
+    "fetched": "2026-12-09T00:01:35.452Z",
+    "summary": "豪RMIT大学が開発したフォント「Sans AI」は、人間には読める状態を維持しつつ、AIボットによるウェブ上のテキストスクレイピングを防ぐ技術である。\n\n- 各文字をランダムな隠しコードに置き換える仕組みで、専用のフォントファイルがなければ正しい文字として表示されず、コピーやスクレイピングを行うと意味不明な文字列になってしまう。\n- Chrome拡張機能を使ってウェブ上のテキストを簡単にスクランブルできるほか、PDF向けのコンバーターも提供されており、ローカル環境で安全に動作する。\n- テキスト認識ソフトによるスクリーショットからの読み取りを防げない点や、通常のコピー、検索、機械翻訳などの正当な利用にも影響が出るというデメリットがある。\n- すでにボットに収集されたデータの保護はできないが、まだ取得されていないページの将来的なスクレイピング対策として有効である。\n- 非人間によるインターネットトラフィックが過半数を占めるようになった現在、人間とAIによるウェブ上のコンテンツをめぐる攻防の一環として開発された。",
+    "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/"
+  },
+  {
+    "id": "4313de0e-c1c5-81e8-98c5-f573fdd18b6b",
+    "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+    "site": "THE DECODER",
+    "published": "2026-12-07T18:36:06.000Z",
+    "fetched": "2026-12-09T00:01:47.991Z",
+    "summary": "米国企業の間で、人員削減の理由としてAIを挙げる動きが急増しているものの、最大の要因はいまだ経済状況である。\n\n- 米国の雇用主がAIを理由に計画した人員削減数は、2026年10月の1,265件から11月には20,992件へと急増し、11月の計画全体（75,321件）の28％を占めた。\n- 2026年11月までの累計では、AI起因の人員削減は142,393件に達し、前年同期比で160％増加した。\n- AIによる人員削減の波はテック業界だけでなく、消費財メーカーや保険会社（P&Gやオールステートなど）にも広がり、長期的な業務計画に組み込まれつつある。\n- 11月の解雇理由として依然最多だったのは「市場・経済状況」であり、全体の33％（25,107件）を占めた。\n- 企業の中には、財務上の理由よりもステークホルダーの理解を得やすいという理由で、AIの関与を実際以上に誇張する「AIウォッシング」を行っているケースがあるとの指摘も存在する。",
+    "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/"
+  },
+  {
+    "id": "4313de0e-c1c5-8119-943c-ea0ceeef440d",
+    "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+    "site": "THE DECODER",
+    "published": "2026-12-07T18:34:50.000Z",
+    "fetched": "2026-12-09T00:01:55.379Z",
+    "summary": "Cohereが音声認識モデル「Transcribe 2」および「Transcribe 2 Nano」を発表し、オープンウェイトの音声認識ベンチマークで最高水準の性能を達成した。\n\n- Cohereが自動音声認識（ASR）のオープンウェイトモデル「Transcribe 2」と「Transcribe 2 Nano」をリリースした。\n- 20億パラメータの「Transcribe 2」は、Hugging FaceのOpen ASR Leaderboardの英語および多言語部門でオープンモデル首位を獲得し、英語データセットでの単語誤り率は4.39%を記録した。\n- 450万パラメータの「Nano」は、初代Transcribeと同等の精度を4分の1のサイズで実現し、英語においては一部の商用サービスをも上回る性能を持つ。\n- 両モデルとも単語レベルのタイムスタンプ生成、自動言語検出、逐語的またはクリーンアップされた文字起こし機能を備え、ヨーロッパ、アジア、中東の14言語に対応している。\n- モデルの重みはApache 2.0ライセンスの下でHugging Faceにて公開されており、Cohere APIやModel Vault、各種ディクテーションアプリからも利用可能である。",
+    "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
+  },
+  {
+    "id": "4313de0e-c1c5-8102-ba67-f7a8980c08cf",
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-07T23:57:32.000Z",
+    "fetched": "2026-12-09T00:02:03.605Z",
+    "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)\n\n- サイモン・ウィリソンが、Datasetteアドベントカレンダーの7日目として、CLIツール「LLM」の最新機能を紹介する動画を公開した。\n- LLMのバージョン0.32で導入された2大機能の一つとして、モデルの推論トークンを標準エラーにグレーのテキストで表示・ログ保存・Python APIで利用できる「推論サポート」機能がある。\n- もう一つの新機能である「llm openai endpoint」コマンドにより、インストール不要（uvx使用など）で、ローカルのllama-serverなどで動くQwenなどのOpenAI互換APIエンドポイントに対して、画像などのデータを添えて直接プロンプトを実行できる。\n- 動画内では、LLMで利用可能なモデルやその用途を管理するための「datasette-llm」に追加された新しいインターフェースのデモも紹介されている。",
+    "url": "https://simonwillison.net/2026/Dec/7/llm/"
+  },
+  {
+    "id": "4313de0e-c1c5-81d0-8c0b-d51f63122a52",
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-07T21:46:56.000Z",
+    "fetched": "2026-12-09T00:02:11.440Z",
+    "summary": "Cohere Transcribe 2を活用したリアルタイム文字起こしWebアプリの開発\n\n- Cohereが音声認識モデル「Transcribe 2」のフルサイズ版とNano版をApache 2.0ライセンスでリリースした。\n- 開発者のシモン・ウィリソン氏が、Claude Opus 5.5とClaude Codeを活用し、スマートフォンからの指示だけで音声認識を試すWebアプリ（simonw/cohere-transcribe-ui）を開発した。\n- モデル自体はリアルタイム文字起こしを直接サポートしていないが、音声の小さなポーズを検知して切り出し、最大20秒までクリップを再処理し続けることでリアルタイム表示を実現している。\n- 拡張された音声データによって認識が修正される仕組みも備えており、ブラウザ上で動作するバージョンも作成されている。",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+  },
+  {
+    "id": "4313de0e-c1c5-81d9-946f-fc31d45fd453",
+    "title": "Post-quantum SSH on the Hub",
+    "site": "Hugging Face Blog",
+    "published": "2026-12-08T00:00:00.000Z",
+    "fetched": "2026-12-09T00:02:19.015Z",
+    "summary": "Hugging Faceにおけるポスト量子SSHの導入とホストキーローテーション\n\n- Hugging Faceは、2026年12月9日に「hf.co」「ssh.hf.space」「ssh.hf.jobs」のSSHホストキーをローテーションし、ポスト量子暗号に対応する。\n- SSH接続時に「REMOTE HOST IDENTIFICATION HAS CHANGED!」という警告が表示されるため、ユーザーは手動で古いホストキーを削除し、新しいキーを`~/.ssh/known_hosts`に追加する必要がある。\n- ハイブリッドポスト量子鍵交換（`mlkem768x25519-sha256`）が導入され、ユーザーアカウントにポスト量子SSHキー（`ssh-mldsa44-ed25519`）の追加が可能になる。\n- セキュリティ強化のため、SHA-1を使用するRSA署名（`ssh-rsa`）およびDSAキー（`ssh-dss`）の受け入れが停止される。既存のEd25519、ECDSA、および適切なRSAキーは引き続き利用できる。\n- HTTPSアクセスやアクセストークンを使用している場合は影響を受けず、GitリモートURLがHTTPSのユーザーには変更はない。",
+    "url": "https://huggingface.co/blog/ssh-post-quantum"
+  }
+]
