@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI/LLM記事まとめ 2026/12/07</title>
+<title>AI/LLM記事まとめ 2026/12/08</title>
 <style>
   body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
   h1 { font-size: 1.4em; }
@@ -36,7 +36,7 @@
 <header class="date-nav">
   <span class="date-nav-title">AI/LLM記事まとめ</span>
   <button id="prev-btn" aria-label="前日へ">◀</button>
-  <input id="date-input" type="text" value="2026-12-07" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <input id="date-input" type="text" value="2026-12-08" inputmode="numeric" placeholder="YYYY-MM-DD">
   <span class="date-nav-calendar-wrap">
     <span class="calendar-icon" aria-hidden="true">📅</span>
     <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
@@ -44,46 +44,77 @@
   <button id="next-btn" disabled aria-label="翌日へ">▶</button>
   <a id="monthly-link" class="monthly-link" href="topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
 </header>
-<h1>2026/12/07</h1>
+<h1>2026/12/08</h1>
 <section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
-  <p style="margin: 4px 0;">全 6 件</p>
-  <p style="margin: 4px 0;">THE DECODER 4件 / Hugging Face Blog 1件 / Simon Willison’s Weblog (llms) 1件</p>
+  <p style="margin: 4px 0;">全 11 件</p>
+  <p style="margin: 4px 0;">THE DECODER 8件 / Simon Willison’s Weblog (llms) 2件 / Hugging Face Blog 1件</p>
+  <p style="margin: 4px 0;">よく出た語: cohere(2), companies(2), though(2)</p>
 </section>
 
-    <div class="card" id="a-4303de0e-c1c5-811b-a363-dc94544f79a8">
+    <div class="card" id="a-4313de0e-c1c5-8123-934a-c122573e3514">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/" target="_blank" rel="noopener">G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident</a></h2>
-      <p>G42のCEOが警告、国際的なAI規制は深刻なサイバーやバイオの事件を防ぐには遅すぎる<br><br><ul><li>G42のCEOであるペン・シャオ氏は、GITEX AIサミット2026において、国際的なAIルールは重大なサイバーセキュリティやバイオテクノロジーのインシデントを防ぐには間に合わないと警告した。</li><li>シャオ氏は、自律型AIエージェントや再帰的自己改善がデジタルインフラを脅かす重大なリスクであると指摘し、モデルを人間の価値観に厳密に適合させ、明確な技術的境界を設定する必要性を強調した。</li><li>AIの安全性に懸念を示す一方で、G42とアラブ首長国連邦（UAE）政府は、同国をAI能力とオープンモデルの世界的ハブとして位置づけるため、データセンターやネットワークインフラの拡張を積極的に推進している。</li></ul></p>
+      <h2><a href="https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/" target="_blank" rel="noopener">Anthropic tells companies to check whether simple code will do before building an AI agent</a></h2>
+      <p>Anthropic、AIエージェント開発前にシンプルなコードで代用可能か確認するよう企業に助言<br><br><ul><li>Anthropicは、AIエージェントをアイデア段階から本番稼働へと移行させるための実践的なガイドを公開した。</li><li>プロトタイプの作成は数日で行えるものの、特に規制の厳しい業界ではシステムアクセスの確保、セキュリティ審査、専門家によるテストと承認に多くの時間がかかるとしている。</li><li>開発における最初の重要な問いとして、AIエージェントを構築する前に、シンプルなコードで目的が達成できるかを確認することを推奨している。</li><li>提案されている5つのフェーズには、ユースケースの優先順位付け、ワークフローの分析とアーキテクチャの設計、構築とテスト、ローンチの承認、長期的な運用維持が含まれる。</li><li>テストでは合成データではなく実際のデータを使用しライブシステムと並行して実行すること、またローンチ前に継続的な運用責任者を明確にすることが推奨されている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4303de0e-c1c5-8156-845d-eec37290ae17">
+    <div class="card" id="a-4313de0e-c1c5-81d8-b53d-ca78a24bd644">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/" target="_blank" rel="noopener">Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out</a></h2>
-      <p>AI開発のボトルネックはモデルやデータではなく電力不足であり、インフラ投資家マーク・ガンジ氏が米国とドイツの現状に強い懸念を示した。<br><br><ul><li>今後5年間でAI産業が最初に直面する不足資源は「電力」であり、メガワットや許可証、ファイバーの確保が課題となっている。</li><li>米国の送電網はすでに容量が限界（タップアウト）に達しており、深刻な電力不足が懸念されている。</li><li>ドイツがデータセンターに対して課している「50%再生可能エネルギー利用義務ルール」について、ガンジ氏は片足で走るようなものだと厳しく批判している。</li><li>AIの急速な普及に伴い、電力不足だけでなく、地域住民による抗議活動や脆弱なインフラストラクチャーもAIインフラの構築を大きく妨げている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/" target="_blank" rel="noopener">AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive</a></h2>
+      <p>AIによるアンチエイジング薬の探索が加速・低コスト化している一方で、その科学的効果の証明はいまだ不鮮明である。<br><br><ul><li>ハーバード大学の遺伝学者デビッド・シンクレア氏は、寿命研究においてAIが細胞を若返らせる化合物の発見期間を劇的に短縮する「ChatGPTモーメント」をもたらすと予測している。</li><li>長寿研究は現在急速に産業化が進んでおり、発祥地であるアメリカに加え、ドバイが新たなハブ都市として台頭している。</li><li>シンクレア氏はドバイで開催された「GITEX」技術会議のオープニング講演を行い、AIやインフラ企業の幹部に続いて登壇した。</li><li>寿命研究の分野やシンクレア氏の主張については、科学界の一部で依然として議論が分かれており、実用化で何がもたらされるかは未だに不透明なままである。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4303de0e-c1c5-8145-a0f0-db1d1c7d9f19">
+    <div class="card" id="a-4313de0e-c1c5-8187-aa3f-ddbd289c24f3">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/" target="_blank" rel="noopener">US intelligence wants new limits on AI research that could one day help crack the internet's encryption</a></h2>
-      <p>US情報機関がインターネットの暗号解読につながるAI研究に新たな制限を求めている<br><br><ul><li>米国家安全保障局（NSA）は、AIを活用した暗号研究に対する規制や、AI業界従業員のセキュリティチェック、主要な研究成果の事前審査の導入を検討している。</li><li>OpenAI、Anthropic、Googleなどの主要AIラボは今夏以降、米政府と非公式に協議を行っており、十分な計算能力があれば暗号を解読できる可能性のある数学的手法において、予想外に急速な進展があったことを報告した。</li><li>政府はAIラボに対して研究の一時停止を要請し、NSAは予想を前倒して公的な警告を発するとともに、耐量子暗号への移行に関する具体的な推奨事項を提示した。</li><li>OpenAIとAnthropicは最近の共同声明において、インターネットの暗号システムの一部に数学的な弱点を独自に発見したと発表したが、これらは量子コンピュータの攻撃に耐える新基準には影響せず、差し迫った脅威ではないとしている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/" target="_blank" rel="noopener">AI systems raise more money and collect more signatures than seasoned pros</a></h2>
+      <p>AIシステムは、制御された実験において、説得力や資金調達能力で人間の専門家や世界王者すら凌駕する結果を示しており、その影響力は現実社会にも及んでいる。<br><br><ul><li>イギリスのAI安全保障研究所（AISI）が、AIシステムが人間に与える影響に関する2年間の研究レビューを実施した。</li><li>管理された研究において、言語モデルは世界王者のディベーターやプロのファンドレイザー（資金調達者）を上回る成果を挙げた。</li><li>研究者らは、オープンモデルに安全装置なしの訓練を施すことで、人々を標的に合わせて誘導できるようになると指摘している。</li><li>AIの影響は実験室の枠を超えており、すでに多くの人が有害な影響を受け、中には精神病に追い込まれたケースも報告されている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4303de0e-c1c5-8121-99f8-c5b34fcda7bf">
+    <div class="card" id="a-4313de0e-c1c5-81b9-818b-c902ed0cdedc">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/" target="_blank" rel="noopener">Why you shouldn't blindly trust AI predictions from Silicon Valley</a></h2>
-      <p>シリコンバレーのAI専門家による予測や意見をそのまま鵜呑みにしてはならない。主な理由は以下の通りである。<br><br><ul><li>著名なAI研究者であるジェフリー・ヒントン氏が2016年に「AIが放射線科医をすぐに置き換える」と予測し話題になったが、のちに自身の予測が誤りであったと認めた。</li><li>ヒントン氏がその予測の根拠にしたのは、患者と接することを好まない、かつての1人の教え子という極端で限定的な事例にすぎなかった。</li><li>シリコンバレーのAI業界では閉じた環境の中で意見が過剰に肯定し合われやすく、専門家自身の限られた経験が一般化されやすい傾向がある。</li><li>予測を発信する人々は、自分たちの予測が的中すれば莫大な利益を得る立場にあるため、その発言に対しては常に懐疑的な視点を持つことが重要である。</li></ul></p>
+      <h2><a href="https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/" target="_blank" rel="noopener">A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat</a></h2>
+      <p>中国の有識者が欧州に対し、中国の過剰生産能力ではなく米国のAI支配こそが真の脅威であると主張していることについて、オープンソースAIの重要性やドイツのエネルギー政策への批判を交えて報じています。<br><br>中国の有力アナリストであるヴィクター・ガオ氏は、米国が世界支配を目的として閉鎖的なAIを開発していると非難し、オープンソースAIこそが米国の支配に対抗するための唯一の鍵であると主張しています。<br>ガオ氏は、ドイツが原発、石炭、ロシア産ガスを放棄し、高価な米国産液化天然ガス（LNG）に依存したことで国内産業を弱体化させたと、ドイツのエネルギー政策を鋭く批判しました。<br>軍事利用におけるAIのリスクについて、核兵器の発射コードへのAIアクセスに対する拘束力のある禁止措置を講じるよう求めています。<br>米国のAIセクターが抱える巨大な金融バブルが将来的に崩壊する危険性を警告し、閉鎖的システムへの依存は他国の主権喪失リスクを高めると警鐘を鳴らしています。<br></p>
     </div>
 
-    <div class="card" id="a-4303de0e-c1c5-8143-956f-ff9b9c372a46">
+    <div class="card" id="a-4313de0e-c1c5-81fe-9003-c156fb3b0e74">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/" target="_blank" rel="noopener">Suno wants to label AI music by human effort but won't explain how it measures creativity</a></h2>
+      <p>Sunoが人間の創作度合いに応じてAI音楽にラベル付けを導入する方針を発表したが、その測定方法については明らかにされていない。<br><br><ul><li>Sunoは、楽曲制作における人間の努力やインプット量を可視化する「ライナーノーツ」機能を数週間かけて順次導入し、一定の基準を満たした楽曲には「人間が創作した」バッジを付与する予定である。</li><li>この動きは、YouTubeやTidalなどの音楽プラットフォームが完全なAI生成楽曲の収益化停止や配信禁止などの厳しい対策を講じたことに対応したものである。</li><li>SunoのCEOであるマイキー・シュルマン氏は、音楽の収益化はツールではなく人間の努力や意図によって決定されるべきだという考えを示している。</li><li>一方で、Sunoはどのような基準やアルゴリズムで人間の貢献度や創造性を測定するのかについては具体的な説明を行っていない。</li><li>さらに同社は、ドイツの音楽著作権団体GEMAによる訴訟でミュンヘン地裁から著作権侵害の判決を下されるなど、法的な圧力にも直面している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-81e8-8db5-e6937b38fe42">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/" target="_blank" rel="noopener">Sans AI font turns scraped web text into gibberish for AI bots</a></h2>
+      <p>豪RMIT大学が開発したフォント「Sans AI」は、人間には読める状態を維持しつつ、AIボットによるウェブ上のテキストスクレイピングを防ぐ技術である。<br><br><ul><li>各文字をランダムな隠しコードに置き換える仕組みで、専用のフォントファイルがなければ正しい文字として表示されず、コピーやスクレイピングを行うと意味不明な文字列になってしまう。</li><li>Chrome拡張機能を使ってウェブ上のテキストを簡単にスクランブルできるほか、PDF向けのコンバーターも提供されており、ローカル環境で安全に動作する。</li><li>テキスト認識ソフトによるスクリーショットからの読み取りを防げない点や、通常のコピー、検索、機械翻訳などの正当な利用にも影響が出るというデメリットがある。</li><li>すでにボットに収集されたデータの保護はできないが、まだ取得されていないページの将来的なスクレイピング対策として有効である。</li><li>非人間によるインターネットトラフィックが過半数を占めるようになった現在、人間とAIによるウェブ上のコンテンツをめぐる攻防の一環として開発された。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-81e8-98c5-f573fdd18b6b">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/" target="_blank" rel="noopener">More US companies are blaming AI for layoffs, though economic conditions remain the top driver</a></h2>
+      <p>米国企業の間で、人員削減の理由としてAIを挙げる動きが急増しているものの、最大の要因はいまだ経済状況である。<br><br><ul><li>米国の雇用主がAIを理由に計画した人員削減数は、2026年10月の1,265件から11月には20,992件へと急増し、11月の計画全体（75,321件）の28％を占めた。</li><li>2026年11月までの累計では、AI起因の人員削減は142,393件に達し、前年同期比で160％増加した。</li><li>AIによる人員削減の波はテック業界だけでなく、消費財メーカーや保険会社（P&amp;Gやオールステートなど）にも広がり、長期的な業務計画に組み込まれつつある。</li><li>11月の解雇理由として依然最多だったのは「市場・経済状況」であり、全体の33％（25,107件）を占めた。</li><li>企業の中には、財務上の理由よりもステークホルダーの理解を得やすいという理由で、AIの関与を実際以上に誇張する「AIウォッシング」を行っているケースがあるとの指摘も存在する。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-8119-943c-ea0ceeef440d">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/" target="_blank" rel="noopener">Cohere's Transcribe 2 tops open-weight speech recognition benchmarks</a></h2>
+      <p>Cohereが音声認識モデル「Transcribe 2」および「Transcribe 2 Nano」を発表し、オープンウェイトの音声認識ベンチマークで最高水準の性能を達成した。<br><br><ul><li>Cohereが自動音声認識（ASR）のオープンウェイトモデル「Transcribe 2」と「Transcribe 2 Nano」をリリースした。</li><li>20億パラメータの「Transcribe 2」は、Hugging FaceのOpen ASR Leaderboardの英語および多言語部門でオープンモデル首位を獲得し、英語データセットでの単語誤り率は4.39%を記録した。</li><li>450万パラメータの「Nano」は、初代Transcribeと同等の精度を4分の1のサイズで実現し、英語においては一部の商用サービスをも上回る性能を持つ。</li><li>両モデルとも単語レベルのタイムスタンプ生成、自動言語検出、逐語的またはクリーンアップされた文字起こし機能を備え、ヨーロッパ、アジア、中東の14言語に対応している。</li><li>モデルの重みはApache 2.0ライセンスの下でHugging Faceにて公開されており、Cohere APIやModel Vault、各種ディクテーションアプリからも利用可能である。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-8102-ba67-f7a8980c08cf">
       <span class="badge">Simon Willison’s Weblog (llms)</span>
-      <h2><a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/" target="_blank" rel="noopener">LLM UI Smells &amp; How to Avoid Them</a></h2>
-      <p>LLMが生成するUIの「悪癖（UI Smells）」とその回避法について<br><br><ul><li>LLMが生成する文章に独特の決まり文句があるように、ClaudeなどのツールでUIデザインを行う際にも、特有の不自然なパターン（UI Smells）が現れる。</li><li>Taylor FinleyがまとめたGistには、UIの悪癖として「等幅フォントの不自然な小見出し（アイブロウ）」「不要なコンテキスト情報の混入」「過剰な装飾カード」などが挙げられている。</li><li>また、すべての画面が自信なげなスタートアップのランディングページのように見える「過剰なマーケティング文言」も特徴の一つである。</li><li>これらの悪癖をまとめたGistをAIエージェントに読み込ませて監査パスを実行させることで、自作プロジェクト内の見落としがちな不自然なデザインを効率的に発見・修正できる。</li></ul></p>
+      <h2><a href="https://simonwillison.net/2026/Dec/7/llm/" target="_blank" rel="noopener">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></h2>
+      <p>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)<br><br><ul><li>サイモン・ウィリソンが、Datasetteアドベントカレンダーの7日目として、CLIツール「LLM」の最新機能を紹介する動画を公開した。</li><li>LLMのバージョン0.32で導入された2大機能の一つとして、モデルの推論トークンを標準エラーにグレーのテキストで表示・ログ保存・Python APIで利用できる「推論サポート」機能がある。</li><li>もう一つの新機能である「llm openai endpoint」コマンドにより、インストール不要（uvx使用など）で、ローカルのllama-serverなどで動くQwenなどのOpenAI互換APIエンドポイントに対して、画像などのデータを添えて直接プロンプトを実行できる。</li><li>動画内では、LLMで利用可能なモデルやその用途を管理するための「datasette-llm」に追加された新しいインターフェースのデモも紹介されている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4303de0e-c1c5-8198-9587-e02f327bf2f3">
+    <div class="card" id="a-4313de0e-c1c5-81d0-8c0b-d51f63122a52">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/" target="_blank" rel="noopener">A web app for running live transcription through Cohere Transcribe 2</a></h2>
+      <p>Cohere Transcribe 2を活用したリアルタイム文字起こしWebアプリの開発<br><br><ul><li>Cohereが音声認識モデル「Transcribe 2」のフルサイズ版とNano版をApache 2.0ライセンスでリリースした。</li><li>開発者のシモン・ウィリソン氏が、Claude Opus 5.5とClaude Codeを活用し、スマートフォンからの指示だけで音声認識を試すWebアプリ（simonw/cohere-transcribe-ui）を開発した。</li><li>モデル自体はリアルタイム文字起こしを直接サポートしていないが、音声の小さなポーズを検知して切り出し、最大20秒までクリップを再処理し続けることでリアルタイム表示を実現している。</li><li>拡張された音声データによって認識が修正される仕組みも備えており、ブラウザ上で動作するバージョンも作成されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4313de0e-c1c5-81d9-946f-fc31d45fd453">
       <span class="badge">Hugging Face Blog</span>
-      <h2><a href="https://huggingface.co/blog/harness-adapters-for-all" target="_blank" rel="noopener">Harness Adapters for All, Now!</a></h2>
-      <p>オープンウェイトモデルのツール活用力を高める「ハーネスアダプター」の重要性と、その訓練・活用法について解説している。<br><br><ul><li>ハーネスアダプターは、言語モデルに追加することで特定のツールや環境（ハーネス）の使いこなしを改善し、試行錯誤の時間を減らして性能を向上させる小さな重みセットである。</li><li>Inkling 2 Miniにアダプターを適用した検証では、ベースモデルと比較してタスクの解決率が大幅に向上（56.2%から70.8%へ上昇）することが示されている。</li><li>コミュニティではすでに約200の訓練済みランが公開されており、Hermes Agentや3Dコーディングモデルなどへの応用が進んでいる。</li><li>独自のモデルやハーネスに合わせてアダプターを訓練するレシピが公開されており、動作確認やタスクの選定、チェックポイントの評価、モデルカードへのタグ付けを経て誰でも作成・公開が可能である。</li></ul></p>
+      <h2><a href="https://huggingface.co/blog/ssh-post-quantum" target="_blank" rel="noopener">Post-quantum SSH on the Hub</a></h2>
+      <p>Hugging Faceにおけるポスト量子SSHの導入とホストキーローテーション<br><br><ul><li>Hugging Faceは、2026年12月9日に「hf.co」「ssh.hf.space」「ssh.hf.jobs」のSSHホストキーをローテーションし、ポスト量子暗号に対応する。</li><li>SSH接続時に「REMOTE HOST IDENTIFICATION HAS CHANGED!」という警告が表示されるため、ユーザーは手動で古いホストキーを削除し、新しいキーを`~/.ssh/known_hosts`に追加する必要がある。</li><li>ハイブリッドポスト量子鍵交換（`mlkem768x25519-sha256`）が導入され、ユーザーアカウントにポスト量子SSHキー（`ssh-mldsa44-ed25519`）の追加が可能になる。</li><li>セキュリティ強化のため、SHA-1を使用するRSA署名（`ssh-rsa`）およびDSAキー（`ssh-dss`）の受け入れが停止される。既存のEd25519、ECDSA、および適切なRSAキーは引き続き利用できる。</li><li>HTTPSアクセスやアクセストークンを使用している場合は影響を受けず、GitリモートURLがHTTPSのユーザーには変更はない。</li></ul></p>
     </div>
 <footer>要約モデル: gemini-3.5-flash-lite</footer>
 <script>
@@ -98,7 +129,7 @@
     if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
   }
 
-  var CURRENT_DATE = "2026-12-07";
+  var CURRENT_DATE = "2026-12-08";
   var ARTICLES_PATH_PREFIX = 'articles/';
   var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
   var CACHE_KEY = 'dateNavList';
