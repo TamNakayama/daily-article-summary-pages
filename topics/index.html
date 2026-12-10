@@ -42,6 +42,9 @@ td.reps .rep .date{flex:none;margin-right:0} td.reps .rep a:not(.date),td.reps .
 .date{color:#777;font-size:.8rem;margin-right:6px} a.date{text-decoration:underline} /* 日次ページへのリンク（灰色のまま下線） */
 details{margin:4px 0} details summary{cursor:pointer;font-size:.9rem} details ul{margin:.3em 0;padding-left:1.4em;font-size:.88rem}
 .note{font-size:.8rem;color:#666}
+/* 今月の出来事（§9.3）：開いた中身は字下げする */
+details.event{border-bottom:1px solid #EEE;padding:4px 0} details.event>summary{font-size:.95rem} details.event>p,details.event>details{margin:.4em 0 .4em 1.2em;font-size:.9rem}
+details.event summary small{color:#666;white-space:nowrap}
 /* ナビゲーションの行はスクロールしても先頭に固定する（他の月へ移りやすく。§9.7）。背景を塗り、表の固定列（z-index:1）より上に重ねる。
    固定中は margin の部分が透明になり本文が透けるので、下の余白は padding で取る */
 nav.pages{font-size:.85rem;line-height:1.9;position:sticky;top:0;z-index:5;background:#FFF;border-bottom:1px solid #EEE;margin:0;padding:.2em 0 .5em} nav.pages a,nav.pages span{white-space:nowrap} nav.pages span[aria-current]{font-weight:bold} nav.pages .sep{color:#BBB;margin:0 6px}
@@ -103,7 +106,7 @@ nav.pages{font-size:.85rem;line-height:1.9;position:sticky;top:0;z-index:5;backg
 <span><span class="sp-only ix-label">最も多かった大分類 </span>モデル・アーキテクチャ</span>
 <span><span class="sp-only ix-label">最も増えた小分類 </span>業務・研究タスクでの実用検証</span>
 <span><span class="sp-only ix-label">特徴語 </span>argon・decision・agents</span>
-<span class="note">version 1・2026-12-03</span>
+<span class="note">version 1・2026-12-10</span>
 </div>
 <div class="ix-row">
 <span class="ix-month"><a href="2026-09.html">2026-09</a></span>

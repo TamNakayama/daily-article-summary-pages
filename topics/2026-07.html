@@ -42,6 +42,9 @@ td.reps .rep .date{flex:none;margin-right:0} td.reps .rep a:not(.date),td.reps .
 .date{color:#777;font-size:.8rem;margin-right:6px} a.date{text-decoration:underline} /* 日次ページへのリンク（灰色のまま下線） */
 details{margin:4px 0} details summary{cursor:pointer;font-size:.9rem} details ul{margin:.3em 0;padding-left:1.4em;font-size:.88rem}
 .note{font-size:.8rem;color:#666}
+/* 今月の出来事（§9.3）：開いた中身は字下げする */
+details.event{border-bottom:1px solid #EEE;padding:4px 0} details.event>summary{font-size:.95rem} details.event>p,details.event>details{margin:.4em 0 .4em 1.2em;font-size:.9rem}
+details.event summary small{color:#666;white-space:nowrap}
 /* ナビゲーションの行はスクロールしても先頭に固定する（他の月へ移りやすく。§9.7）。背景を塗り、表の固定列（z-index:1）より上に重ねる。
    固定中は margin の部分が透明になり本文が透けるので、下の余白は padding で取る */
 nav.pages{font-size:.85rem;line-height:1.9;position:sticky;top:0;z-index:5;background:#FFF;border-bottom:1px solid #EEE;margin:0;padding:.2em 0 .5em} nav.pages a,nav.pages span{white-space:nowrap} nav.pages span[aria-current]{font-weight:bold} nav.pages .sep{color:#BBB;margin:0 6px}
@@ -119,6 +122,21 @@ nav.pages{font-size:.85rem;line-height:1.9;position:sticky;top:0;z-index:5;backg
 </table></div>
 <p class="note pc-only">右の列は当月の週別件数</p><div class="hl">
 最も記事が多かった小分類：<a href="#detail-models"><b>新モデル・新世代の発表</b></a> 47件</div>
+
+<h2 id="series">モデル系列の推移</h2>
+<p class="hl">当月の上位：<b>Claude</b> 51件（前月比 —）、<b>GPT</b> 41件（前月比 —）、<b>Qwen</b> 24件（前月比 —）（モデル系列が付いた集計単位 44%）</p>
+<details class="series-detail"><summary>表を開く（上位 5 系列・直近 1 か月）</summary>
+<div class="scroll"><table class="aligned" style="--name-w:20.0em">
+<tr><th class="name">系列</th><th>26-07</th><th>前月比</th></tr>
+<tr><td class="name cat" title="Anthropic" style="box-shadow:inset 5px 0 0 #7E57C2"><b>Claude</b><span class="badge top">最多</span></td><td class="hm" style="background:rgba(126,87,194,0.93);color:#FFF">51</td><td class="n ">—</td></tr>
+<tr><td class="name cat" title="OpenAI" style="box-shadow:inset 5px 0 0 #7E57C2"><b>GPT</b></td><td class="hm" style="background:rgba(126,87,194,0.84);color:#FFF">41</td><td class="n ">—</td></tr>
+<tr><td class="name cat" title="Alibaba" style="box-shadow:inset 5px 0 0 #7E57C2"><b>Qwen</b></td><td class="hm" style="background:rgba(126,87,194,0.66);color:#FFF">24</td><td class="n ">—</td></tr>
+<tr><td class="name cat" title="Moonshot AI" style="box-shadow:inset 5px 0 0 #7E57C2"><b>Kimi</b></td><td class="hm" style="background:rgba(126,87,194,0.61);color:#FFF">20</td><td class="n ">—</td></tr>
+<tr><td class="name cat" title="DeepSeek" style="box-shadow:inset 5px 0 0 #7E57C2"><b>DeepSeek</b></td><td class="hm" style="background:rgba(126,87,194,0.57);color:#FFF">17</td><td class="n ">—</td></tr>
+<tr class="cov"><td class="name">モデル系列が付いた記事の割合</td><td class="n">44%</td><td></td></tr>
+</table></div>
+<p class="note">件数は今の辞書にある系列だけを数えた集計単位の数。まとめた版（リリースノート）は代表記事の系列だけを数えています。製品・サービス、基盤・ツール、プラットフォーム・企業の系列は表に含めない（report_view.yaml の series_others で別の表に出せる）。</p>
+</details>
 <div class="two">
 <div>
 
@@ -1060,21 +1078,6 @@ nav.pages{font-size:.85rem;line-height:1.9;position:sticky;top:0;z-index:5;backg
 <ul><li><span class="rep"><a class="date" href="../articles/2026-07-27.html#a-3ab3de0e-c1c5-81dc-98bc-d92bcc12cbad" title="日次まとめ 2026-07-27">07-27</a><a href="https://the-decoder.com/delhi-high-court-hands-openai-a-win-by-rejecting-major-indian-news-agencys-copyright-injunction/" target="_blank" rel="noopener" title="Delhi High Court hands OpenAI a win by rejecting major Indian news agency&#39;s copyright injunction">Delhi High Court hands OpenAI a win by rejecting major Indian news agency&#39;s copyright injunction</a></span></li><li><span class="rep"><a class="date" href="../articles/2026-07-20.html#a-3a43de0e-c1c5-8198-b375-c1e9943e6125" title="日次まとめ 2026-07-20">07-20</a><a href="https://simonwillison.net/2026/Jul/20/afraid-of-chinese-models/#atom-tag" target="_blank" rel="noopener" title="Who’s Afraid of Chinese Models?">Who’s Afraid of Chinese Models?</a></span></li><li><span class="rep"><span class="date" title="公開日 2026-07-16">07-16</span><a href="https://simonwillison.net/2026/Jul/15/grok-build/#atom-tag" target="_blank" rel="noopener" title="xai-org/grok-build, now open source">xai-org/grok-build, now open source</a></span></li><li><span class="rep"><span class="date" title="公開日 2026-07-10">07-10</span><a href="https://www.reddit.com/r/LocalLLaMA/comments/1usbfz3/meta_are_apparently_working_on_an_open_source/" target="_blank" rel="noopener" title="Meta are apparently working on an open source variant of Muse Spark.">Meta are apparently working on an open source variant of Muse Spark.</a></span></li><li><span class="rep"><span class="date" title="公開日 2026-07-05">07-05</span><a href="https://the-decoder.com/hollywood-wants-seedance-banned-and-reportedly-also-wants-to-keep-using-it/" target="_blank" rel="noopener" title="Hollywood wants Seedance banned and reportedly also wants to keep using it">Hollywood wants Seedance banned and reportedly also wants to keep using it</a></span></li></ul>
 <p class="note">安全性研究・リスク管理・倫理</p>
 <ul><li><span class="rep"><a class="date" href="../articles/2026-07-29.html#a-3ad3de0e-c1c5-817a-9907-eca1c4d334c3" title="日次まとめ 2026-07-29">07-29</a><a href="https://the-decoder.com/frontier-ai-developers-urge-international-coordination-to-pace-automated-research-before-capabilities-outstrip-control/" target="_blank" rel="noopener" title="Frontier AI developers urge international coordination to pace automated research before capabilities outstrip control">Frontier AI developers urge international coordination to pace automated research before capabilities outstrip control</a></span></li><li><span class="rep"><a class="date" href="../articles/2026-07-26.html#a-3aa3de0e-c1c5-81a1-aeb4-ff023d8708a9" title="日次まとめ 2026-07-26">07-26</a><a href="https://the-decoder.com/hundreds-asked-chatgpt-for-poison-and-bioweapon-recipes-and-some-got-step-by-step-high-school-level-guides/" target="_blank" rel="noopener" title="Hundreds asked ChatGPT for poison and bioweapon recipes and some got step-by-step high school level guides">Hundreds asked ChatGPT for poison and bioweapon recipes and some got step-by-step high school level guides</a></span></li><li><span class="rep"><a class="date" href="../articles/2026-07-25.html#a-3a93de0e-c1c5-8147-a307-c38740efa5fa" title="日次まとめ 2026-07-25">07-25</a><a href="https://www.reddit.com/r/LocalLLaMA/comments/1v6dy7w/great_arguments_by_member_of_technical_staff_at/" target="_blank" rel="noopener" title="Great Arguments by Member of Technical Staff at Anthropic :D">Great Arguments by Member of Technical Staff at Anthropic :D</a></span></li><li><span class="rep"><span class="date" title="公開日 2026-07-02">07-02</span><a href="https://www.reddit.com/r/LocalLLaMA/comments/1ulb4nx/palantir_ceo_rages_against_closed_models/" target="_blank" rel="noopener" title="Palantir CEO rages against closed models">Palantir CEO rages against closed models</a></span></li></ul>
-</details>
-
-<h2 id="series">モデル系列の推移</h2>
-<p class="hl">当月の上位：<b>Claude</b> 51件（前月比 —）、<b>GPT</b> 41件（前月比 —）、<b>Qwen</b> 24件（前月比 —）（モデル系列が付いた集計単位 44%）</p>
-<details class="series-detail"><summary>表を開く（上位 5 系列・直近 1 か月）</summary>
-<div class="scroll"><table class="aligned" style="--name-w:20.0em">
-<tr><th class="name">系列</th><th>26-07</th><th>前月比</th></tr>
-<tr><td class="name cat" title="Anthropic" style="box-shadow:inset 5px 0 0 #7E57C2"><b>Claude</b><span class="badge top">最多</span></td><td class="hm" style="background:rgba(126,87,194,0.93);color:#FFF">51</td><td class="n ">—</td></tr>
-<tr><td class="name cat" title="OpenAI" style="box-shadow:inset 5px 0 0 #7E57C2"><b>GPT</b></td><td class="hm" style="background:rgba(126,87,194,0.84);color:#FFF">41</td><td class="n ">—</td></tr>
-<tr><td class="name cat" title="Alibaba" style="box-shadow:inset 5px 0 0 #7E57C2"><b>Qwen</b></td><td class="hm" style="background:rgba(126,87,194,0.66);color:#FFF">24</td><td class="n ">—</td></tr>
-<tr><td class="name cat" title="Moonshot AI" style="box-shadow:inset 5px 0 0 #7E57C2"><b>Kimi</b></td><td class="hm" style="background:rgba(126,87,194,0.61);color:#FFF">20</td><td class="n ">—</td></tr>
-<tr><td class="name cat" title="DeepSeek" style="box-shadow:inset 5px 0 0 #7E57C2"><b>DeepSeek</b></td><td class="hm" style="background:rgba(126,87,194,0.57);color:#FFF">17</td><td class="n ">—</td></tr>
-<tr class="cov"><td class="name">モデル系列が付いた記事の割合</td><td class="n">44%</td><td></td></tr>
-</table></div>
-<p class="note">件数は今の辞書にある系列だけを数えた集計単位の数。まとめた版（リリースノート）は代表記事の系列だけを数えています。製品・サービス、基盤・ツール、プラットフォーム・企業の系列は表に含めない（report_view.yaml の series_others で別の表に出せる）。</p>
 </details>
 
 <h2 id="candidates">新規トピック候補</h2>

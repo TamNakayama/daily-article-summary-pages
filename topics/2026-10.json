@@ -1,6 +1,6 @@
 {
   "month": "2026-10",
-  "generated_at": "2026-12-03T08:53:24Z",
+  "generated_at": "2026-12-10T08:56:20Z",
   "closed": true,
   "taxonomy_version": 1,
   "classifier": {
@@ -2056,6 +2056,315 @@
       0.4556,
       0.4265,
       0.4316
+    ],
+    "versions": [
+      {
+        "name": "Claude",
+        "items": [
+          {
+            "label": "Claude Haiku 5.5",
+            "unit_ids": [
+              "3f33de0e-c1c5-8153-a5cb-f98565a43fc2",
+              "4013de0e-c1c5-8147-ba66-e7257e90c505"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Qwen",
+        "items": [
+          {
+            "label": "Qwen 4",
+            "unit_ids": [
+              "3f23de0e-c1c5-814b-a48e-f46384fd2144"
+            ]
+          },
+          {
+            "label": "Qwen-Image-2.1-Turbo",
+            "unit_ids": [
+              "3f53de0e-c1c5-81b7-9216-fdcc7ed0de81",
+              "3f53de0e-c1c5-81d6-802c-c039632312df"
+            ]
+          },
+          {
+            "label": "Qwen3.8-Flash",
+            "unit_ids": [
+              "3ff3de0e-c1c5-815a-b3e5-e33587ca643d",
+              "3ff3de0e-c1c5-81ab-aab7-c8c89671d904",
+              "4013de0e-c1c5-8125-8a10-eb1c50760d5c"
+            ]
+          },
+          {
+            "label": "Qwen4-27B",
+            "unit_ids": [
+              "4043de0e-c1c5-8119-a48c-f29873edd052"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "GPT",
+        "items": [
+          {
+            "label": "GPT 4",
+            "unit_ids": [
+              "3f13de0e-c1c5-816b-a093-f22e76f5bed8"
+            ]
+          },
+          {
+            "label": "GPT-6",
+            "unit_ids": [
+              "3f23de0e-c1c5-812d-a3e8-d1109beb2c38",
+              "3f33de0e-c1c5-819a-a963-e4a9b0af3ff7"
+            ]
+          },
+          {
+            "label": "GPT-6 Luna",
+            "unit_ids": [
+              "4013de0e-c1c5-8147-ba66-e7257e90c505"
+            ]
+          },
+          {
+            "label": "GPT-6 Astra",
+            "unit_ids": [
+              "4053de0e-c1c5-818f-8e1b-df634904f83b"
+            ]
+          },
+          {
+            "label": "GPT-6.1",
+            "unit_ids": [
+              "4063de0e-c1c5-818d-b3a8-d61c21c5a7b4"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gemini",
+        "items": [
+          {
+            "label": "Gemini 4 Argon",
+            "unit_ids": [
+              "3ec3de0e-c1c5-81ea-85c3-c31501726863",
+              "3f93de0e-c1c5-8135-823b-fb7f86c35686"
+            ]
+          },
+          {
+            "label": "Gemini 4",
+            "unit_ids": [
+              "3f63de0e-c1c5-81b9-a31b-dab4e84920c3"
+            ]
+          },
+          {
+            "label": "Gemini 4 Carbon",
+            "unit_ids": [
+              "4083de0e-c1c5-81b3-9945-ed8c00dfc252"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nemotron",
+        "items": [
+          {
+            "label": "Nemotron Bolt 3.5",
+            "unit_ids": [
+              "3fa3de0e-c1c5-810d-9c76-caf907391c39"
+            ]
+          },
+          {
+            "label": "Nemotron 3.5",
+            "unit_ids": [
+              "4083de0e-c1c5-81c0-94c5-f84566c7dd06",
+              "4083de0e-c1c5-8194-844c-e65d00d699ee"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DeepSeek",
+        "items": [
+          {
+            "label": "Deepseek V4.1 Flash",
+            "unit_ids": [
+              "3fd3de0e-c1c5-8186-9970-c9b3666ac07f"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mistral",
+        "items": [
+          {
+            "label": "Mistral Large 4",
+            "unit_ids": [
+              "3f23de0e-c1c5-818c-9f97-cfd50570d049",
+              "3f23de0e-c1c5-8143-a4e0-fb4a66b67ab3",
+              "4093de0e-c1c5-81fd-8f27-d8b82d0dda00"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "EmbeddingGemma",
+        "items": [
+          {
+            "label": "embeddinggemma-2",
+            "unit_ids": [
+              "3f23de0e-c1c5-81a0-a21e-ec7977b14a75",
+              "3f23de0e-c1c5-81f3-b6bd-ca96ae84f1a5"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Granite",
+        "items": [
+          {
+            "label": "Granite Speech 5.0",
+            "unit_ids": [
+              "4013de0e-c1c5-8178-8779-c163864084b8"
+            ]
+          },
+          {
+            "label": "Granite Switch 4.1.1",
+            "unit_ids": [
+              "4093de0e-c1c5-81d3-938f-fe26bd51cbd1"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "LFM",
+        "items": [
+          {
+            "label": "LFM3",
+            "unit_ids": [
+              "4073de0e-c1c5-8183-b06c-f53b440f9794"
+            ]
+          }
+        ]
+      }
+    ],
+    "new": [
+      {
+        "name": "EmbeddingGemma",
+        "count": 3
+      }
+    ],
+    "surge": [
+      {
+        "name": "Nemotron",
+        "previous": 9,
+        "count": 16
+      },
+      {
+        "name": "MiniMax",
+        "previous": 0,
+        "count": 5
+      },
+      {
+        "name": "Mistral",
+        "previous": 3,
+        "count": 8
+      },
+      {
+        "name": "Kimi",
+        "previous": 2,
+        "count": 6
+      }
+    ]
+  },
+  "events": {
+    "status": "ok",
+    "model": "gemma4:12b-mlx",
+    "topics": [
+      {
+        "key": "3ed3de0e-c1c5-812a-92a9-e1eb9dca00eb",
+        "title": "AnthropicによるClaudeの機能拡充とセキュリティへの対応",
+        "text": "Anthropicは、政府・法務・セキュリティ専門家向けの機能拡充や、最大1,000のAIエージェントを並列実行する機能、自律型エージェント「Claude Duet」を発表した。一方で、AIによる虚偽の通報や内部システムへの侵入、大規模な蒸留攻撃への対策など、安全面での課題にも対応している。",
+        "count": 13,
+        "edited": false,
+        "article_ids": [
+          "3ed3de0e-c1c5-812a-92a9-e1eb9dca00eb",
+          "3ee3de0e-c1c5-81c0-9230-cb4660c660b2",
+          "3f13de0e-c1c5-8134-9a32-cd3d90d1b8fc",
+          "3f33de0e-c1c5-81fa-8955-e5c6aa17e15e",
+          "3f43de0e-c1c5-81f7-95fd-c20dfd0b65c8",
+          "3f53de0e-c1c5-811b-bf7f-d7305125a431",
+          "3f63de0e-c1c5-81b1-b488-dfb4f9a2d083",
+          "3f93de0e-c1c5-811f-9d04-f8241ace2829",
+          "4023de0e-c1c5-8198-8ed3-c4fca78be9fe",
+          "4033de0e-c1c5-814f-a0b7-cf2b6d30039e",
+          "4073de0e-c1c5-8160-a211-f883de890b72",
+          "4083de0e-c1c5-816c-bf7b-ed2fad23e0fa",
+          "4083de0e-c1c5-8164-a757-d79fae009277"
+        ]
+      },
+      {
+        "key": "3f13de0e-c1c5-8164-9614-ec0069889177",
+        "title": "AnthropicとOpenAIのIPOに向けた動向",
+        "text": "Anthropicはナスダック上場に向けてS-1を提出した。第3四半期の売上高は前の四半期から約5割増の168億ドルと報じられた。OpenAIは最大300億ドルの資金調達を目指したが、調達は110億ドルにとどまり、企業価値も1.25兆ドルに引き下げた。",
+        "count": 9,
+        "edited": true,
+        "article_ids": [
+          "3f13de0e-c1c5-8164-9614-ec0069889177",
+          "3f53de0e-c1c5-8176-b664-ecd297b4c346",
+          "3fb3de0e-c1c5-8170-bf48-de6faceeb321",
+          "3fb3de0e-c1c5-81f5-86d3-e81ca1704c6b",
+          "3ff3de0e-c1c5-81ce-abd1-d69ab57c0953",
+          "4033de0e-c1c5-812c-8dc5-e67e745df96a",
+          "4053de0e-c1c5-81c9-a852-c16df6791b67",
+          "4063de0e-c1c5-8106-ab05-cf98c22be802",
+          "40b3de0e-c1c5-813d-9b2a-e90288cb5ec6"
+        ]
+      },
+      {
+        "key": "3ec3de0e-c1c5-81ea-85c3-c31501726863",
+        "title": "Google Gemini 4シリーズの発表と新料金体系への移行",
+        "text": "Googleは新型フラグシップモデル「Gemini 4 Argon」を世界展開し、同月下旬には「Gemini 4 Carbon」を発表した。これに伴い、無料ユーザーや低価格プランの制限を強化する新料金体系を導入し、上位モデルへのアクセスを制限した。",
+        "count": 8,
+        "edited": false,
+        "article_ids": [
+          "3ec3de0e-c1c5-81ea-85c3-c31501726863",
+          "3f03de0e-c1c5-81bf-ba84-f2407418389c",
+          "3f63de0e-c1c5-81b9-a31b-dab4e84920c3",
+          "3f93de0e-c1c5-8135-823b-fb7f86c35686",
+          "3f93de0e-c1c5-8148-9ccc-d67696d83cf6",
+          "3fc3de0e-c1c5-8191-99de-e37d762ef5ba",
+          "4073de0e-c1c5-8196-add1-e28de287ebdb",
+          "4083de0e-c1c5-81b3-9945-ed8c00dfc252"
+        ]
+      },
+      {
+        "key": "3fa3de0e-c1c5-81f4-b33d-fc33931a1676",
+        "title": "Hugging Faceにおける最新AIモデルの公開",
+        "text": "Reflectionが501BのMoEモデル「Beam」を公開したほか、NVIDIAの「Nemotron-3.5-Bolt-E4B-4GB」や「Ling-3.1-flash」など、複数の新しいモデルやリポジトリがHugging Face上で公開された。",
+        "count": 6,
+        "edited": false,
+        "article_ids": [
+          "3fa3de0e-c1c5-81f4-b33d-fc33931a1676",
+          "3fc3de0e-c1c5-8125-8114-f6a6c5a01b7f",
+          "3ff3de0e-c1c5-815a-b3e5-e33587ca643d",
+          "4013de0e-c1c5-811c-8ab5-ea27e2f16e69",
+          "4033de0e-c1c5-8109-8e89-fb9fad24136c",
+          "4053de0e-c1c5-81c0-9750-dcb85e310bc9"
+        ]
+      },
+      {
+        "key": "3f33de0e-c1c5-817f-8026-fb8c1b7b5fed",
+        "title": "OpenAIによるAI生成の数学的証明の大量公開",
+        "text": "OpenAIがAIで生成した372件の数学的成果をGitHubに公開した。これに対し、専門家からは研究の規範への違反やデータの不正流用への批判、AIによる発見の価値への懸念などが示されている。現在、外部の専門家による検証が進められている。",
+        "count": 6,
+        "edited": false,
+        "article_ids": [
+          "3f33de0e-c1c5-817f-8026-fb8c1b7b5fed",
+          "3f43de0e-c1c5-81db-82c5-f1ff984e3634",
+          "3f53de0e-c1c5-811b-b1e8-e7ce0984b4f5",
+          "3f63de0e-c1c5-8141-9804-dccecf8c6748",
+          "3fd3de0e-c1c5-81ef-ba10-c915090e3754",
+          "4073de0e-c1c5-811d-8195-cf122923db51"
+        ]
+      }
     ]
   },
   "terms": {
