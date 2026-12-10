@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "generated_at": "2026-12-03T08:53:42Z",
+  "generated_at": "2026-12-10T08:57:26Z",
   "closed": true,
   "taxonomy_version": 1,
   "classifier": {
@@ -2089,6 +2089,293 @@
       0.4265,
       0.4316,
       0.4286
+    ],
+    "versions": [
+      {
+        "name": "Claude",
+        "items": [
+          {
+            "label": "Claude Fable 5.2",
+            "unit_ids": [
+              "4143de0e-c1c5-8110-83ec-fe4829a7a02c",
+              "41b3de0e-c1c5-81c4-86cc-dcd501bfcd2d"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "GPT",
+        "items": [
+          {
+            "label": "GPT-6 Astra",
+            "unit_ids": [
+              "40e3de0e-c1c5-8129-b142-e46b78f7b103",
+              "40e3de0e-c1c5-815f-8622-f07de052558d",
+              "40f3de0e-c1c5-81f1-ba7f-ca997b60eb7e"
+            ]
+          },
+          {
+            "label": "GPT-6.2 Astra",
+            "unit_ids": [
+              "4203de0e-c1c5-8172-9e01-ebf1485ecdae"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gemini",
+        "items": [
+          {
+            "label": "Gemini Omni 1.2 Flash",
+            "unit_ids": [
+              "4103de0e-c1c5-811b-904a-ca4beb02a76f"
+            ]
+          },
+          {
+            "label": "Gemini Robotics 2.5",
+            "unit_ids": [
+              "4153de0e-c1c5-81e3-8c13-c1769469709f"
+            ]
+          },
+          {
+            "label": "Gemini 4 Carbon",
+            "unit_ids": [
+              "4153de0e-c1c5-816f-9fe0-d89242d48507"
+            ]
+          },
+          {
+            "label": "Gemini Decision 1",
+            "unit_ids": [
+              "4163de0e-c1c5-8177-b835-d91830f5ed56"
+            ]
+          },
+          {
+            "label": "Gemini 4 Hydrogen",
+            "unit_ids": [
+              "4173de0e-c1c5-8109-892b-f47b73f01681"
+            ]
+          },
+          {
+            "label": "Gemini 4 Neon",
+            "unit_ids": [
+              "41e3de0e-c1c5-81ac-bfef-c87462e8f6d8"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Qwen",
+        "items": [
+          {
+            "label": "qwen4",
+            "unit_ids": [
+              "40e3de0e-c1c5-81c7-98e5-f661a18f0448"
+            ]
+          },
+          {
+            "label": "qwen4-coder",
+            "unit_ids": [
+              "40e3de0e-c1c5-81c7-98e5-f661a18f0448"
+            ]
+          },
+          {
+            "label": "qwen4-max",
+            "unit_ids": [
+              "40e3de0e-c1c5-81c7-98e5-f661a18f0448"
+            ]
+          },
+          {
+            "label": "Qwen 3.8",
+            "unit_ids": [
+              "40e3de0e-c1c5-8129-b142-e46b78f7b103",
+              "4123de0e-c1c5-810a-b23c-e7207fa258c1"
+            ]
+          },
+          {
+            "label": "Qwen3.8-27B",
+            "unit_ids": [
+              "4133de0e-c1c5-81a5-8849-f0c32755226d",
+              "4163de0e-c1c5-8171-b22d-d117a82d4602"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DeepSeek",
+        "items": [
+          {
+            "label": "DeepSeek-V4.1-Flash",
+            "unit_ids": [
+              "40d3de0e-c1c5-81df-83e8-ca80757cd1dd"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inkling",
+        "items": [
+          {
+            "label": "Inkling 2 Small",
+            "unit_ids": [
+              "4113de0e-c1c5-8182-9bc1-ea238981d69b",
+              "4113de0e-c1c5-8176-9454-cea5919549e6"
+            ]
+          },
+          {
+            "label": "Inkling 2 Mini",
+            "unit_ids": [
+              "41f3de0e-c1c5-8121-8aa3-eb5c65daba9e",
+              "4203de0e-c1c5-812e-a774-c95586407e08"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nemotron",
+        "items": [
+          {
+            "label": "Nemotron 3.5",
+            "unit_ids": [
+              "4253de0e-c1c5-810b-80d8-c2cd60b0c766"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "GLM",
+        "items": [
+          {
+            "label": "GLM-5.4",
+            "unit_ids": [
+              "4233de0e-c1c5-8140-9ac7-ed1a210ae944"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "AlphaGenome",
+        "items": [
+          {
+            "label": "AlphaGenome 2",
+            "unit_ids": [
+              "4173de0e-c1c5-81f5-ab53-e0985ca46912"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Granite",
+        "items": [
+          {
+            "label": "Granite 4.1",
+            "unit_ids": [
+              "4173de0e-c1c5-81fb-9b5a-dc1c1e6508cf"
+            ]
+          }
+        ]
+      }
+    ],
+    "new": [],
+    "surge": [
+      {
+        "name": "Inkling",
+        "previous": 0,
+        "count": 7
+      }
+    ]
+  },
+  "events": {
+    "status": "ok",
+    "model": "gemma4:12b-mlx",
+    "topics": [
+      {
+        "key": "4143de0e-c1c5-8182-a420-c55ea1ca436b",
+        "title": "Nvidiaのジェンスン・フアンCEOの辞任と復帰",
+        "text": "中国情報機関との接触が疑われる女性との関係などをめぐるスキャンダルで、ジェンスン・フアン氏がCEO・社長・取締役を辞任した。米政府との協議や当局の調査で国家安全保障上のリスクはないとされ、約2週間で復帰した。",
+        "count": 11,
+        "edited": true,
+        "article_ids": [
+          "4143de0e-c1c5-8182-a420-c55ea1ca436b",
+          "4153de0e-c1c5-816b-a103-f2db31cfe8c1",
+          "4163de0e-c1c5-8191-87ea-da17c4f7523b",
+          "4173de0e-c1c5-81eb-9a6d-eb2014c32fbc",
+          "4183de0e-c1c5-818f-8c0f-d150d0511eef",
+          "4193de0e-c1c5-81c8-b91c-d1e4a3ade6b2",
+          "4193de0e-c1c5-8119-9ba9-d4003c600c8f",
+          "41a3de0e-c1c5-8166-822e-f26b7ac86ef8",
+          "4223de0e-c1c5-8174-826c-f1cd488d8ae3",
+          "4223de0e-c1c5-818a-929b-f1ff38583d78",
+          "4273de0e-c1c5-81c8-b9ce-cc1636f456f5"
+        ]
+      },
+      {
+        "key": "40d3de0e-c1c5-8164-8336-fe549c5e9886",
+        "title": "Anthropicの歴史的なIPOと事業拡大",
+        "text": "Anthropicは11月19日のIPOで813億ドルを調達し、SpaceXの記録を更新した。1〜9月の売上高は332.4億ドルに急増した一方、負債の再評価などで純損失は1040億ドルに膨らんだ。xAIの最大の顧客で、月額約31億ドルの契約を結んでいる。",
+        "count": 9,
+        "edited": true,
+        "article_ids": [
+          "40d3de0e-c1c5-8164-8336-fe549c5e9886",
+          "4113de0e-c1c5-8166-b318-ef7b5501fe95",
+          "4123de0e-c1c5-8148-a497-ff652761d74b",
+          "4153de0e-c1c5-81b2-8977-d2c47cb9d1f8",
+          "4163de0e-c1c5-8147-8006-c8b2d0ad88b7",
+          "4193de0e-c1c5-8195-be56-cefeb801d2c5",
+          "41a3de0e-c1c5-8192-9808-f729755d8b73",
+          "41e3de0e-c1c5-8165-b22b-db406cd764dd",
+          "4233de0e-c1c5-81cc-89c1-f7fa91acd3c8"
+        ]
+      },
+      {
+        "key": "40e3de0e-c1c5-8105-8e31-c87e930df002",
+        "title": "AnthropicによるClaudeの機能拡張と安全対策",
+        "text": "Anthropicは、ビデオ通話への参加やプルリクエストの自律的なレビュー・承認を行う「Claude Meetings」や「Claude Ship」などの新機能を発表した。また、ゲームのクローン作成を制限する対策を導入し、銀行口座の閲覧や製造業向けプラグインなどの機能も提供している。",
+        "count": 8,
+        "edited": false,
+        "article_ids": [
+          "40e3de0e-c1c5-8105-8e31-c87e930df002",
+          "4113de0e-c1c5-81b5-9acd-c01349333eb2",
+          "4153de0e-c1c5-81e6-b480-eebbfbc72ac7",
+          "4173de0e-c1c5-8182-86a4-d5aef5b4bf57",
+          "4193de0e-c1c5-81ab-8127-f9aa15cc038e",
+          "4233de0e-c1c5-8199-9ed5-e15dac7e58eb",
+          "4243de0e-c1c5-8109-be49-f3865acb9e51",
+          "4283de0e-c1c5-81e3-8296-c6da21fbda84"
+        ]
+      },
+      {
+        "key": "4103de0e-c1c5-811b-904a-ca4beb02a76f",
+        "title": "Google Gemini 4シリーズのモデル拡充",
+        "text": "Googleは1ヶ月でHydrogen、Carbon、Neonの3モデルを含むGemini 4シリーズを相次いで発表した。CarbonはMathArenaで首位を獲得し、NeonはCarbonより高速で安価な性能を示した。複雑な価格体系や推論レベルの設定が導入されている。",
+        "count": 8,
+        "edited": false,
+        "article_ids": [
+          "4153de0e-c1c5-816f-9fe0-d89242d48507",
+          "4153de0e-c1c5-8177-b1c6-fb295747f359",
+          "4173de0e-c1c5-8109-892b-f47b73f01681",
+          "4183de0e-c1c5-81ed-a488-c757255a0474",
+          "41a3de0e-c1c5-816b-8ae8-e0fcfb3b6923",
+          "41e3de0e-c1c5-81ac-bfef-c87462e8f6d8",
+          "41e3de0e-c1c5-81c7-aaf6-c370c04fd266",
+          "41e3de0e-c1c5-81c8-b3c9-dc86b87f44c5"
+        ]
+      },
+      {
+        "key": "40e3de0e-c1c5-815f-8622-f07de052558d",
+        "title": "OpenAIがGPT-6.2 AstraとSolを発表",
+        "text": "OpenAIは、最高難度向けのGPT-6.2 Astraと日常業務向けのGPT-6.2 Solを発表した。Astraは数学の定理を独自に証明し、ChatGPTに展開されたSolは画像理解や複雑な指示への追従が向上した。一方で、料金計算の誤りの修正により、利用制限に早く達するようになった。",
+        "count": 7,
+        "edited": true,
+        "article_ids": [
+          "41d3de0e-c1c5-8136-982a-c3f2d502f7f5",
+          "4203de0e-c1c5-8119-b049-eabe1ed947d4",
+          "4203de0e-c1c5-8172-9e01-ebf1485ecdae",
+          "4213de0e-c1c5-81d9-aaa7-cffa232ce96a",
+          "4223de0e-c1c5-81a8-a993-e7e485eb1577",
+          "4233de0e-c1c5-8165-8a03-e43ae5d3742d",
+          "4263de0e-c1c5-818e-a3e5-e236867ba7c8"
+        ]
+      }
     ]
   },
   "terms": {
