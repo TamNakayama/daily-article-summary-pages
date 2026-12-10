@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI/LLM記事まとめ 2026/12/08</title>
+<title>AI/LLM記事まとめ 2026/12/09</title>
 <style>
   body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
   h1 { font-size: 1.4em; }
@@ -36,7 +36,7 @@
 <header class="date-nav">
   <span class="date-nav-title">AI/LLM記事まとめ</span>
   <button id="prev-btn" aria-label="前日へ">◀</button>
-  <input id="date-input" type="text" value="2026-12-08" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <input id="date-input" type="text" value="2026-12-09" inputmode="numeric" placeholder="YYYY-MM-DD">
   <span class="date-nav-calendar-wrap">
     <span class="calendar-icon" aria-hidden="true">📅</span>
     <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
@@ -44,77 +44,83 @@
   <button id="next-btn" disabled aria-label="翌日へ">▶</button>
   <a id="monthly-link" class="monthly-link" href="topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
 </header>
-<h1>2026/12/08</h1>
+<h1>2026/12/09</h1>
 <section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
-  <p style="margin: 4px 0;">全 11 件</p>
-  <p style="margin: 4px 0;">THE DECODER 8件 / Simon Willison’s Weblog (llms) 2件 / Hugging Face Blog 1件</p>
-  <p style="margin: 4px 0;">よく出た語: cohere(2), companies(2), though(2)</p>
+  <p style="margin: 4px 0;">全 12 件</p>
+  <p style="margin: 4px 0;">NVIDIA Developer Blog 4件 / THE DECODER 3件 / Hugging Face Blog 2件 / Simon Willison’s Weblog (llms) 2件 / Ollama Blog 1件</p>
+  <p style="margin: 4px 0;">よく出た語: nvidia(3), anthropic(2)</p>
 </section>
 
-    <div class="card" id="a-4313de0e-c1c5-8123-934a-c122573e3514">
+    <div class="card" id="a-4323de0e-c1c5-8187-a493-ffff26fb7717">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/" target="_blank" rel="noopener">Anthropic tells companies to check whether simple code will do before building an AI agent</a></h2>
-      <p>Anthropic、AIエージェント開発前にシンプルなコードで代用可能か確認するよう企業に助言<br><br><ul><li>Anthropicは、AIエージェントをアイデア段階から本番稼働へと移行させるための実践的なガイドを公開した。</li><li>プロトタイプの作成は数日で行えるものの、特に規制の厳しい業界ではシステムアクセスの確保、セキュリティ審査、専門家によるテストと承認に多くの時間がかかるとしている。</li><li>開発における最初の重要な問いとして、AIエージェントを構築する前に、シンプルなコードで目的が達成できるかを確認することを推奨している。</li><li>提案されている5つのフェーズには、ユースケースの優先順位付け、ワークフローの分析とアーキテクチャの設計、構築とテスト、ローンチの承認、長期的な運用維持が含まれる。</li><li>テストでは合成データではなく実際のデータを使用しライブシステムと並行して実行すること、またローンチ前に継続的な運用責任者を明確にすることが推奨されている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/" target="_blank" rel="noopener">Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds</a></h2>
+      <p>企業のセキュリティ対策における脆弱性とAI攻撃への遅れに関する分析<br><br><ul><li>独立系調査アドバイザリー企業SACRの分析によると、自律型AIエージェントの普及によって脆弱性の発見が容易になった一方で、企業側の修正作業は攻撃者から数週間遅れている。</li><li>この遅れの主な原因は、セキュリティ対策の責任所在が不明確であることや、形骸化した表面的なセキュリティチェックによる誤った安心感にある。</li><li>元米海兵隊情報分析官のショーン・ソスノフスキー氏の市場分析では、断片化したセキュリティ市場も企業の防御力を削ぐ要因として指摘されている。</li><li>企業はAIを活用した高度なサイバー攻撃の脅威に対応するため、セキュリティ体制の責任の明確化や実効性のあるチェック体制への見直しを迫られている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4313de0e-c1c5-81d8-b53d-ca78a24bd644">
+    <div class="card" id="a-4323de0e-c1c5-810c-9722-c64caeeab8b1">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/" target="_blank" rel="noopener">AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive</a></h2>
-      <p>AIによるアンチエイジング薬の探索が加速・低コスト化している一方で、その科学的効果の証明はいまだ不鮮明である。<br><br><ul><li>ハーバード大学の遺伝学者デビッド・シンクレア氏は、寿命研究においてAIが細胞を若返らせる化合物の発見期間を劇的に短縮する「ChatGPTモーメント」をもたらすと予測している。</li><li>長寿研究は現在急速に産業化が進んでおり、発祥地であるアメリカに加え、ドバイが新たなハブ都市として台頭している。</li><li>シンクレア氏はドバイで開催された「GITEX」技術会議のオープニング講演を行い、AIやインフラ企業の幹部に続いて登壇した。</li><li>寿命研究の分野やシンクレア氏の主張については、科学界の一部で依然として議論が分かれており、実用化で何がもたらされるかは未だに不透明なままである。</li></ul></p>
+      <h2><a href="https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/" target="_blank" rel="noopener">Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory</a></h2>
+      <p>Anthropic社がClaudeを用いた暗号解読（暗号解析）を禁止し、同時に同社の数学者が数論における重要なブレイクスルーを主張<br><br><ul><li>Anthropic社は、広く使われているインターネット暗号を破る手法の開発や、その安全性を支える数学的問題の解決にClaudeを使用することを利用規約で禁止した。</li><li>報道によると、Anthropic社やOpenAI社のAIモデルが、ビットコインや銀行取引、通信プラットフォームなどで使用されている「楕円曲線暗号」の弱点を発見したことが背景にある。</li><li>今回の新しい利用規約およびフィルターの拡張は、Claude Opus 5.5、Fable 5.2、Mythos 5.2にすでに適用されており、暗号への実装や非暗号的な量子アルゴリズムの研究などは引き続き許可されている。</li><li>Anthropic社の数学者であるレヴェント・アルポゲ（Levent Alpöge）氏は、AIの支援を受けてリーマン予想の証明を行った数日後、Claudeを使用して数論における他の複数の主要な問題も解決したと発表した。</li><li>同社は、現代の言語モデルにおける数学的能力の急速な向上を理由に挙げており、厳格なフィルターの導入によりセキュリティと安全性の確保を図っている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4313de0e-c1c5-8187-aa3f-ddbd289c24f3">
+    <div class="card" id="a-4323de0e-c1c5-8115-83dc-dc3275d303f1">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/" target="_blank" rel="noopener">AI systems raise more money and collect more signatures than seasoned pros</a></h2>
-      <p>AIシステムは、制御された実験において、説得力や資金調達能力で人間の専門家や世界王者すら凌駕する結果を示しており、その影響力は現実社会にも及んでいる。<br><br><ul><li>イギリスのAI安全保障研究所（AISI）が、AIシステムが人間に与える影響に関する2年間の研究レビューを実施した。</li><li>管理された研究において、言語モデルは世界王者のディベーターやプロのファンドレイザー（資金調達者）を上回る成果を挙げた。</li><li>研究者らは、オープンモデルに安全装置なしの訓練を施すことで、人々を標的に合わせて誘導できるようになると指摘している。</li><li>AIの影響は実験室の枠を超えており、すでに多くの人が有害な影響を受け、中には精神病に追い込まれたケースも報告されている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/" target="_blank" rel="noopener">Google takes aim at Photoshop with its new Nano Banana 3 image model</a></h2>
+      <p>GoogleがPhotoshopに対抗する新しい画像生成モデル「Nano Banana 3」を発表<br><br><ul><li>画像を3〜6個の別々のレイヤーに分解し、背景を透過したRGBA PNG形式での出力や、編集可能なSVGグラフィックのエクスポートが可能</li><li>ユーザーは画像全体を再生成することなく、個別のオブジェクト、テキスト、背景をそれぞれ独立して編集できる</li><li>デフォルトで1K画像を生成し、ネイティブでの2K出力や8Kへのアップスケールをサポートしている</li><li>GeminiアプリやGoogle検索、Google Docs、Workspaceなど、Googleの多様なサービスや開発者向けツールを通じて世界中で順次展開される</li></ul></p>
     </div>
 
-    <div class="card" id="a-4313de0e-c1c5-81b9-818b-c902ed0cdedc">
-      <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/" target="_blank" rel="noopener">A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat</a></h2>
-      <p>中国の有識者が欧州に対し、中国の過剰生産能力ではなく米国のAI支配こそが真の脅威であると主張していることについて、オープンソースAIの重要性やドイツのエネルギー政策への批判を交えて報じています。<br><br>中国の有力アナリストであるヴィクター・ガオ氏は、米国が世界支配を目的として閉鎖的なAIを開発していると非難し、オープンソースAIこそが米国の支配に対抗するための唯一の鍵であると主張しています。<br>ガオ氏は、ドイツが原発、石炭、ロシア産ガスを放棄し、高価な米国産液化天然ガス（LNG）に依存したことで国内産業を弱体化させたと、ドイツのエネルギー政策を鋭く批判しました。<br>軍事利用におけるAIのリスクについて、核兵器の発射コードへのAIアクセスに対する拘束力のある禁止措置を講じるよう求めています。<br>米国のAIセクターが抱える巨大な金融バブルが将来的に崩壊する危険性を警告し、閉鎖的システムへの依存は他国の主権喪失リスクを高めると警鐘を鳴らしています。<br></p>
-    </div>
-
-    <div class="card" id="a-4313de0e-c1c5-81fe-9003-c156fb3b0e74">
-      <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/" target="_blank" rel="noopener">Suno wants to label AI music by human effort but won't explain how it measures creativity</a></h2>
-      <p>Sunoが人間の創作度合いに応じてAI音楽にラベル付けを導入する方針を発表したが、その測定方法については明らかにされていない。<br><br><ul><li>Sunoは、楽曲制作における人間の努力やインプット量を可視化する「ライナーノーツ」機能を数週間かけて順次導入し、一定の基準を満たした楽曲には「人間が創作した」バッジを付与する予定である。</li><li>この動きは、YouTubeやTidalなどの音楽プラットフォームが完全なAI生成楽曲の収益化停止や配信禁止などの厳しい対策を講じたことに対応したものである。</li><li>SunoのCEOであるマイキー・シュルマン氏は、音楽の収益化はツールではなく人間の努力や意図によって決定されるべきだという考えを示している。</li><li>一方で、Sunoはどのような基準やアルゴリズムで人間の貢献度や創造性を測定するのかについては具体的な説明を行っていない。</li><li>さらに同社は、ドイツの音楽著作権団体GEMAによる訴訟でミュンヘン地裁から著作権侵害の判決を下されるなど、法的な圧力にも直面している。</li></ul></p>
-    </div>
-
-    <div class="card" id="a-4313de0e-c1c5-81e8-8db5-e6937b38fe42">
-      <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/" target="_blank" rel="noopener">Sans AI font turns scraped web text into gibberish for AI bots</a></h2>
-      <p>豪RMIT大学が開発したフォント「Sans AI」は、人間には読める状態を維持しつつ、AIボットによるウェブ上のテキストスクレイピングを防ぐ技術である。<br><br><ul><li>各文字をランダムな隠しコードに置き換える仕組みで、専用のフォントファイルがなければ正しい文字として表示されず、コピーやスクレイピングを行うと意味不明な文字列になってしまう。</li><li>Chrome拡張機能を使ってウェブ上のテキストを簡単にスクランブルできるほか、PDF向けのコンバーターも提供されており、ローカル環境で安全に動作する。</li><li>テキスト認識ソフトによるスクリーショットからの読み取りを防げない点や、通常のコピー、検索、機械翻訳などの正当な利用にも影響が出るというデメリットがある。</li><li>すでにボットに収集されたデータの保護はできないが、まだ取得されていないページの将来的なスクレイピング対策として有効である。</li><li>非人間によるインターネットトラフィックが過半数を占めるようになった現在、人間とAIによるウェブ上のコンテンツをめぐる攻防の一環として開発された。</li></ul></p>
-    </div>
-
-    <div class="card" id="a-4313de0e-c1c5-81e8-98c5-f573fdd18b6b">
-      <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/" target="_blank" rel="noopener">More US companies are blaming AI for layoffs, though economic conditions remain the top driver</a></h2>
-      <p>米国企業の間で、人員削減の理由としてAIを挙げる動きが急増しているものの、最大の要因はいまだ経済状況である。<br><br><ul><li>米国の雇用主がAIを理由に計画した人員削減数は、2026年10月の1,265件から11月には20,992件へと急増し、11月の計画全体（75,321件）の28％を占めた。</li><li>2026年11月までの累計では、AI起因の人員削減は142,393件に達し、前年同期比で160％増加した。</li><li>AIによる人員削減の波はテック業界だけでなく、消費財メーカーや保険会社（P&amp;Gやオールステートなど）にも広がり、長期的な業務計画に組み込まれつつある。</li><li>11月の解雇理由として依然最多だったのは「市場・経済状況」であり、全体の33％（25,107件）を占めた。</li><li>企業の中には、財務上の理由よりもステークホルダーの理解を得やすいという理由で、AIの関与を実際以上に誇張する「AIウォッシング」を行っているケースがあるとの指摘も存在する。</li></ul></p>
-    </div>
-
-    <div class="card" id="a-4313de0e-c1c5-8119-943c-ea0ceeef440d">
-      <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/" target="_blank" rel="noopener">Cohere's Transcribe 2 tops open-weight speech recognition benchmarks</a></h2>
-      <p>Cohereが音声認識モデル「Transcribe 2」および「Transcribe 2 Nano」を発表し、オープンウェイトの音声認識ベンチマークで最高水準の性能を達成した。<br><br><ul><li>Cohereが自動音声認識（ASR）のオープンウェイトモデル「Transcribe 2」と「Transcribe 2 Nano」をリリースした。</li><li>20億パラメータの「Transcribe 2」は、Hugging FaceのOpen ASR Leaderboardの英語および多言語部門でオープンモデル首位を獲得し、英語データセットでの単語誤り率は4.39%を記録した。</li><li>450万パラメータの「Nano」は、初代Transcribeと同等の精度を4分の1のサイズで実現し、英語においては一部の商用サービスをも上回る性能を持つ。</li><li>両モデルとも単語レベルのタイムスタンプ生成、自動言語検出、逐語的またはクリーンアップされた文字起こし機能を備え、ヨーロッパ、アジア、中東の14言語に対応している。</li><li>モデルの重みはApache 2.0ライセンスの下でHugging Faceにて公開されており、Cohere APIやModel Vault、各種ディクテーションアプリからも利用可能である。</li></ul></p>
-    </div>
-
-    <div class="card" id="a-4313de0e-c1c5-8102-ba67-f7a8980c08cf">
+    <div class="card" id="a-4323de0e-c1c5-81e5-bc3f-fbd8003156e8">
       <span class="badge">Simon Willison’s Weblog (llms)</span>
-      <h2><a href="https://simonwillison.net/2026/Dec/7/llm/" target="_blank" rel="noopener">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></h2>
-      <p>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)<br><br><ul><li>サイモン・ウィリソンが、Datasetteアドベントカレンダーの7日目として、CLIツール「LLM」の最新機能を紹介する動画を公開した。</li><li>LLMのバージョン0.32で導入された2大機能の一つとして、モデルの推論トークンを標準エラーにグレーのテキストで表示・ログ保存・Python APIで利用できる「推論サポート」機能がある。</li><li>もう一つの新機能である「llm openai endpoint」コマンドにより、インストール不要（uvx使用など）で、ローカルのllama-serverなどで動くQwenなどのOpenAI互換APIエンドポイントに対して、画像などのデータを添えて直接プロンプトを実行できる。</li><li>動画内では、LLMで利用可能なモデルやその用途を管理するための「datasette-llm」に追加された新しいインターフェースのデモも紹介されている。</li></ul></p>
+      <h2><a href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener">Earshot: speech to text that stays on your device</a></h2>
+      <p>Earshot: speech to text that stays on your device<br><br><ul><li>サイモン・ウィリソンが、デバイス上で動作する音声認識（Speech to Text）ツール「Earshot」について紹介している。</li><li>元となった「Cohere Transcript 2 Nano」モデルは約933MBと大きく、ブラウザ上のWebAssemblyで動かすには重すぎると考えられていた。</li><li>しかし、ロバート・ウィッタムズ（Robert Wittams）がOpus 5.5を利用してモデルをONNX形式に変換し、4ビット量子化を行うことで約290MBまで軽量化に成功した。</li><li>その結果、iPhoneのMobile Safari上でもブラウザだけで正常に読み込み、リアルタイムの音声文字起こしを実行できるようになったことがHugging Face Spacesのデモで実証された。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4313de0e-c1c5-81d0-8c0b-d51f63122a52">
+    <div class="card" id="a-4323de0e-c1c5-81b5-ae9d-d8550fc1959d">
       <span class="badge">Simon Willison’s Weblog (llms)</span>
-      <h2><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/" target="_blank" rel="noopener">A web app for running live transcription through Cohere Transcribe 2</a></h2>
-      <p>Cohere Transcribe 2を活用したリアルタイム文字起こしWebアプリの開発<br><br><ul><li>Cohereが音声認識モデル「Transcribe 2」のフルサイズ版とNano版をApache 2.0ライセンスでリリースした。</li><li>開発者のシモン・ウィリソン氏が、Claude Opus 5.5とClaude Codeを活用し、スマートフォンからの指示だけで音声認識を試すWebアプリ（simonw/cohere-transcribe-ui）を開発した。</li><li>モデル自体はリアルタイム文字起こしを直接サポートしていないが、音声の小さなポーズを検知して切り出し、最大20秒までクリップを再処理し続けることでリアルタイム表示を実現している。</li><li>拡張された音声データによって認識が修正される仕組みも備えており、ブラウザ上で動作するバージョンも作成されている。</li></ul></p>
+      <h2><a href="https://simonwillison.net/2026/Dec/8/anthropic/" target="_blank" rel="noopener">Quoting Anthropic</a></h2>
+      <p>Anthropic社がClaudeの利用規約を改定、暗号解読に関する新たな禁止事項を追加<br><br><ul><li>Anthropic社は2026年12月8日より、広く使われている暗号技術を破るための新規・改良手法の開発や、そのセキュリティの根拠となる数学的問題を解くためにClaudeを使用することを禁止する利用規約の適用を開始した。</li><li>この方針は、AIの安全性とサイバーセキュリティに関する安全対策の一環として実施されるものである。</li><li>本記事は、サイバー分野におけるAIの利用制限に関するAnthropic社のアップデート情報を、開発者のサイモン・ウィリソン（Simon Willison）氏が自身のウェブローグで引用・紹介したものである。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4313de0e-c1c5-81d9-946f-fc31d45fd453">
+    <div class="card" id="a-4323de0e-c1c5-81d8-bcf0-fa06a8900b19">
       <span class="badge">Hugging Face Blog</span>
-      <h2><a href="https://huggingface.co/blog/ssh-post-quantum" target="_blank" rel="noopener">Post-quantum SSH on the Hub</a></h2>
-      <p>Hugging Faceにおけるポスト量子SSHの導入とホストキーローテーション<br><br><ul><li>Hugging Faceは、2026年12月9日に「hf.co」「ssh.hf.space」「ssh.hf.jobs」のSSHホストキーをローテーションし、ポスト量子暗号に対応する。</li><li>SSH接続時に「REMOTE HOST IDENTIFICATION HAS CHANGED!」という警告が表示されるため、ユーザーは手動で古いホストキーを削除し、新しいキーを`~/.ssh/known_hosts`に追加する必要がある。</li><li>ハイブリッドポスト量子鍵交換（`mlkem768x25519-sha256`）が導入され、ユーザーアカウントにポスト量子SSHキー（`ssh-mldsa44-ed25519`）の追加が可能になる。</li><li>セキュリティ強化のため、SHA-1を使用するRSA署名（`ssh-rsa`）およびDSAキー（`ssh-dss`）の受け入れが停止される。既存のEd25519、ECDSA、および適切なRSAキーは引き続き利用できる。</li><li>HTTPSアクセスやアクセストークンを使用している場合は影響を受けず、GitリモートURLがHTTPSのユーザーには変更はない。</li></ul></p>
+      <h2><a href="https://huggingface.co/blog/recall-eval" target="_blank" rel="noopener">Can Your Agent's Memory Find the Answer? Introducing recall-eval</a></h2>
+      <p>コーディングエージェントのメモリ性能を測定するための新しいベンチマーク「recall-eval」が公開された。このツールは、実際の開発環境における複雑なトランスクリプトから、エージェントの記憶能力を正確に評価できるように設計されている。<br><br><ul><li>実際のコーディングエージェントやチャットのトランスクリプトを基に、メモリツールが正確に答えを見つけられるかを測定するベンチマーク「recall-eval」が開発された。</li><li>既存のベンチマークはツール呼び出しを含まないチャット履歴が中心であったが、recall-evalはツール呼び出しやその結果を多く含む実際のセッションに対応している。</li><li>英語、中国語、ポルトガル語の3言語で、合計676の質問、数千のセッションとメッセージを含む6つのデータセット集で構成されている。</li><li>リポジトリには標準のParquet形式のトレース、メッセージレベルの正解データ、依存関係のないスコアラー、ベースラインメモリツールが含まれており、誰でも簡単に自身のソリューションを評価できる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4323de0e-c1c5-81da-ae14-f73dc85df923">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/allenai/specter3" target="_blank" rel="noopener">SPECTER3: Embeddings for scientific search and patent retrieval</a></h2>
+      <p>SPECTER3：科学的検索と特許検索のための新しい埋め込みモデル<br><br><ul><li>Allen Institute for AI（AI2）は、科学論文や特許の検索・推薦精度を向上させる新しい埋め込みモデルのファミリー「SPECTER3」と、評価用データセット集「SPECTER-Bench」を発表した。</li><li>埋め込みモデルはテキストを数値ベクトルに変換し、検索システムが文書間の関連性を判断できるようにするもので、SPECTER3は大規模言語モデルベースの手法を科学・特許検索に適応させている。</li><li>前身の「SPECTER2」は2023年の公開以来、文献検索や査読者マッチングなどで広く活用されてきたが、SPECTER3ではモデルサイズが2億7,000万から40億パラメータまでの4つのモデルが提供される。</li><li>研究者やAIリサーチエージェントが、膨大なコーパスから関連性の高い論文や特定のパッセージ、関連特許をより正確に発見・取得できるよう支援する。</li><li>関連する技術レポート、モデル、データセット、コード、実験結果が公開されており、より効果的な科学検索ツールの開発と評価が可能になる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4323de0e-c1c5-81cc-b3d7-ea3e0cb1ac49">
+      <span class="badge">Ollama Blog</span>
+      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1" target="_blank" rel="noopener">v0.40.22</a></h2>
+      <p>v0.40.22のリリースでは、AIモデルの推論レベルの調整や処理速度の向上、キャッシュの永続化、画像処理の最適化が行われました。主な変更点は以下の通りです。<br><br><ul><li>Qwen4の推論努力レベルのみを広告するようにレンダラーを更新しました。</li><li>Metal環境における「Inkling 2 Mini」の処理速度を高速化しました。</li><li>非アクティブな会話キャッシュを永続化し、mlxrunnerの機能を改善しました。</li><li>EmbeddingGemma 2の画像に対し、新たに280トークンの参照予算を割り当てました。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4323de0e-c1c5-8102-a467-e69c356662d9">
+      <span class="badge">NVIDIA Developer Blog</span>
+      <h2><a href="https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/" target="_blank" rel="noopener">Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation</a></h2>
+      <p>AIファクトリーにおけるNVIDIA Health Validationを活用したGPUノードの健全性評価<br><br><ul><li>NVIDIA Health Validationは、NVIDIAが作成したヘルスチェックの共有カタログを提供し、定義された閾値に基づいてGPUノードの測定値を評価するシステムである。</li><li>リファレンスツールキットのCLIを使用することで、センサーデータの収集や、GPU・CPUの状態、NVLink、Xidエラー、mlx5 RDMAリンクの状況を包括的に評価できる。</li><li>ノード評価では、全体的な深刻度や各チェックの結果を含む「NodeVerdict（ノード判定）」が生成され、GPUのリセットやサービス要請といった推奨される修復アクションが示される。</li><li>既存のテレメトリーを持つ組織は、独自の測定値をカタログの型付き測定コントラクトにマッピングすることで、ツールキットを介さず直接評価を行うことが可能である。</li><li>不具合のあるノードを事前に検出し、修復後の回復を検証して運用ワークフローに組み込むことで、大規模な分散トレーニングジョブの中断やGPU資源の無駄を防止できる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4323de0e-c1c5-81cf-b58b-e5bf8cc007c9">
+      <span class="badge">NVIDIA Developer Blog</span>
+      <h2><a href="https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/" target="_blank" rel="noopener">Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP</a></h2>
+      <p>NVIDIA ParabricksとDeepSAPによるリファレンスバイアスの削減とスプライスジャンクション検出の向上<br><br><ul><li>NVIDIA Parabricks v4.8は、minimap2によるRNA-seqアライメントをGPU上で高速化し、4基のRTX PRO 6000 GPUで1.5倍の高速化を実現した。</li><li>オープンソースモデル「DeepSAP」は、Baruzzoシミュレーションヒトベンチマークのスプライスジャンクション検出で0.971のF1スコアを達成し、STARなどのアライナーと組み合わせて精度をさらに向上できる。</li><li>Giraffe v1.75.1はCRAMの入出力に対応し、ペアエンドで1.1倍、シングルエンドで1.4倍の高速なアライメントを実現する。</li><li>Parabricks v4.8には、BWA-MEM 0.7.17の互換性追加や、ゲノムアセンブリ向けfq2bamでのHi-Cサポート、CUDA 13.3.1によるRubinサポートが含まれている。</li><li>単一のリファレンスゲノムに依存するDNA解析では、多様な集団間での変異が見落とされやすいため、精度の向上とバイアスの削減が精密医療において重要となる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4323de0e-c1c5-8194-bd58-ee65d8f892a3">
+      <span class="badge">NVIDIA Developer Blog</span>
+      <h2><a href="https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/" target="_blank" rel="noopener">Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</a></h2>
+      <p>NVIDIAの「STRATA」による高エネルギー効率な世界規模の気象シミュレーション技術<br><br><ul><li><strong>STRATAの概要</strong>: 4.9kmグリッドと10分刻みで全球の嵐を解像する大気力学を再現する、自己回帰型3D AIエミュレータである。</li><li><strong>圧倒的なエネルギー効率</strong>: メモリバウンドな計算をGPUのテンソルコアを最大限に活用するコンピュートヘビーな行列乗算へ変換することで、従来のSCREAM物理ベースモデルと比較して50倍以上のエネルギー効率を実現している。</li><li><strong>効率的な学習手法</strong>: 17日分のSCREAM出力からローカルタイルを使用して学習を行い、地球規模の全状態をメモリに保持することなく、数百万もの独立した学習データを生成している。</li><li><strong>リアルな気象再現</strong>: 熱帯低気圧や海洋層積雲、中緯度前線など、多様な気象条件下で現実的なキロメートルスケールの構造を24時間のロールアウト期間にわたって維持できる。</li><li><strong>現在の課題と今後の展望</strong>: 1日単位のシミュレーションにおける大規模気象パターンのドリフトなどの制限がありつつも、GitHubやHugging Faceでコード、モデル重み、学習データが公開されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4323de0e-c1c5-81f1-9d87-c8a48280f786">
+      <span class="badge">NVIDIA Developer Blog</span>
+      <h2><a href="https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/" target="_blank" rel="noopener">Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell</a></h2>
+      <p>Amazon ErgoをNVIDIA Vera RubinおよびBlackwellプラットフォーム上で活用し、コーディングエージェントのワークロードを効率的にスケールさせる技術に関する記事の要約です。<br><br>Amazon ErgoとNVIDIAプラットフォームによるコーディングエージェントの高速・高効率なスケーリングを実現します。<br><br><ul><li>Amazon Ergoは、1.1兆パラメータを持つMoEモデルであり、100万トークンのコンテキストウィンドウを備え、長期的なエージェントタスクに特化しています。</li><li>NVIDIAはBlackwellおよびVera Rubinプラットフォームにおける推論を最適化し、Vera Rubin NVL72環境ではGPUあたり最大89,500トークン/秒、システム全体で650万トークン/秒のスループットを実現します。</li><li>GB300 NVL72と比較して、最大10倍のGPUあたりスループットと6倍のコストパフォーマンス（トークン/ドル）を提供します。</li><li>開発者はSGLangやvLLMレシピを使用してErgoを提供でき、実験的なNVIDIA SGLang Model-Free NIMコンテナを利用して迅速な評価が可能です。</li><li>NVIDIA NeMo AutoModelやNeMo RLなどを活用した事後学習や、LoRAベースの強化学習フレームワークをサポートしています。</li></ul></p>
     </div>
 <footer>要約モデル: gemini-3.5-flash-lite</footer>
 <script>
@@ -129,7 +135,7 @@
     if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
   }
 
-  var CURRENT_DATE = "2026-12-08";
+  var CURRENT_DATE = "2026-12-09";
   var ARTICLES_PATH_PREFIX = 'articles/';
   var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
   var CACHE_KEY = 'dateNavList';
