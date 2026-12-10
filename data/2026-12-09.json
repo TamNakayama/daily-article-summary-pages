@@ -1,0 +1,110 @@
+[
+  {
+    "id": "4323de0e-c1c5-8187-a493-ffff26fb7717",
+    "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+    "site": "THE DECODER",
+    "published": "2026-12-09T09:49:28.000Z",
+    "fetched": "2026-12-10T00:00:38.818Z",
+    "summary": "企業のセキュリティ対策における脆弱性とAI攻撃への遅れに関する分析\n\n- 独立系調査アドバイザリー企業SACRの分析によると、自律型AIエージェントの普及によって脆弱性の発見が容易になった一方で、企業側の修正作業は攻撃者から数週間遅れている。\n- この遅れの主な原因は、セキュリティ対策の責任所在が不明確であることや、形骸化した表面的なセキュリティチェックによる誤った安心感にある。\n- 元米海兵隊情報分析官のショーン・ソスノフスキー氏の市場分析では、断片化したセキュリティ市場も企業の防御力を削ぐ要因として指摘されている。\n- 企業はAIを活用した高度なサイバー攻撃の脅威に対応するため、セキュリティ体制の責任の明確化や実効性のあるチェック体制への見直しを迫られている。",
+    "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/"
+  },
+  {
+    "id": "4323de0e-c1c5-810c-9722-c64caeeab8b1",
+    "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+    "site": "THE DECODER",
+    "published": "2026-12-08T21:03:07.000Z",
+    "fetched": "2026-12-10T00:00:46.669Z",
+    "summary": "Anthropic社がClaudeを用いた暗号解読（暗号解析）を禁止し、同時に同社の数学者が数論における重要なブレイクスルーを主張\n\n- Anthropic社は、広く使われているインターネット暗号を破る手法の開発や、その安全性を支える数学的問題の解決にClaudeを使用することを利用規約で禁止した。\n- 報道によると、Anthropic社やOpenAI社のAIモデルが、ビットコインや銀行取引、通信プラットフォームなどで使用されている「楕円曲線暗号」の弱点を発見したことが背景にある。\n- 今回の新しい利用規約およびフィルターの拡張は、Claude Opus 5.5、Fable 5.2、Mythos 5.2にすでに適用されており、暗号への実装や非暗号的な量子アルゴリズムの研究などは引き続き許可されている。\n- Anthropic社の数学者であるレヴェント・アルポゲ（Levent Alpöge）氏は、AIの支援を受けてリーマン予想の証明を行った数日後、Claudeを使用して数論における他の複数の主要な問題も解決したと発表した。\n- 同社は、現代の言語モデルにおける数学的能力の急速な向上を理由に挙げており、厳格なフィルターの導入によりセキュリティと安全性の確保を図っている。",
+    "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
+  },
+  {
+    "id": "4323de0e-c1c5-8115-83dc-dc3275d303f1",
+    "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+    "site": "THE DECODER",
+    "published": "2026-12-08T19:18:26.000Z",
+    "fetched": "2026-12-10T00:00:54.149Z",
+    "summary": "GoogleがPhotoshopに対抗する新しい画像生成モデル「Nano Banana 3」を発表\n\n- 画像を3〜6個の別々のレイヤーに分解し、背景を透過したRGBA PNG形式での出力や、編集可能なSVGグラフィックのエクスポートが可能\n- ユーザーは画像全体を再生成することなく、個別のオブジェクト、テキスト、背景をそれぞれ独立して編集できる\n- デフォルトで1K画像を生成し、ネイティブでの2K出力や8Kへのアップスケールをサポートしている\n- GeminiアプリやGoogle検索、Google Docs、Workspaceなど、Googleの多様なサービスや開発者向けツールを通じて世界中で順次展開される",
+    "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/"
+  },
+  {
+    "id": "4323de0e-c1c5-81e5-bc3f-fbd8003156e8",
+    "title": "Earshot: speech to text that stays on your device",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-08T22:38:00.000Z",
+    "fetched": "2026-12-10T00:01:01.151Z",
+    "summary": "Earshot: speech to text that stays on your device\n\n- サイモン・ウィリソンが、デバイス上で動作する音声認識（Speech to Text）ツール「Earshot」について紹介している。\n- 元となった「Cohere Transcript 2 Nano」モデルは約933MBと大きく、ブラウザ上のWebAssemblyで動かすには重すぎると考えられていた。\n- しかし、ロバート・ウィッタムズ（Robert Wittams）がOpus 5.5を利用してモデルをONNX形式に変換し、4ビット量子化を行うことで約290MBまで軽量化に成功した。\n- その結果、iPhoneのMobile Safari上でもブラウザだけで正常に読み込み、リアルタイムの音声文字起こしを実行できるようになったことがHugging Face Spacesのデモで実証された。",
+    "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+  },
+  {
+    "id": "4323de0e-c1c5-81b5-ae9d-d8550fc1959d",
+    "title": "Quoting Anthropic",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-08T19:17:25.000Z",
+    "fetched": "2026-12-10T00:01:08.239Z",
+    "summary": "Anthropic社がClaudeの利用規約を改定、暗号解読に関する新たな禁止事項を追加\n\n- Anthropic社は2026年12月8日より、広く使われている暗号技術を破るための新規・改良手法の開発や、そのセキュリティの根拠となる数学的問題を解くためにClaudeを使用することを禁止する利用規約の適用を開始した。\n- この方針は、AIの安全性とサイバーセキュリティに関する安全対策の一環として実施されるものである。\n- 本記事は、サイバー分野におけるAIの利用制限に関するAnthropic社のアップデート情報を、開発者のサイモン・ウィリソン（Simon Willison）氏が自身のウェブローグで引用・紹介したものである。",
+    "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+  },
+  {
+    "id": "4323de0e-c1c5-81d8-bcf0-fa06a8900b19",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "site": "Hugging Face Blog",
+    "published": "2026-12-09T00:00:00.000Z",
+    "fetched": "2026-12-10T00:01:15.446Z",
+    "summary": "コーディングエージェントのメモリ性能を測定するための新しいベンチマーク「recall-eval」が公開された。このツールは、実際の開発環境における複雑なトランスクリプトから、エージェントの記憶能力を正確に評価できるように設計されている。\n\n- 実際のコーディングエージェントやチャットのトランスクリプトを基に、メモリツールが正確に答えを見つけられるかを測定するベンチマーク「recall-eval」が開発された。\n- 既存のベンチマークはツール呼び出しを含まないチャット履歴が中心であったが、recall-evalはツール呼び出しやその結果を多く含む実際のセッションに対応している。\n- 英語、中国語、ポルトガル語の3言語で、合計676の質問、数千のセッションとメッセージを含む6つのデータセット集で構成されている。\n- リポジトリには標準のParquet形式のトレース、メッセージレベルの正解データ、依存関係のないスコアラー、ベースラインメモリツールが含まれており、誰でも簡単に自身のソリューションを評価できる。",
+    "url": "https://huggingface.co/blog/recall-eval"
+  },
+  {
+    "id": "4323de0e-c1c5-81da-ae14-f73dc85df923",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "site": "Hugging Face Blog",
+    "published": "2026-12-08T20:06:21.000Z",
+    "fetched": "2026-12-10T00:01:23.135Z",
+    "summary": "SPECTER3：科学的検索と特許検索のための新しい埋め込みモデル\n\n- Allen Institute for AI（AI2）は、科学論文や特許の検索・推薦精度を向上させる新しい埋め込みモデルのファミリー「SPECTER3」と、評価用データセット集「SPECTER-Bench」を発表した。\n- 埋め込みモデルはテキストを数値ベクトルに変換し、検索システムが文書間の関連性を判断できるようにするもので、SPECTER3は大規模言語モデルベースの手法を科学・特許検索に適応させている。\n- 前身の「SPECTER2」は2023年の公開以来、文献検索や査読者マッチングなどで広く活用されてきたが、SPECTER3ではモデルサイズが2億7,000万から40億パラメータまでの4つのモデルが提供される。\n- 研究者やAIリサーチエージェントが、膨大なコーパスから関連性の高い論文や特定のパッセージ、関連特許をより正確に発見・取得できるよう支援する。\n- 関連する技術レポート、モデル、データセット、コード、実験結果が公開されており、より効果的な科学検索ツールの開発と評価が可能になる。",
+    "url": "https://huggingface.co/blog/allenai/specter3"
+  },
+  {
+    "id": "4323de0e-c1c5-81cc-b3d7-ea3e0cb1ac49",
+    "title": "v0.40.22",
+    "site": "Ollama Blog",
+    "published": "2026-12-08T18:24:16.000Z",
+    "fetched": "2026-12-10T00:01:29.875Z",
+    "summary": "v0.40.22のリリースでは、AIモデルの推論レベルの調整や処理速度の向上、キャッシュの永続化、画像処理の最適化が行われました。主な変更点は以下の通りです。\n\n- Qwen4の推論努力レベルのみを広告するようにレンダラーを更新しました。\n- Metal環境における「Inkling 2 Mini」の処理速度を高速化しました。\n- 非アクティブな会話キャッシュを永続化し、mlxrunnerの機能を改善しました。\n- EmbeddingGemma 2の画像に対し、新たに280トークンの参照予算を割り当てました。",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1"
+  },
+  {
+    "id": "4323de0e-c1c5-8102-a467-e69c356662d9",
+    "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-08T18:23:01.000Z",
+    "fetched": "2026-12-10T00:01:37.169Z",
+    "summary": "AIファクトリーにおけるNVIDIA Health Validationを活用したGPUノードの健全性評価\n\n- NVIDIA Health Validationは、NVIDIAが作成したヘルスチェックの共有カタログを提供し、定義された閾値に基づいてGPUノードの測定値を評価するシステムである。\n- リファレンスツールキットのCLIを使用することで、センサーデータの収集や、GPU・CPUの状態、NVLink、Xidエラー、mlx5 RDMAリンクの状況を包括的に評価できる。\n- ノード評価では、全体的な深刻度や各チェックの結果を含む「NodeVerdict（ノード判定）」が生成され、GPUのリセットやサービス要請といった推奨される修復アクションが示される。\n- 既存のテレメトリーを持つ組織は、独自の測定値をカタログの型付き測定コントラクトにマッピングすることで、ツールキットを介さず直接評価を行うことが可能である。\n- 不具合のあるノードを事前に検出し、修復後の回復を検証して運用ワークフローに組み込むことで、大規模な分散トレーニングジョブの中断やGPU資源の無駄を防止できる。",
+    "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/"
+  },
+  {
+    "id": "4323de0e-c1c5-81cf-b58b-e5bf8cc007c9",
+    "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-08T17:24:54.000Z",
+    "fetched": "2026-12-10T00:01:44.580Z",
+    "summary": "NVIDIA ParabricksとDeepSAPによるリファレンスバイアスの削減とスプライスジャンクション検出の向上\n\n- NVIDIA Parabricks v4.8は、minimap2によるRNA-seqアライメントをGPU上で高速化し、4基のRTX PRO 6000 GPUで1.5倍の高速化を実現した。\n- オープンソースモデル「DeepSAP」は、Baruzzoシミュレーションヒトベンチマークのスプライスジャンクション検出で0.971のF1スコアを達成し、STARなどのアライナーと組み合わせて精度をさらに向上できる。\n- Giraffe v1.75.1はCRAMの入出力に対応し、ペアエンドで1.1倍、シングルエンドで1.4倍の高速なアライメントを実現する。\n- Parabricks v4.8には、BWA-MEM 0.7.17の互換性追加や、ゲノムアセンブリ向けfq2bamでのHi-Cサポート、CUDA 13.3.1によるRubinサポートが含まれている。\n- 単一のリファレンスゲノムに依存するDNA解析では、多様な集団間での変異が見落とされやすいため、精度の向上とバイアスの削減が精密医療において重要となる。",
+    "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/"
+  },
+  {
+    "id": "4323de0e-c1c5-8194-bd58-ee65d8f892a3",
+    "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-08T17:00:00.000Z",
+    "fetched": "2026-12-10T00:01:51.831Z",
+    "summary": "NVIDIAの「STRATA」による高エネルギー効率な世界規模の気象シミュレーション技術\n\n- **STRATAの概要**: 4.9kmグリッドと10分刻みで全球の嵐を解像する大気力学を再現する、自己回帰型3D AIエミュレータである。\n- **圧倒的なエネルギー効率**: メモリバウンドな計算をGPUのテンソルコアを最大限に活用するコンピュートヘビーな行列乗算へ変換することで、従来のSCREAM物理ベースモデルと比較して50倍以上のエネルギー効率を実現している。\n- **効率的な学習手法**: 17日分のSCREAM出力からローカルタイルを使用して学習を行い、地球規模の全状態をメモリに保持することなく、数百万もの独立した学習データを生成している。\n- **リアルな気象再現**: 熱帯低気圧や海洋層積雲、中緯度前線など、多様な気象条件下で現実的なキロメートルスケールの構造を24時間のロールアウト期間にわたって維持できる。\n- **現在の課題と今後の展望**: 1日単位のシミュレーションにおける大規模気象パターンのドリフトなどの制限がありつつも、GitHubやHugging Faceでコード、モデル重み、学習データが公開されている。",
+    "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"
+  },
+  {
+    "id": "4323de0e-c1c5-81f1-9d87-c8a48280f786",
+    "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-08T15:33:42.000Z",
+    "fetched": "2026-12-10T00:01:59.305Z",
+    "summary": "Amazon ErgoをNVIDIA Vera RubinおよびBlackwellプラットフォーム上で活用し、コーディングエージェントのワークロードを効率的にスケールさせる技術に関する記事の要約です。\n\nAmazon ErgoとNVIDIAプラットフォームによるコーディングエージェントの高速・高効率なスケーリングを実現します。\n\n- Amazon Ergoは、1.1兆パラメータを持つMoEモデルであり、100万トークンのコンテキストウィンドウを備え、長期的なエージェントタスクに特化しています。\n- NVIDIAはBlackwellおよびVera Rubinプラットフォームにおける推論を最適化し、Vera Rubin NVL72環境ではGPUあたり最大89,500トークン/秒、システム全体で650万トークン/秒のスループットを実現します。\n- GB300 NVL72と比較して、最大10倍のGPUあたりスループットと6倍のコストパフォーマンス（トークン/ドル）を提供します。\n- 開発者はSGLangやvLLMレシピを使用してErgoを提供でき、実験的なNVIDIA SGLang Model-Free NIMコンテナを利用して迅速な評価が可能です。\n- NVIDIA NeMo AutoModelやNeMo RLなどを活用した事後学習や、LoRAベースの強化学習フレームワークをサポートしています。",
+    "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/"
+  }
+]
