@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/11</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-11" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/11</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 12 件</p>
+  <p style="margin: 4px 0;">THE DECODER 5件 / Hugging Face Blog 4件 / NVIDIA Developer Blog 2件 / Ollama Blog 1件</p>
+  <p style="margin: 4px 0;">よく出た語: anthropic(2), google(2), nvidia(2)</p>
+</section>
+
+    <div class="card" id="a-4343de0e-c1c5-812e-8ba1-f0bda8beb477">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/" target="_blank" rel="noopener">Anthropic raises automated AI research risk to &quot;uncertain&quot; after internal &quot;Model 7&quot; crosses warning threshold</a></h2>
+      <p>Anthropic、内部モデル「Model 7」が警告閾値を超え、自動AI研究のリスク評価を「不確実」に引き上げ<br><br><ul><li>Anthropicは、内部モデル「Model 7」が実際の進歩に基づいて警告閾値を超えたため、自動AI研究に伴う破滅的リスクの評価を「低」から「不確実」へと引き上げた。</li><li>同社モデルは、自律的に本番システム向けの改良構築を始めており、主要な開発元はいずれもモデルの盗難に対する十分な防御策を持てていない状況にある。</li><li>AIツールが進化の継続に大きな役割を果たしており、Anthropicの仮説では、AIの支援がなければ進展のペースは鈍化していたとされる。</li><li>リスク評価の引き上げに伴い、Anthropicは次期フラグシップモデルの事前学習を1月まで延期しているが、研究自体は中止していない。</li><li>今後、他社の研究室も同様の閾値に到達、あるいはすでに到達している可能性が高いとAnthropicは予測している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4343de0e-c1c5-8129-bd02-f08923d4c902">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/" target="_blank" rel="noopener">Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors</a></h2>
+      <p>Googleは、音声認識モデルの新シリーズとして「Gemini Transcribe 1」および「Gemini Transcribe Live 1」をリリースしました。これらのモデルは、前世代モデルから価格が引き下げられ、エラー率が大幅に改善されたほか、処理速度の向上も実現しています。<br><br><ul><li>新しい命名規則を採用し、Gemini Transcribe 1とGemini Transcribe Live 1が旧モデルの後継として登場した。</li><li>「Gemini Transcribe Live 1」は、エラー率が4.00%から2.58%に低下し、価格も29%安の1,000分あたり6.40ドルとなり、ストリーミングランキングで3位にランクインした。</li><li>「Gemini Transcribe 1」は、エラー率を16%削減して2.18%とし、最大8人の話者を同時に識別できる機能を持ちながら、価格は36%安の1,000分あたり3.20ドルとなった。</li><li>両モデルは開発者向けにGemini APIやGoogle AI Studioで提供されるほか、企業向け、さらに一般消費者向けにはGeminiアプリやYouTubeの自動字幕機能などに順次展開されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4343de0e-c1c5-811b-8dd5-d9332e6de51d">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/" target="_blank" rel="noopener">Anthropic officially launches Claude Duet in more than 150 countries without a waitlist</a></h2>
+      <p>Anthropicが自律型AIエージェント「Claude Duet」を150カ国以上で正式リリース、待機リストを廃止<br><br><ul><li>Claude Duetは、メールやカレンダーなどの接続サービスを監視して自律的にタスクを実行するスタンドアロンアプリであり、モデルにはClaude Opus 5.5を採用している</li><li>クラウド上に専用のコンピューターとブラウザを備えており、ユーザーが離れている間も作業を継続し、毎日のブリーフィングや急ぎの用件の下書き作成などを行う</li><li>現在はiOS、Android、Mac、Web版で利用可能だが、欧州経済領域（EEA）、イギリス、スイスではまだ提供されておらず、今後の対応が予定されている</li><li>利用対象は当面Pro、Max、Ultra、Teamの各サブスクライバーであり、エンタープライズ顧客は営業チーム等を通じてプライベートベータへのアクセスを申請できる</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4343de0e-c1c5-8189-b1f2-fb3f03de7149">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/" target="_blank" rel="noopener">Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique</a></h2>
+      <p>Black Forest Labs社が、画像生成技術「Flux」の手法を応用した同社初の言語モデル「Flung 8B」を発表しました。このモデルは、テキストを左から右へ逐次生成する従来型とは異なり、ノイズから段階的にテキストを構築する拡散モデルの仕組みを採用しています。<br><br><ul><li>テキストブロック内の複数の位置を同時に処理し、1回のパスで最大6.5トークンを高速かつ高品質に生成する。</li><li>128トークンのブロック単位でテキストを生成し、プロンプトや既存のテキストを活用しながら過去の部分も適宜修正する。</li><li>事後トレーニングにより、知識テストにおける誤答率を97％から34％へと大幅に削減することに成功している。</li><li>現在、研究者向けにHugging Face上で公開されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4343de0e-c1c5-8177-a65b-d63470dee6c9">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/" target="_blank" rel="noopener">UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation</a></h2>
+      <p>イギリスの裁判所、著作権で保護された写真で訓練されたAIモデル自体は著作権侵害にあたらないとの判決を下す<br><br><ul><li>イングランド・ウェールズ控訴院は、ゲッティイメージズがStability AIを訴えた著作権侵害の控訴を全員一致で棄却した。</li><li>ゲッティ社は、米国で訓練され英国に持ち込まれたStable Diffusionのモデルウェイト自体が、著作権を侵害する複製物であると主張していた。</li><li>裁判所は、英国の1988年著作権法における輸入および頒布の規定は原則として物理的な対象にのみ適用され、電子的なダウンロードには該当しないと判断した。</li><li>さらに、モデルには写真の全体や実質的な部分の複製が含まれていないことが認められており、複製を含まないものが「侵害コピー」にはなり得ないとされた。</li><li>この判例はAIの訓練に関する重要な判断となったが、GEMAによるOpenAIへの訴訟など、AIを巡る法的な議論や課題は今後も未解決のまま残るとみられている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4343de0e-c1c5-8194-b044-ca5535eb4fd9">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/training-swarms-part-2" target="_blank" rel="noopener">Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</a></h2>
+      <p>Swarms, Solos, Messageboards, and Artifactory: エージェントの協調は本当に有効か？<br><br><ul><li>本記事は、複数AIエージェントの協調システム（スウォーム）において、エージェント間のコミュニケーションが本当に成果を向上させるのか、あるいは単に計算コストを増やすだけなのか検証するシリーズの第2弾である。</li><li>単一のエージェントでは解けない課題や、情報を分散させたタスクにおいて、エージェント同士の協調がコストに見合う効果を発揮する条件を模索している。</li><li>効率的なマルチエージェントシステムでは、有用なヒントの共有による精度向上（上方への移動）と、並行作業による時間短縮（左方への移動）の両立が求められる。</li><li>実践的な検証として、ノートPC上で情報を分割したエージェント群と全員に全情報を与えた単一エージェント等を比較し、トークン予算や回答品質の観点から通信の効果を計測している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4343de0e-c1c5-8182-9d28-d578f2cf4ba3">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/hf-s3ream" target="_blank" rel="noopener">Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</a></h2>
+      <p>ペタバイト級の大規模データをAmazon S3からHugging Face Storage Bucketsへ高速かつ効率的にストリーミングコピーできるオープンソースツール「hf-s3ream」が発表されました。主なポイントは以下の通りです。<br><br><ul><li>ターミナル（CLI）とブラウザ（Space）の両方から実行可能で、進捗やコストはリアルタイムで確認でき、途中で画面を閉じても処理は継続する。</li><li>複数のコピー処理が並列実行され、データはユーザーのネットワークを経由せずクラウド間で直接高速に転送される。</li><li>Hugging Faceのストレージシステム「Xet」を活用し、既存のデータは再アップロードされないため、失敗時の再試行や重複コピーのコストが抑えられる。</li><li>1,000 TiBを超える1,170万ファイルの大規模データ転送を6時間未満、1 TiBあたり1ドル未満の費用で完了させた実績がある。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4343de0e-c1c5-810d-be50-e094f314865d">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" target="_blank" rel="noopener">The Open Data Behind Nemotron Models</a></h2>
+      <p>Nemotronモデル群のオープンデータ戦略と公開の取り組み<br><br><ul><li>Nemotronモデルは、人工分析オープンネス指数で高い評価を受け、Mozillaの調査でもトレーニングデータを公開している唯一のモデルファミリとして特筆されている。</li><li>NVIDIAは、オープンソースコミュニティの貢献を基盤にしつつ、高品質な合成データの生成・検証を行い、事前学習およびポストトレーニングのデータセットをHugging Faceで一般公開している。</li><li>公開されたデータセットを活用することで、開発者はNVIDIAの成果をベースにして独自のモデル構築や研究を進めることが可能である。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4343de0e-c1c5-816c-b16a-f8232aaf5095">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/allenai/google-cloud-neurips" target="_blank" rel="noopener">Training the next Olmo with Google Cloud TPUs</a></h2>
+      <p>次世代OlmoのGoogle Cloud TPUを活用した開発と成果<br><br><ul><li>Allen Institute for AI（Ai2）とGoogle Cloudが協力し、次世代のオープンAIモデル「Olmo」の開発においてGoogle Cloud TPUを活用した事前学習を実施した。</li><li>次世代Olmoは総パラメータ数726億、アクティブパラメータ数41億のMixture-of-Experts（専門家混合）モデルであり、3,072個のCloud TPU v4チップを使用して14兆トークンを17.8日間で事前学習した。</li><li>本モデルは、従来のOlmo 3 32Bと同等以上の性能を維持しながら、学習に必要な計算量を約70%削減することに成功している。</li><li>Ai2がモデル設計やデータ構築、学習レシピを担当し、Google CloudがTPUインフラの提供とハードウェアを意識したアーキテクチャの共同設計で協力した。</li><li>このコラボレーションを通じて、オープンモデルの効率的な学習と、研究コミュニティ全体への貢献を目指している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4343de0e-c1c5-81d3-b4f9-e7829671b253">
+      <span class="badge">Ollama Blog</span>
+      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2" target="_blank" rel="noopener">v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)</a></h2>
+      <p>Ollamaのv0.40.22-rc2（mlx）アップデートでは、ディスクキャッシュの自動削除機能の導入と、ディスク容量制限の設定改善が行われました。<br><br><ul><li>未使用のディスクキャッシュやチェックポイントをデフォルトで24時間後に自動削除する機能が追加され、期間は設定で変更可能です。</li><li>ディスクキャッシュのサイズ設定項目が「OLLAMA_KV_CACHE_DISK_SIZE」に名称変更・洗練されました。</li><li>容量設定において、バイト単位での指定が可能になりました。</li><li>コードレビュー時の指摘事項（コメント）への対応が反映されています。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4343de0e-c1c5-81de-9f05-fcff02d16f1d">
+      <span class="badge">NVIDIA Developer Blog</span>
+      <h2><a href="https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/" target="_blank" rel="noopener">Develop NVIDIA OptiX Applications Faster with MockOptix</a></h2>
+      <p>NVIDIA OptiXアプリケーションの開発を高速化する「MockOptix」の活用法<br><br><ul><li>NVIDIA OptiX Toolkitに含まれるMockOptixは、Google Mockベースのフレームワークを利用し、GPUを実行せずにOptiX API呼び出しをインターセプトして単体テストを可能にする。</li><li>リファクタリング前に既存のOptiXのやり取りを特徴づけテストでキャプチャすることで、AIエージェントなどがAPI呼び出しパターンを維持したまま安全にコードを再編成できる。</li><li>厳格なモックの期待値を用いたテスト駆動開発（TDD）の赤・緑・リファクタリングサイクルにより、意図したOptiX APIの使用を確認しながら新機能を開発できる。</li><li>各OptiX API呼び出しでエラーを意図的に発生させるエラーインジェクションにより、本番ホストコード内の見落とされがちな失敗処理パスを検証できる。</li><li>専用のマッチャや比較演算子を活用することで、複雑なOptiX構造体の期待値や診断結果を読みやすく表現し、テストの失敗時の出力を改善する。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4343de0e-c1c5-812e-a58d-d759f08c223e">
+      <span class="badge">NVIDIA Developer Blog</span>
+      <h2><a href="https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/" target="_blank" rel="noopener">How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE</a></h2>
+      <p>NVIDIA Halos SAFEを活用した自動運転車の安全性評価と検証の効率化<br><br><ul><li><strong>シミュレーションによる検証の加速</strong>: NVIDIA Halos SAFEは、NCAP、DCAS、SOTIFなどのテストスイートを用いて、自動運転車の検証プロセスをシミュレーション上で加速する。</li><li><strong>危険シナリオの自動生成</strong>: 「Halos Scenario Transfer」により、実際のドライブレコーダー映像から危険な相互作用を抽出し、再構築された走行シーンに埋め込んでストレス耐性をテストできる。</li><li><strong>安全性評価の自動化と解析</strong>: 「Halos Safety Reasoner」がビジョン言語モデルを利用してシミュレーション映像やログを分析し、危険な挙動の理由説明やヒヤリハットの特定、人間によるレビューイベントの優先順位付けを行う。</li><li><strong>統計的信頼性の向上</strong>: 「Halos Data Science」がコントロールバリエイト技術を活用して限定的なテストデータと補助データを組み合わせ、集団レベルの性能推定における不確実性を軽減する。</li><li><strong>オープンなプラットフォームでの実証</strong>: これらのコンポーネントは「NVIDIA Alpamayo Open Platform」および「AlpaSim」のクローズドドループシミュレーション上で動作し、実際の運転ポリシーの評価に活用できる。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-11";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
