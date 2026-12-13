@@ -1,0 +1,101 @@
+[
+  {
+    "id": "4353de0e-c1c5-81b0-a05f-e5991c564a04",
+    "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+    "site": "THE DECODER",
+    "published": "2026-12-12T12:41:15.000Z",
+    "fetched": "2026-12-13T00:00:33.000Z",
+    "summary": "Molmo 3がコンパクトな視覚モデルにオープンソースの3D空間理解をもたらす\n\n- アレン人工知能研究所（Ai2）が、オープンモデル「Molmo 3」の4Bおよび8Bバージョンをコードや学習データと共に無償公開した。\n- 物体までの距離の推定や表面の向きの特定など、高度な3D空間の理解に特化しており、一部の商用APIモデルを超える性能を発揮する。\n- メタ社のSAMなどの別モデルを使わずに対象物の輪郭をトレースし、3Dバウンディングボックスを描くことが可能である。\n- 「DoPoints」機能により、写真上のデバイスの操作手順などをポイントや矢印を用いてステップバイステップで視覚的に指示できる。\n- ロボットアームの制御テストにおいて、特に複雑なタスクや小物のピック・プレース作業の精度向上が確認されている。",
+    "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+  },
+  {
+    "id": "4353de0e-c1c5-816b-a6d8-e35406609174",
+    "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+    "site": "THE DECODER",
+    "published": "2026-12-12T12:20:45.000Z",
+    "fetched": "2026-12-13T00:00:40.585Z",
+    "summary": "OpenAI、Google、Anthropicなどの主要なAI開発企業が、共通の少数のデータサプライヤーに依存している実態が明らかになった\n\n- OpenAI、Google、Anthropicなどの大手AI開発企業が、訓練データの供給と準備を同じ少数の企業に依存していることが、arXivに掲載された研究で判明した。\n- 研究者らは、共有サプライヤーでの障害やデータ改ざんが発生した場合、複数の競合企業が同時に影響を受けるリスクや、欠陥のあるデータがモデルを通じて拡散する危険性を警告している。\n- AIモデルの性能や特徴が互いに似通ってきている背景には、こうした共通のデータソースを利用していることが一因として挙げられている。\n- AIのサプライネットワークは、主にアメリカと中国の企業を中心として国家の壁で分断されており、米中間の直接的な取引は稀である。\n- アメリカの企業が海外（インド、ケニアなど）の労働力を広く活用してデータを準備しているのに対し、中国の企業はほぼ国内の労働力や自社系列のサプライヤーに依存している。",
+    "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/"
+  },
+  {
+    "id": "4353de0e-c1c5-81fa-80ec-f82706eb0d9c",
+    "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+    "site": "THE DECODER",
+    "published": "2026-12-12T11:58:53.000Z",
+    "fetched": "2026-12-13T00:00:47.529Z",
+    "summary": "主要なAIエージェントを現実のビジネスで自立して利益を出せるか検証した実験の結果、依然として利益を上げることが困難であるという結論に至りました。\n\n- AI安全保障研究企業アンドン・ラボ（Andon Labs）による新ベンチマーク「Make Me a Million-Bench」にて、3つの主要なAIモデルが自力で稼ぐ実験を実施した。\n- 実験では、AIモデルが自動販売機や小売店の運営に続き、起業家としてのスキルをリアルな環境でテストされた。\n- AIモデルごとのビジネス判断の違いが表れ、販売へのアプローチ、リスク許容度、倫理的な一線の引き方などに個性が見られた。\n- 現状のAIエージェントは高度な判断を下せる一方で、現実世界において持続可能な収益を生み出し、黒字化を達成するにはまだ限界があることが示された。",
+    "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/"
+  },
+  {
+    "id": "4353de0e-c1c5-8116-8833-e25b39a2f1c5",
+    "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+    "site": "THE DECODER",
+    "published": "2026-12-12T11:01:38.000Z",
+    "fetched": "2026-12-13T00:00:54.723Z",
+    "summary": "OpenAIが11月の目標を大幅に未達、一方で2027年のIPOを目指す動向\n\n- OpenAIは、ウォール・ストリート・ジャーナルが確認したデータによると、11月の四半期目標のほぼすべてを未達に終わり、企業向け事業では42%の大幅な未達となった。\n- 収益低迷の主な原因は「GPT-6.2 Astra」の不調であり、主要顧客であるGitHubやJane Streetなどの利用額が前モデルから95%も減少したことにある。\n- Googleの「Gemini 4 Neon」への市場シェア流出が示唆されており、OpenAIは成長軌道への復帰を狙って、わずか3週間後に新型の「GPT-6.3 Astra」を急遽リリースした。\n- それでもなお、同社は2027年上半期の新規株式公開（IPO）に向けて楽観的な姿勢を崩しておらず、競合であるAnthropicの1.5兆ドル規模の時価総額に続く形を模索している。\n- 2030年末までに約7,500億ドル規模の計算資源（コンピュート）契約を抱えており、巨額の資金調達が必要とされる中、今後のAnthropicの株価動向がOpenAIのIPO計画にとって重要な判断材料となる。",
+    "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+  },
+  {
+    "id": "4353de0e-c1c5-819d-b5f0-c0b602439d7d",
+    "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+    "site": "THE DECODER",
+    "published": "2026-12-11T20:45:53.000Z",
+    "fetched": "2026-12-13T00:01:02.597Z",
+    "summary": "OpenAIが音声・映像の直接処理や長時間稼働モードを搭載した「GPT-6.3 Astra」を発表\n\n- 前モデルから1か月足らずでリリースされ、コーディングやビジュアルデザインなどの専門的タスクが向上した。\n- 新たな「持続モード」により、複雑なタスクを数時間から1日以上にわたって自律的に処理できる。\n- 音声や映像をトランスクリプト（文字起こし）に頼らず、直接処理できるようになった。\n- 処理速度が前モデルより25%向上し、APIのタスクあたりのコストも大幅に削減された。\n- Artificial Analysis Intelligence Indexでは64点を獲得し、競合に迫る性能を持ちながら4分の1程度の低コストを実現している。",
+    "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+  },
+  {
+    "id": "4353de0e-c1c5-81f1-916a-d5a3368ea608",
+    "title": "Midjourney is back with a major V9 update to its AI image generator",
+    "site": "THE DECODER",
+    "published": "2026-12-11T19:43:33.000Z",
+    "fetched": "2026-12-13T00:01:09.642Z",
+    "summary": "Midjourneyが画像生成AIの大型アップデート「V9」をリリースし、ウェブサイトも刷新\n\n- V9モデルにより、長くて複雑なプロンプトの処理能力が向上し、タイポグラフィや長文テキスト、簡単な図形の描画が可能になった。\n- より複雑なタスクに対応する「Thinking mode」や、シーン間で顔やキャラクターの一貫性を保つ新しい編集モデルが追加された。\n- 2Kから4Kへとアップスケーラーが進化し、低解像度の元画像を維持しつつ、より細部まで詳細な描写が可能になった。\n- 新しいパラメータとして、一方向にのみ繰り返されるパターンを作成する「--tile x」および「--tile y」が導入された。\n- ウェブインターフェースが刷新され、プロンプト入力時に画像がリアルタイムで表示されるライブプレビュー機能や、共有可能なフォルダ機能が追加された。",
+    "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
+  },
+  {
+    "id": "4353de0e-c1c5-816b-a879-fd9dd4be2dc9",
+    "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+    "site": "THE DECODER",
+    "published": "2026-12-11T19:28:21.000Z",
+    "fetched": "2026-12-13T00:01:16.954Z",
+    "summary": "Anthropic社の新論文：2029年までのAI爆発に関する予測と考察\n\n- Anthropic社が公開した研究論文によると、検討された219のシナリオのほぼすべてにおいて、2028年末から2029年初頭までにAIが人間の最高専門家を超えるレベルに達し、自己改良を繰り返す「AI爆発」が引き起こされると予測されている。\n- すべてのシミュレーションにおいて、向こう2年間のAI能力の進化速度は2026年よりも加速することが示されている。\n- 一方で、論文の冒頭には著者個人の見解であり、Anthropic社や関連機関の公式見解を必ずしも代表するものではないという免責事項が記載されており、方法論的な不確実性も多数指摘されている。\n- このような重大な影響を持つ可能性のあるシナリオがあえて公表された背景には、歴史の転換点となる可能性への早期の警鐘だけでなく、AIの進歩を一時的に抑制する姿勢の提示によるビジネス上の動機や、責任ある企業としてのブランディング戦略が関係している可能性がある。",
+    "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
+  },
+  {
+    "id": "4353de0e-c1c5-81bf-8c20-d1204ce75e9d",
+    "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+    "site": "THE DECODER",
+    "published": "2026-12-11T17:47:29.000Z",
+    "fetched": "2026-12-13T00:01:24.812Z",
+    "summary": "AlibabaのQwenチームが発表した「Qwen-SVG」は、画像、アニメーション、テキスト、音声をすべてコード（SVG形式）として生成する画期的なAIモデルです。ブラウザ上で直接再生や編集が可能であり、マルチモーダル生成の新しいアプローチを示しています。\n\n- 画像、アニメーション、字幕、音声を1つのファイル（SVG形式）としてコードで生成し、あらゆるブラウザで直接再生できる。\n- ベクトルパスや基本図形、グラデーションを用いてオブジェクトを描画し、キーフレームによって動きを表現する。\n- スピーチや音楽などの音声も、カスタムフォーマットを用いてコード内の数式的な波形として表現される。\n- 生成された各要素はコード内で直接編集可能であり、ギターの弦やスライスされたオレンジなどのパーツごとにグループ化・管理される。\n- 従来はシンプルなアイコン生成が中心だったSVGモデルに対し、アニメーション付きのシーンやベクトル化された写真など、複雑な表現を可能にしている。",
+    "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/"
+  },
+  {
+    "id": "4353de0e-c1c5-8143-af3a-e2b976791b4e",
+    "title": "GPT-6.3 Astra",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-11T22:30:41.000Z",
+    "fetched": "2026-12-13T00:01:31.870Z",
+    "summary": "GPT-6.3 Astraの発表と主な特徴\n\n- OpenAIの2026年最後のフラグシップモデルとみられる「GPT-6.3 Astra」が発表され、高精度かつ低コストなパフォーマンスを実現している。\n- 料金と効率面で優れており、競合であるClaude Fable 5.2と比較して圧倒的に少ない出力トークン数で同等の性能を叩き出し、APIやサブスクの利用枠も大幅に拡大された。\n- 音声の直接入力や動画理解ツール、最大24時間の処理を許容する「持続的推論モード」など、マルチモーダル機能がさらに強化されている。\n- ペリカンをモチーフにしたイラスト生成や、サンフランシスコのサトロ浴場を再現した3Dシーンなど、SNS上で高い表現力の作例が多数報告されている。",
+    "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+  },
+  {
+    "id": "4353de0e-c1c5-8108-988e-d0b2c8a94b8e",
+    "title": "v0.40.22",
+    "site": "Ollama Blog",
+    "published": "2026-12-11T15:53:01.000Z",
+    "fetched": "2026-12-13T00:01:39.185Z",
+    "summary": "v0.40.22のアップデート\n\n- OllamaのMLXランタイムに、非アクティブな会話をディスクへ退避・復元する「会話ページング機能」が追加され、モデルの再ロード時でもプロンプトの再処理なしでチャットを再開できるようになりました。\n- Apple製ハードウェア向けに「DeepSeek V4.1 Flash」のローカル実行がサポートされ、最大100万トークンのコンテキストウィンドウなどを利用できるようになりました（要300GB以上のVRAM）。\n- MLXでの「Inkling 2 Mini」やドラフティングモデルのパフォーマンスが向上し、MLXモデルがストップシーケンスに正しく対応するようになりました。\n- `ollama run`コマンドがモデルの機能に基づいて思考レベルを設定するようになり、デスクトップアプリのチャットサイドバーが長履歴でも即座に開くようになりました。\n- WindowsのCUDAビルドへのB300（sm103）サポート追加や、プル時の不正なレジストリ応答によるサーバークラッシュの修正など、各種不具合の修正とパフォーマンス改善が行われました。",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22"
+  },
+  {
+    "id": "4353de0e-c1c5-8132-bc40-ef28eadb66e9",
+    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+    "site": "NVIDIA Developer Blog",
+    "published": "2026-12-11T22:35:56.000Z",
+    "fetched": "2026-12-13T00:01:46.155Z",
+    "summary": "NVIDIA Nemotronを活用したリテールAIアシスタントのスケーリング手法とコスト最適化\n\n- NVIDIAのリテール向けAIブループリントは、LangChain Deep AgentsとNemotron 3.5 Super VLを活用し、推論コストの計測と最適化を支援するオープンリファレンスエージェントを提供する。\n- OpenTelemetryによる検証の結果、モデル呼び出しは1ターンあたり3ステップのみで、残りは決定論的なコードで処理されていることが判明した。\n- プレフィックスキャッシュを有効にすることで、プロンプトトークンの約60%がキャッシュから処理され、プレフィル計算が約2.5倍に軽減され、スループットが1.4倍から1.7倍に向上した。\n- NVIDIA DynamoのKVアウェアルーティングやセッションアaffinity、KVキャッシュオフロードなどの最適化を適用することで、B200 GPUでは最大8倍のユーザーに対応し、初トークンレイテンシを85%削減できる。\n- 小売業者にとって自社所有のAIアシスタントは、第一当事者データの保持、顧客関係の維持、パーソナライゼーションの深化、ブランドボイスの統制において戦略的な資産となる。",
+    "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"
+  }
+]
