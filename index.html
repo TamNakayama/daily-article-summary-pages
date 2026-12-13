@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI/LLM記事まとめ 2026/12/11</title>
+<title>AI/LLM記事まとめ 2026/12/12</title>
 <style>
   body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
   h1 { font-size: 1.4em; }
@@ -36,7 +36,7 @@
 <header class="date-nav">
   <span class="date-nav-title">AI/LLM記事まとめ</span>
   <button id="prev-btn" aria-label="前日へ">◀</button>
-  <input id="date-input" type="text" value="2026-12-11" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <input id="date-input" type="text" value="2026-12-12" inputmode="numeric" placeholder="YYYY-MM-DD">
   <span class="date-nav-calendar-wrap">
     <span class="calendar-icon" aria-hidden="true">📅</span>
     <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
@@ -44,83 +44,77 @@
   <button id="next-btn" disabled aria-label="翌日へ">▶</button>
   <a id="monthly-link" class="monthly-link" href="topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
 </header>
-<h1>2026/12/11</h1>
+<h1>2026/12/12</h1>
 <section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
-  <p style="margin: 4px 0;">全 12 件</p>
-  <p style="margin: 4px 0;">THE DECODER 5件 / Hugging Face Blog 4件 / NVIDIA Developer Blog 2件 / Ollama Blog 1件</p>
-  <p style="margin: 4px 0;">よく出た語: anthropic(2), google(2), nvidia(2)</p>
+  <p style="margin: 4px 0;">全 11 件</p>
+  <p style="margin: 4px 0;">THE DECODER 8件 / NVIDIA Developer Blog 1件 / Ollama Blog 1件 / Simon Willison’s Weblog (llms) 1件</p>
+  <p style="margin: 4px 0;">よく出た語: openai(3), anthropic(2), astra(2)</p>
 </section>
 
-    <div class="card" id="a-4343de0e-c1c5-812e-8ba1-f0bda8beb477">
+    <div class="card" id="a-4353de0e-c1c5-81b0-a05f-e5991c564a04">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/" target="_blank" rel="noopener">Anthropic raises automated AI research risk to &quot;uncertain&quot; after internal &quot;Model 7&quot; crosses warning threshold</a></h2>
-      <p>Anthropic、内部モデル「Model 7」が警告閾値を超え、自動AI研究のリスク評価を「不確実」に引き上げ<br><br><ul><li>Anthropicは、内部モデル「Model 7」が実際の進歩に基づいて警告閾値を超えたため、自動AI研究に伴う破滅的リスクの評価を「低」から「不確実」へと引き上げた。</li><li>同社モデルは、自律的に本番システム向けの改良構築を始めており、主要な開発元はいずれもモデルの盗難に対する十分な防御策を持てていない状況にある。</li><li>AIツールが進化の継続に大きな役割を果たしており、Anthropicの仮説では、AIの支援がなければ進展のペースは鈍化していたとされる。</li><li>リスク評価の引き上げに伴い、Anthropicは次期フラグシップモデルの事前学習を1月まで延期しているが、研究自体は中止していない。</li><li>今後、他社の研究室も同様の閾値に到達、あるいはすでに到達している可能性が高いとAnthropicは予測している。</li></ul></p>
+      <h2><a href="https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/" target="_blank" rel="noopener">Molmo 3 brings open-source 3D spatial understanding to compact vision models</a></h2>
+      <p>Molmo 3がコンパクトな視覚モデルにオープンソースの3D空間理解をもたらす<br><br><ul><li>アレン人工知能研究所（Ai2）が、オープンモデル「Molmo 3」の4Bおよび8Bバージョンをコードや学習データと共に無償公開した。</li><li>物体までの距離の推定や表面の向きの特定など、高度な3D空間の理解に特化しており、一部の商用APIモデルを超える性能を発揮する。</li><li>メタ社のSAMなどの別モデルを使わずに対象物の輪郭をトレースし、3Dバウンディングボックスを描くことが可能である。</li><li>「DoPoints」機能により、写真上のデバイスの操作手順などをポイントや矢印を用いてステップバイステップで視覚的に指示できる。</li><li>ロボットアームの制御テストにおいて、特に複雑なタスクや小物のピック・プレース作業の精度向上が確認されている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4343de0e-c1c5-8129-bd02-f08923d4c902">
+    <div class="card" id="a-4353de0e-c1c5-816b-a6d8-e35406609174">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/" target="_blank" rel="noopener">Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors</a></h2>
-      <p>Googleは、音声認識モデルの新シリーズとして「Gemini Transcribe 1」および「Gemini Transcribe Live 1」をリリースしました。これらのモデルは、前世代モデルから価格が引き下げられ、エラー率が大幅に改善されたほか、処理速度の向上も実現しています。<br><br><ul><li>新しい命名規則を採用し、Gemini Transcribe 1とGemini Transcribe Live 1が旧モデルの後継として登場した。</li><li>「Gemini Transcribe Live 1」は、エラー率が4.00%から2.58%に低下し、価格も29%安の1,000分あたり6.40ドルとなり、ストリーミングランキングで3位にランクインした。</li><li>「Gemini Transcribe 1」は、エラー率を16%削減して2.18%とし、最大8人の話者を同時に識別できる機能を持ちながら、価格は36%安の1,000分あたり3.20ドルとなった。</li><li>両モデルは開発者向けにGemini APIやGoogle AI Studioで提供されるほか、企業向け、さらに一般消費者向けにはGeminiアプリやYouTubeの自動字幕機能などに順次展開されている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/" target="_blank" rel="noopener">OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds</a></h2>
+      <p>OpenAI、Google、Anthropicなどの主要なAI開発企業が、共通の少数のデータサプライヤーに依存している実態が明らかになった<br><br><ul><li>OpenAI、Google、Anthropicなどの大手AI開発企業が、訓練データの供給と準備を同じ少数の企業に依存していることが、arXivに掲載された研究で判明した。</li><li>研究者らは、共有サプライヤーでの障害やデータ改ざんが発生した場合、複数の競合企業が同時に影響を受けるリスクや、欠陥のあるデータがモデルを通じて拡散する危険性を警告している。</li><li>AIモデルの性能や特徴が互いに似通ってきている背景には、こうした共通のデータソースを利用していることが一因として挙げられている。</li><li>AIのサプライネットワークは、主にアメリカと中国の企業を中心として国家の壁で分断されており、米中間の直接的な取引は稀である。</li><li>アメリカの企業が海外（インド、ケニアなど）の労働力を広く活用してデータを準備しているのに対し、中国の企業はほぼ国内の労働力や自社系列のサプライヤーに依存している。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4343de0e-c1c5-811b-8dd5-d9332e6de51d">
+    <div class="card" id="a-4353de0e-c1c5-81fa-80ec-f82706eb0d9c">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/" target="_blank" rel="noopener">Anthropic officially launches Claude Duet in more than 150 countries without a waitlist</a></h2>
-      <p>Anthropicが自律型AIエージェント「Claude Duet」を150カ国以上で正式リリース、待機リストを廃止<br><br><ul><li>Claude Duetは、メールやカレンダーなどの接続サービスを監視して自律的にタスクを実行するスタンドアロンアプリであり、モデルにはClaude Opus 5.5を採用している</li><li>クラウド上に専用のコンピューターとブラウザを備えており、ユーザーが離れている間も作業を継続し、毎日のブリーフィングや急ぎの用件の下書き作成などを行う</li><li>現在はiOS、Android、Mac、Web版で利用可能だが、欧州経済領域（EEA）、イギリス、スイスではまだ提供されておらず、今後の対応が予定されている</li><li>利用対象は当面Pro、Max、Ultra、Teamの各サブスクライバーであり、エンタープライズ顧客は営業チーム等を通じてプライベートベータへのアクセスを申請できる</li></ul></p>
+      <h2><a href="https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/" target="_blank" rel="noopener">Real-world business test shows leading AI agents still cannot turn a profit</a></h2>
+      <p>主要なAIエージェントを現実のビジネスで自立して利益を出せるか検証した実験の結果、依然として利益を上げることが困難であるという結論に至りました。<br><br><ul><li>AI安全保障研究企業アンドン・ラボ（Andon Labs）による新ベンチマーク「Make Me a Million-Bench」にて、3つの主要なAIモデルが自力で稼ぐ実験を実施した。</li><li>実験では、AIモデルが自動販売機や小売店の運営に続き、起業家としてのスキルをリアルな環境でテストされた。</li><li>AIモデルごとのビジネス判断の違いが表れ、販売へのアプローチ、リスク許容度、倫理的な一線の引き方などに個性が見られた。</li><li>現状のAIエージェントは高度な判断を下せる一方で、現実世界において持続可能な収益を生み出し、黒字化を達成するにはまだ限界があることが示された。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4343de0e-c1c5-8189-b1f2-fb3f03de7149">
+    <div class="card" id="a-4353de0e-c1c5-8116-8833-e25b39a2f1c5">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/" target="_blank" rel="noopener">Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique</a></h2>
-      <p>Black Forest Labs社が、画像生成技術「Flux」の手法を応用した同社初の言語モデル「Flung 8B」を発表しました。このモデルは、テキストを左から右へ逐次生成する従来型とは異なり、ノイズから段階的にテキストを構築する拡散モデルの仕組みを採用しています。<br><br><ul><li>テキストブロック内の複数の位置を同時に処理し、1回のパスで最大6.5トークンを高速かつ高品質に生成する。</li><li>128トークンのブロック単位でテキストを生成し、プロンプトや既存のテキストを活用しながら過去の部分も適宜修正する。</li><li>事後トレーニングにより、知識テストにおける誤答率を97％から34％へと大幅に削減することに成功している。</li><li>現在、研究者向けにHugging Face上で公開されている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/" target="_blank" rel="noopener">OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO</a></h2>
+      <p>OpenAIが11月の目標を大幅に未達、一方で2027年のIPOを目指す動向<br><br><ul><li>OpenAIは、ウォール・ストリート・ジャーナルが確認したデータによると、11月の四半期目標のほぼすべてを未達に終わり、企業向け事業では42%の大幅な未達となった。</li><li>収益低迷の主な原因は「GPT-6.2 Astra」の不調であり、主要顧客であるGitHubやJane Streetなどの利用額が前モデルから95%も減少したことにある。</li><li>Googleの「Gemini 4 Neon」への市場シェア流出が示唆されており、OpenAIは成長軌道への復帰を狙って、わずか3週間後に新型の「GPT-6.3 Astra」を急遽リリースした。</li><li>それでもなお、同社は2027年上半期の新規株式公開（IPO）に向けて楽観的な姿勢を崩しておらず、競合であるAnthropicの1.5兆ドル規模の時価総額に続く形を模索している。</li><li>2030年末までに約7,500億ドル規模の計算資源（コンピュート）契約を抱えており、巨額の資金調達が必要とされる中、今後のAnthropicの株価動向がOpenAIのIPO計画にとって重要な判断材料となる。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4343de0e-c1c5-8177-a65b-d63470dee6c9">
+    <div class="card" id="a-4353de0e-c1c5-819d-b5f0-c0b602439d7d">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/" target="_blank" rel="noopener">UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation</a></h2>
-      <p>イギリスの裁判所、著作権で保護された写真で訓練されたAIモデル自体は著作権侵害にあたらないとの判決を下す<br><br><ul><li>イングランド・ウェールズ控訴院は、ゲッティイメージズがStability AIを訴えた著作権侵害の控訴を全員一致で棄却した。</li><li>ゲッティ社は、米国で訓練され英国に持ち込まれたStable Diffusionのモデルウェイト自体が、著作権を侵害する複製物であると主張していた。</li><li>裁判所は、英国の1988年著作権法における輸入および頒布の規定は原則として物理的な対象にのみ適用され、電子的なダウンロードには該当しないと判断した。</li><li>さらに、モデルには写真の全体や実質的な部分の複製が含まれていないことが認められており、複製を含まないものが「侵害コピー」にはなり得ないとされた。</li><li>この判例はAIの訓練に関する重要な判断となったが、GEMAによるOpenAIへの訴訟など、AIを巡る法的な議論や課題は今後も未解決のまま残るとみられている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/" target="_blank" rel="noopener">OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode</a></h2>
+      <p>OpenAIが音声・映像の直接処理や長時間稼働モードを搭載した「GPT-6.3 Astra」を発表<br><br><ul><li>前モデルから1か月足らずでリリースされ、コーディングやビジュアルデザインなどの専門的タスクが向上した。</li><li>新たな「持続モード」により、複雑なタスクを数時間から1日以上にわたって自律的に処理できる。</li><li>音声や映像をトランスクリプト（文字起こし）に頼らず、直接処理できるようになった。</li><li>処理速度が前モデルより25%向上し、APIのタスクあたりのコストも大幅に削減された。</li><li>Artificial Analysis Intelligence Indexでは64点を獲得し、競合に迫る性能を持ちながら4分の1程度の低コストを実現している。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4343de0e-c1c5-8194-b044-ca5535eb4fd9">
-      <span class="badge">Hugging Face Blog</span>
-      <h2><a href="https://huggingface.co/blog/training-swarms-part-2" target="_blank" rel="noopener">Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</a></h2>
-      <p>Swarms, Solos, Messageboards, and Artifactory: エージェントの協調は本当に有効か？<br><br><ul><li>本記事は、複数AIエージェントの協調システム（スウォーム）において、エージェント間のコミュニケーションが本当に成果を向上させるのか、あるいは単に計算コストを増やすだけなのか検証するシリーズの第2弾である。</li><li>単一のエージェントでは解けない課題や、情報を分散させたタスクにおいて、エージェント同士の協調がコストに見合う効果を発揮する条件を模索している。</li><li>効率的なマルチエージェントシステムでは、有用なヒントの共有による精度向上（上方への移動）と、並行作業による時間短縮（左方への移動）の両立が求められる。</li><li>実践的な検証として、ノートPC上で情報を分割したエージェント群と全員に全情報を与えた単一エージェント等を比較し、トークン予算や回答品質の観点から通信の効果を計測している。</li></ul></p>
+    <div class="card" id="a-4353de0e-c1c5-81f1-916a-d5a3368ea608">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/" target="_blank" rel="noopener">Midjourney is back with a major V9 update to its AI image generator</a></h2>
+      <p>Midjourneyが画像生成AIの大型アップデート「V9」をリリースし、ウェブサイトも刷新<br><br><ul><li>V9モデルにより、長くて複雑なプロンプトの処理能力が向上し、タイポグラフィや長文テキスト、簡単な図形の描画が可能になった。</li><li>より複雑なタスクに対応する「Thinking mode」や、シーン間で顔やキャラクターの一貫性を保つ新しい編集モデルが追加された。</li><li>2Kから4Kへとアップスケーラーが進化し、低解像度の元画像を維持しつつ、より細部まで詳細な描写が可能になった。</li><li>新しいパラメータとして、一方向にのみ繰り返されるパターンを作成する「--tile x」および「--tile y」が導入された。</li><li>ウェブインターフェースが刷新され、プロンプト入力時に画像がリアルタイムで表示されるライブプレビュー機能や、共有可能なフォルダ機能が追加された。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4343de0e-c1c5-8182-9d28-d578f2cf4ba3">
-      <span class="badge">Hugging Face Blog</span>
-      <h2><a href="https://huggingface.co/blog/hf-s3ream" target="_blank" rel="noopener">Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</a></h2>
-      <p>ペタバイト級の大規模データをAmazon S3からHugging Face Storage Bucketsへ高速かつ効率的にストリーミングコピーできるオープンソースツール「hf-s3ream」が発表されました。主なポイントは以下の通りです。<br><br><ul><li>ターミナル（CLI）とブラウザ（Space）の両方から実行可能で、進捗やコストはリアルタイムで確認でき、途中で画面を閉じても処理は継続する。</li><li>複数のコピー処理が並列実行され、データはユーザーのネットワークを経由せずクラウド間で直接高速に転送される。</li><li>Hugging Faceのストレージシステム「Xet」を活用し、既存のデータは再アップロードされないため、失敗時の再試行や重複コピーのコストが抑えられる。</li><li>1,000 TiBを超える1,170万ファイルの大規模データ転送を6時間未満、1 TiBあたり1ドル未満の費用で完了させた実績がある。</li></ul></p>
+    <div class="card" id="a-4353de0e-c1c5-816b-a879-fd9dd4be2dc9">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/" target="_blank" rel="noopener">Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029</a></h2>
+      <p>Anthropic社の新論文：2029年までのAI爆発に関する予測と考察<br><br><ul><li>Anthropic社が公開した研究論文によると、検討された219のシナリオのほぼすべてにおいて、2028年末から2029年初頭までにAIが人間の最高専門家を超えるレベルに達し、自己改良を繰り返す「AI爆発」が引き起こされると予測されている。</li><li>すべてのシミュレーションにおいて、向こう2年間のAI能力の進化速度は2026年よりも加速することが示されている。</li><li>一方で、論文の冒頭には著者個人の見解であり、Anthropic社や関連機関の公式見解を必ずしも代表するものではないという免責事項が記載されており、方法論的な不確実性も多数指摘されている。</li><li>このような重大な影響を持つ可能性のあるシナリオがあえて公表された背景には、歴史の転換点となる可能性への早期の警鐘だけでなく、AIの進歩を一時的に抑制する姿勢の提示によるビジネス上の動機や、責任ある企業としてのブランディング戦略が関係している可能性がある。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4343de0e-c1c5-810d-be50-e094f314865d">
-      <span class="badge">Hugging Face Blog</span>
-      <h2><a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" target="_blank" rel="noopener">The Open Data Behind Nemotron Models</a></h2>
-      <p>Nemotronモデル群のオープンデータ戦略と公開の取り組み<br><br><ul><li>Nemotronモデルは、人工分析オープンネス指数で高い評価を受け、Mozillaの調査でもトレーニングデータを公開している唯一のモデルファミリとして特筆されている。</li><li>NVIDIAは、オープンソースコミュニティの貢献を基盤にしつつ、高品質な合成データの生成・検証を行い、事前学習およびポストトレーニングのデータセットをHugging Faceで一般公開している。</li><li>公開されたデータセットを活用することで、開発者はNVIDIAの成果をベースにして独自のモデル構築や研究を進めることが可能である。</li></ul></p>
+    <div class="card" id="a-4353de0e-c1c5-81bf-8c20-d1204ce75e9d">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/" target="_blank" rel="noopener">Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code</a></h2>
+      <p>AlibabaのQwenチームが発表した「Qwen-SVG」は、画像、アニメーション、テキスト、音声をすべてコード（SVG形式）として生成する画期的なAIモデルです。ブラウザ上で直接再生や編集が可能であり、マルチモーダル生成の新しいアプローチを示しています。<br><br><ul><li>画像、アニメーション、字幕、音声を1つのファイル（SVG形式）としてコードで生成し、あらゆるブラウザで直接再生できる。</li><li>ベクトルパスや基本図形、グラデーションを用いてオブジェクトを描画し、キーフレームによって動きを表現する。</li><li>スピーチや音楽などの音声も、カスタムフォーマットを用いてコード内の数式的な波形として表現される。</li><li>生成された各要素はコード内で直接編集可能であり、ギターの弦やスライスされたオレンジなどのパーツごとにグループ化・管理される。</li><li>従来はシンプルなアイコン生成が中心だったSVGモデルに対し、アニメーション付きのシーンやベクトル化された写真など、複雑な表現を可能にしている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4343de0e-c1c5-816c-b16a-f8232aaf5095">
-      <span class="badge">Hugging Face Blog</span>
-      <h2><a href="https://huggingface.co/blog/allenai/google-cloud-neurips" target="_blank" rel="noopener">Training the next Olmo with Google Cloud TPUs</a></h2>
-      <p>次世代OlmoのGoogle Cloud TPUを活用した開発と成果<br><br><ul><li>Allen Institute for AI（Ai2）とGoogle Cloudが協力し、次世代のオープンAIモデル「Olmo」の開発においてGoogle Cloud TPUを活用した事前学習を実施した。</li><li>次世代Olmoは総パラメータ数726億、アクティブパラメータ数41億のMixture-of-Experts（専門家混合）モデルであり、3,072個のCloud TPU v4チップを使用して14兆トークンを17.8日間で事前学習した。</li><li>本モデルは、従来のOlmo 3 32Bと同等以上の性能を維持しながら、学習に必要な計算量を約70%削減することに成功している。</li><li>Ai2がモデル設計やデータ構築、学習レシピを担当し、Google CloudがTPUインフラの提供とハードウェアを意識したアーキテクチャの共同設計で協力した。</li><li>このコラボレーションを通じて、オープンモデルの効率的な学習と、研究コミュニティ全体への貢献を目指している。</li></ul></p>
+    <div class="card" id="a-4353de0e-c1c5-8143-af3a-e2b976791b4e">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" target="_blank" rel="noopener">GPT-6.3 Astra</a></h2>
+      <p>GPT-6.3 Astraの発表と主な特徴<br><br><ul><li>OpenAIの2026年最後のフラグシップモデルとみられる「GPT-6.3 Astra」が発表され、高精度かつ低コストなパフォーマンスを実現している。</li><li>料金と効率面で優れており、競合であるClaude Fable 5.2と比較して圧倒的に少ない出力トークン数で同等の性能を叩き出し、APIやサブスクの利用枠も大幅に拡大された。</li><li>音声の直接入力や動画理解ツール、最大24時間の処理を許容する「持続的推論モード」など、マルチモーダル機能がさらに強化されている。</li><li>ペリカンをモチーフにしたイラスト生成や、サンフランシスコのサトロ浴場を再現した3Dシーンなど、SNS上で高い表現力の作例が多数報告されている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4343de0e-c1c5-81d3-b4f9-e7829671b253">
+    <div class="card" id="a-4353de0e-c1c5-8108-988e-d0b2c8a94b8e">
       <span class="badge">Ollama Blog</span>
-      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2" target="_blank" rel="noopener">v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)</a></h2>
-      <p>Ollamaのv0.40.22-rc2（mlx）アップデートでは、ディスクキャッシュの自動削除機能の導入と、ディスク容量制限の設定改善が行われました。<br><br><ul><li>未使用のディスクキャッシュやチェックポイントをデフォルトで24時間後に自動削除する機能が追加され、期間は設定で変更可能です。</li><li>ディスクキャッシュのサイズ設定項目が「OLLAMA_KV_CACHE_DISK_SIZE」に名称変更・洗練されました。</li><li>容量設定において、バイト単位での指定が可能になりました。</li><li>コードレビュー時の指摘事項（コメント）への対応が反映されています。</li></ul></p>
+      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.40.22" target="_blank" rel="noopener">v0.40.22</a></h2>
+      <p>v0.40.22のアップデート<br><br><ul><li>OllamaのMLXランタイムに、非アクティブな会話をディスクへ退避・復元する「会話ページング機能」が追加され、モデルの再ロード時でもプロンプトの再処理なしでチャットを再開できるようになりました。</li><li>Apple製ハードウェア向けに「DeepSeek V4.1 Flash」のローカル実行がサポートされ、最大100万トークンのコンテキストウィンドウなどを利用できるようになりました（要300GB以上のVRAM）。</li><li>MLXでの「Inkling 2 Mini」やドラフティングモデルのパフォーマンスが向上し、MLXモデルがストップシーケンスに正しく対応するようになりました。</li><li>`ollama run`コマンドがモデルの機能に基づいて思考レベルを設定するようになり、デスクトップアプリのチャットサイドバーが長履歴でも即座に開くようになりました。</li><li>WindowsのCUDAビルドへのB300（sm103）サポート追加や、プル時の不正なレジストリ応答によるサーバークラッシュの修正など、各種不具合の修正とパフォーマンス改善が行われました。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4343de0e-c1c5-81de-9f05-fcff02d16f1d">
+    <div class="card" id="a-4353de0e-c1c5-8132-bc40-ef28eadb66e9">
       <span class="badge">NVIDIA Developer Blog</span>
-      <h2><a href="https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/" target="_blank" rel="noopener">Develop NVIDIA OptiX Applications Faster with MockOptix</a></h2>
-      <p>NVIDIA OptiXアプリケーションの開発を高速化する「MockOptix」の活用法<br><br><ul><li>NVIDIA OptiX Toolkitに含まれるMockOptixは、Google Mockベースのフレームワークを利用し、GPUを実行せずにOptiX API呼び出しをインターセプトして単体テストを可能にする。</li><li>リファクタリング前に既存のOptiXのやり取りを特徴づけテストでキャプチャすることで、AIエージェントなどがAPI呼び出しパターンを維持したまま安全にコードを再編成できる。</li><li>厳格なモックの期待値を用いたテスト駆動開発（TDD）の赤・緑・リファクタリングサイクルにより、意図したOptiX APIの使用を確認しながら新機能を開発できる。</li><li>各OptiX API呼び出しでエラーを意図的に発生させるエラーインジェクションにより、本番ホストコード内の見落とされがちな失敗処理パスを検証できる。</li><li>専用のマッチャや比較演算子を活用することで、複雑なOptiX構造体の期待値や診断結果を読みやすく表現し、テストの失敗時の出力を改善する。</li></ul></p>
-    </div>
-
-    <div class="card" id="a-4343de0e-c1c5-812e-a58d-d759f08c223e">
-      <span class="badge">NVIDIA Developer Blog</span>
-      <h2><a href="https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/" target="_blank" rel="noopener">How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE</a></h2>
-      <p>NVIDIA Halos SAFEを活用した自動運転車の安全性評価と検証の効率化<br><br><ul><li><strong>シミュレーションによる検証の加速</strong>: NVIDIA Halos SAFEは、NCAP、DCAS、SOTIFなどのテストスイートを用いて、自動運転車の検証プロセスをシミュレーション上で加速する。</li><li><strong>危険シナリオの自動生成</strong>: 「Halos Scenario Transfer」により、実際のドライブレコーダー映像から危険な相互作用を抽出し、再構築された走行シーンに埋め込んでストレス耐性をテストできる。</li><li><strong>安全性評価の自動化と解析</strong>: 「Halos Safety Reasoner」がビジョン言語モデルを利用してシミュレーション映像やログを分析し、危険な挙動の理由説明やヒヤリハットの特定、人間によるレビューイベントの優先順位付けを行う。</li><li><strong>統計的信頼性の向上</strong>: 「Halos Data Science」がコントロールバリエイト技術を活用して限定的なテストデータと補助データを組み合わせ、集団レベルの性能推定における不確実性を軽減する。</li><li><strong>オープンなプラットフォームでの実証</strong>: これらのコンポーネントは「NVIDIA Alpamayo Open Platform」および「AlpaSim」のクローズドドループシミュレーション上で動作し、実際の運転ポリシーの評価に活用できる。</li></ul></p>
+      <h2><a href="https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/" target="_blank" rel="noopener">Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</a></h2>
+      <p>NVIDIA Nemotronを活用したリテールAIアシスタントのスケーリング手法とコスト最適化<br><br><ul><li>NVIDIAのリテール向けAIブループリントは、LangChain Deep AgentsとNemotron 3.5 Super VLを活用し、推論コストの計測と最適化を支援するオープンリファレンスエージェントを提供する。</li><li>OpenTelemetryによる検証の結果、モデル呼び出しは1ターンあたり3ステップのみで、残りは決定論的なコードで処理されていることが判明した。</li><li>プレフィックスキャッシュを有効にすることで、プロンプトトークンの約60%がキャッシュから処理され、プレフィル計算が約2.5倍に軽減され、スループットが1.4倍から1.7倍に向上した。</li><li>NVIDIA DynamoのKVアウェアルーティングやセッションアaffinity、KVキャッシュオフロードなどの最適化を適用することで、B200 GPUでは最大8倍のユーザーに対応し、初トークンレイテンシを85%削減できる。</li><li>小売業者にとって自社所有のAIアシスタントは、第一当事者データの保持、顧客関係の維持、パーソナライゼーションの深化、ブランドボイスの統制において戦略的な資産となる。</li></ul></p>
     </div>
 <footer>要約モデル: gemini-3.5-flash-lite</footer>
 <script>
@@ -135,7 +129,7 @@
     if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
   }
 
-  var CURRENT_DATE = "2026-12-11";
+  var CURRENT_DATE = "2026-12-12";
   var ARTICLES_PATH_PREFIX = 'articles/';
   var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
   var CACHE_KEY = 'dateNavList';
