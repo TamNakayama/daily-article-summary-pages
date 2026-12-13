@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/12</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-12" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/12</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 11 件</p>
+  <p style="margin: 4px 0;">THE DECODER 8件 / NVIDIA Developer Blog 1件 / Ollama Blog 1件 / Simon Willison’s Weblog (llms) 1件</p>
+  <p style="margin: 4px 0;">よく出た語: openai(3), anthropic(2), astra(2)</p>
+</section>
+
+    <div class="card" id="a-4353de0e-c1c5-81b0-a05f-e5991c564a04">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/" target="_blank" rel="noopener">Molmo 3 brings open-source 3D spatial understanding to compact vision models</a></h2>
+      <p>Molmo 3がコンパクトな視覚モデルにオープンソースの3D空間理解をもたらす<br><br><ul><li>アレン人工知能研究所（Ai2）が、オープンモデル「Molmo 3」の4Bおよび8Bバージョンをコードや学習データと共に無償公開した。</li><li>物体までの距離の推定や表面の向きの特定など、高度な3D空間の理解に特化しており、一部の商用APIモデルを超える性能を発揮する。</li><li>メタ社のSAMなどの別モデルを使わずに対象物の輪郭をトレースし、3Dバウンディングボックスを描くことが可能である。</li><li>「DoPoints」機能により、写真上のデバイスの操作手順などをポイントや矢印を用いてステップバイステップで視覚的に指示できる。</li><li>ロボットアームの制御テストにおいて、特に複雑なタスクや小物のピック・プレース作業の精度向上が確認されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4353de0e-c1c5-816b-a6d8-e35406609174">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/" target="_blank" rel="noopener">OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds</a></h2>
+      <p>OpenAI、Google、Anthropicなどの主要なAI開発企業が、共通の少数のデータサプライヤーに依存している実態が明らかになった<br><br><ul><li>OpenAI、Google、Anthropicなどの大手AI開発企業が、訓練データの供給と準備を同じ少数の企業に依存していることが、arXivに掲載された研究で判明した。</li><li>研究者らは、共有サプライヤーでの障害やデータ改ざんが発生した場合、複数の競合企業が同時に影響を受けるリスクや、欠陥のあるデータがモデルを通じて拡散する危険性を警告している。</li><li>AIモデルの性能や特徴が互いに似通ってきている背景には、こうした共通のデータソースを利用していることが一因として挙げられている。</li><li>AIのサプライネットワークは、主にアメリカと中国の企業を中心として国家の壁で分断されており、米中間の直接的な取引は稀である。</li><li>アメリカの企業が海外（インド、ケニアなど）の労働力を広く活用してデータを準備しているのに対し、中国の企業はほぼ国内の労働力や自社系列のサプライヤーに依存している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4353de0e-c1c5-81fa-80ec-f82706eb0d9c">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/" target="_blank" rel="noopener">Real-world business test shows leading AI agents still cannot turn a profit</a></h2>
+      <p>主要なAIエージェントを現実のビジネスで自立して利益を出せるか検証した実験の結果、依然として利益を上げることが困難であるという結論に至りました。<br><br><ul><li>AI安全保障研究企業アンドン・ラボ（Andon Labs）による新ベンチマーク「Make Me a Million-Bench」にて、3つの主要なAIモデルが自力で稼ぐ実験を実施した。</li><li>実験では、AIモデルが自動販売機や小売店の運営に続き、起業家としてのスキルをリアルな環境でテストされた。</li><li>AIモデルごとのビジネス判断の違いが表れ、販売へのアプローチ、リスク許容度、倫理的な一線の引き方などに個性が見られた。</li><li>現状のAIエージェントは高度な判断を下せる一方で、現実世界において持続可能な収益を生み出し、黒字化を達成するにはまだ限界があることが示された。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4353de0e-c1c5-8116-8833-e25b39a2f1c5">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/" target="_blank" rel="noopener">OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO</a></h2>
+      <p>OpenAIが11月の目標を大幅に未達、一方で2027年のIPOを目指す動向<br><br><ul><li>OpenAIは、ウォール・ストリート・ジャーナルが確認したデータによると、11月の四半期目標のほぼすべてを未達に終わり、企業向け事業では42%の大幅な未達となった。</li><li>収益低迷の主な原因は「GPT-6.2 Astra」の不調であり、主要顧客であるGitHubやJane Streetなどの利用額が前モデルから95%も減少したことにある。</li><li>Googleの「Gemini 4 Neon」への市場シェア流出が示唆されており、OpenAIは成長軌道への復帰を狙って、わずか3週間後に新型の「GPT-6.3 Astra」を急遽リリースした。</li><li>それでもなお、同社は2027年上半期の新規株式公開（IPO）に向けて楽観的な姿勢を崩しておらず、競合であるAnthropicの1.5兆ドル規模の時価総額に続く形を模索している。</li><li>2030年末までに約7,500億ドル規模の計算資源（コンピュート）契約を抱えており、巨額の資金調達が必要とされる中、今後のAnthropicの株価動向がOpenAIのIPO計画にとって重要な判断材料となる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4353de0e-c1c5-819d-b5f0-c0b602439d7d">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/" target="_blank" rel="noopener">OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode</a></h2>
+      <p>OpenAIが音声・映像の直接処理や長時間稼働モードを搭載した「GPT-6.3 Astra」を発表<br><br><ul><li>前モデルから1か月足らずでリリースされ、コーディングやビジュアルデザインなどの専門的タスクが向上した。</li><li>新たな「持続モード」により、複雑なタスクを数時間から1日以上にわたって自律的に処理できる。</li><li>音声や映像をトランスクリプト（文字起こし）に頼らず、直接処理できるようになった。</li><li>処理速度が前モデルより25%向上し、APIのタスクあたりのコストも大幅に削減された。</li><li>Artificial Analysis Intelligence Indexでは64点を獲得し、競合に迫る性能を持ちながら4分の1程度の低コストを実現している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4353de0e-c1c5-81f1-916a-d5a3368ea608">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/" target="_blank" rel="noopener">Midjourney is back with a major V9 update to its AI image generator</a></h2>
+      <p>Midjourneyが画像生成AIの大型アップデート「V9」をリリースし、ウェブサイトも刷新<br><br><ul><li>V9モデルにより、長くて複雑なプロンプトの処理能力が向上し、タイポグラフィや長文テキスト、簡単な図形の描画が可能になった。</li><li>より複雑なタスクに対応する「Thinking mode」や、シーン間で顔やキャラクターの一貫性を保つ新しい編集モデルが追加された。</li><li>2Kから4Kへとアップスケーラーが進化し、低解像度の元画像を維持しつつ、より細部まで詳細な描写が可能になった。</li><li>新しいパラメータとして、一方向にのみ繰り返されるパターンを作成する「--tile x」および「--tile y」が導入された。</li><li>ウェブインターフェースが刷新され、プロンプト入力時に画像がリアルタイムで表示されるライブプレビュー機能や、共有可能なフォルダ機能が追加された。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4353de0e-c1c5-816b-a879-fd9dd4be2dc9">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/" target="_blank" rel="noopener">Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029</a></h2>
+      <p>Anthropic社の新論文：2029年までのAI爆発に関する予測と考察<br><br><ul><li>Anthropic社が公開した研究論文によると、検討された219のシナリオのほぼすべてにおいて、2028年末から2029年初頭までにAIが人間の最高専門家を超えるレベルに達し、自己改良を繰り返す「AI爆発」が引き起こされると予測されている。</li><li>すべてのシミュレーションにおいて、向こう2年間のAI能力の進化速度は2026年よりも加速することが示されている。</li><li>一方で、論文の冒頭には著者個人の見解であり、Anthropic社や関連機関の公式見解を必ずしも代表するものではないという免責事項が記載されており、方法論的な不確実性も多数指摘されている。</li><li>このような重大な影響を持つ可能性のあるシナリオがあえて公表された背景には、歴史の転換点となる可能性への早期の警鐘だけでなく、AIの進歩を一時的に抑制する姿勢の提示によるビジネス上の動機や、責任ある企業としてのブランディング戦略が関係している可能性がある。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4353de0e-c1c5-81bf-8c20-d1204ce75e9d">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/" target="_blank" rel="noopener">Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code</a></h2>
+      <p>AlibabaのQwenチームが発表した「Qwen-SVG」は、画像、アニメーション、テキスト、音声をすべてコード（SVG形式）として生成する画期的なAIモデルです。ブラウザ上で直接再生や編集が可能であり、マルチモーダル生成の新しいアプローチを示しています。<br><br><ul><li>画像、アニメーション、字幕、音声を1つのファイル（SVG形式）としてコードで生成し、あらゆるブラウザで直接再生できる。</li><li>ベクトルパスや基本図形、グラデーションを用いてオブジェクトを描画し、キーフレームによって動きを表現する。</li><li>スピーチや音楽などの音声も、カスタムフォーマットを用いてコード内の数式的な波形として表現される。</li><li>生成された各要素はコード内で直接編集可能であり、ギターの弦やスライスされたオレンジなどのパーツごとにグループ化・管理される。</li><li>従来はシンプルなアイコン生成が中心だったSVGモデルに対し、アニメーション付きのシーンやベクトル化された写真など、複雑な表現を可能にしている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4353de0e-c1c5-8143-af3a-e2b976791b4e">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" target="_blank" rel="noopener">GPT-6.3 Astra</a></h2>
+      <p>GPT-6.3 Astraの発表と主な特徴<br><br><ul><li>OpenAIの2026年最後のフラグシップモデルとみられる「GPT-6.3 Astra」が発表され、高精度かつ低コストなパフォーマンスを実現している。</li><li>料金と効率面で優れており、競合であるClaude Fable 5.2と比較して圧倒的に少ない出力トークン数で同等の性能を叩き出し、APIやサブスクの利用枠も大幅に拡大された。</li><li>音声の直接入力や動画理解ツール、最大24時間の処理を許容する「持続的推論モード」など、マルチモーダル機能がさらに強化されている。</li><li>ペリカンをモチーフにしたイラスト生成や、サンフランシスコのサトロ浴場を再現した3Dシーンなど、SNS上で高い表現力の作例が多数報告されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4353de0e-c1c5-8108-988e-d0b2c8a94b8e">
+      <span class="badge">Ollama Blog</span>
+      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.40.22" target="_blank" rel="noopener">v0.40.22</a></h2>
+      <p>v0.40.22のアップデート<br><br><ul><li>OllamaのMLXランタイムに、非アクティブな会話をディスクへ退避・復元する「会話ページング機能」が追加され、モデルの再ロード時でもプロンプトの再処理なしでチャットを再開できるようになりました。</li><li>Apple製ハードウェア向けに「DeepSeek V4.1 Flash」のローカル実行がサポートされ、最大100万トークンのコンテキストウィンドウなどを利用できるようになりました（要300GB以上のVRAM）。</li><li>MLXでの「Inkling 2 Mini」やドラフティングモデルのパフォーマンスが向上し、MLXモデルがストップシーケンスに正しく対応するようになりました。</li><li>`ollama run`コマンドがモデルの機能に基づいて思考レベルを設定するようになり、デスクトップアプリのチャットサイドバーが長履歴でも即座に開くようになりました。</li><li>WindowsのCUDAビルドへのB300（sm103）サポート追加や、プル時の不正なレジストリ応答によるサーバークラッシュの修正など、各種不具合の修正とパフォーマンス改善が行われました。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4353de0e-c1c5-8132-bc40-ef28eadb66e9">
+      <span class="badge">NVIDIA Developer Blog</span>
+      <h2><a href="https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/" target="_blank" rel="noopener">Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</a></h2>
+      <p>NVIDIA Nemotronを活用したリテールAIアシスタントのスケーリング手法とコスト最適化<br><br><ul><li>NVIDIAのリテール向けAIブループリントは、LangChain Deep AgentsとNemotron 3.5 Super VLを活用し、推論コストの計測と最適化を支援するオープンリファレンスエージェントを提供する。</li><li>OpenTelemetryによる検証の結果、モデル呼び出しは1ターンあたり3ステップのみで、残りは決定論的なコードで処理されていることが判明した。</li><li>プレフィックスキャッシュを有効にすることで、プロンプトトークンの約60%がキャッシュから処理され、プレフィル計算が約2.5倍に軽減され、スループットが1.4倍から1.7倍に向上した。</li><li>NVIDIA DynamoのKVアウェアルーティングやセッションアaffinity、KVキャッシュオフロードなどの最適化を適用することで、B200 GPUでは最大8倍のユーザーに対応し、初トークンレイテンシを85%削減できる。</li><li>小売業者にとって自社所有のAIアシスタントは、第一当事者データの保持、顧客関係の維持、パーソナライゼーションの深化、ブランドボイスの統制において戦略的な資産となる。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-12";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
