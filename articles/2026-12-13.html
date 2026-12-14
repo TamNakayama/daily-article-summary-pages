@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/13</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-13" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/13</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 6 件</p>
+  <p style="margin: 4px 0;">THE DECODER 6件</p>
+  <p style="margin: 4px 0;">よく出た語: astra(2), gpt-6.3(2), openai(2)</p>
+</section>
+
+    <div class="card" id="a-4363de0e-c1c5-813b-b6c2-ff5d51f49d6e">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/" target="_blank" rel="noopener">GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes</a></h2>
+      <p>OpenAIの「GPT-6.3 Astra」が、わずか20分でロボット式マイクロフィルムスキャナーの操作を自律学習し、人間の手作業を圧倒するスピードと精度で膨大な資料のデジタル化に成功しました。<br><br><ul><li>OpenAIの「GPT-6.3 Astra」が、コンピュータ操作機能を用いて、スキャナーソフトの操作を約20分で自律学習した。</li><li>フィルムの送りや巻き戻しだけでなく、ピント、ズーム、明るさ、コントラストの調整まで自動で行うことに成功した。</li><li>自作のスクリプトで制御を最適化し、さらに再利用可能な「スキル」として保存することで、次回の学習プロセスを省略できるようにした。</li><li>1ページあたり約3.7秒と人間よりも圧倒的に速く、典型的なリールを2時間未満、エラーなしで完璧にスキャンし、ファイルの整理や命名まで自動化した。</li><li>OpenAIの補助金付きサブスクリプションを利用した場合、1リールあたりのコストは約50セント（約500万トークン消費）と非常に安価である。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4363de0e-c1c5-81e5-bd73-f73f5802bef6">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/" target="_blank" rel="noopener">Messy, open-ended tasks might not be the permanent wall for AI that critics expect</a></h2>
+      <p>AIにとって複雑で正解のない非定型なタスクは、批評家が予想するような越えられない壁ではなく、計算量とフィードバックの改善によって克服されつつある。<br><br><ul><li>AIの判断力や戦略的思考といった測定しにくいスキルは、数学やプログラミングと同等のスピードで急速に向上している。</li><li>調査機関METRのデータや各種ベンチマークによると、AIが処理できるタスクの長さは数か月ごとに倍増しており、曖昧な指示への対応力も高まっている。</li><li>哲学的な推論をテストする「LMCAベンチマーク」などの進展から、AIは早ければ2028年初頭にも人間専門家レベルに達すると予測されている。</li><li>複雑なタスクの評価における難しさは、計算資源とフィードバックの不足に起因するものであり、効率的な学習アルゴリズムの登場により、将来のAIは数週間に及ぶ複雑なタスクを自律的にこなせるようになる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4363de0e-c1c5-81fc-85e7-feaaf5319237">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/" target="_blank" rel="noopener">Math professor calls OpenAI's new extended Riemann hypothesis proof &quot;a psychedelic dream conjured up by a superhuman AI&quot;</a></h2>
+      <p>OpenAIが発表した拡張リーマン予想の証明は、人間には理解しがたい「超人的なAIによるサイケデリックな夢」のような手法をとっているが、機械可読な検証ツールではテストをすべて通過した。<br><br><ul><li>OpenAIが一般公開した拡張リーマン予想の約150ページの証明論文は、人間が認識できる数学の枠組みを超えた、AIによる全く新しい未知の数学理論に基づいているように見えると数学教授のアビシェーク・サハ氏が指摘している。</li><li>MITの数学者アンドリュー・サザーランド氏が、AIが生成したLean言語による証明を検証したところ、拡張リーマン予想の証明やabc予想の複数のバージョンがすべてのテストに合格したことが確認された。</li><li>テストはコードとして記述された文言の正確性を検証したものであり、論文の主張と完全に一致しているかについては別の検証が必要であると専門家は指摘している。</li><li>近年、AIによる数学の証明の発表が相次いでおり、人間側の検証作業が追いつかないほどのスピードで新たな成果が公開されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4363de0e-c1c5-81be-876c-e16915cabdf6">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/" target="_blank" rel="noopener">How decades of human management research could guide the design of AI agent teams</a></h2>
+      <p>AIエージェントチームの設計において、数十年間に及ぶ人間のマネジメント研究の知見を応用することで、システムの能力や信頼性を向上させられるという研究結果が示されています。<br><br><ul><li>スタンフォード大学とノースイースタン大学の研究者が、AIエージェントの協調作業における課題解決に人間社会のマネジメント手法を適用する研究を進めている。</li><li>AIエージェントが複数で連携して作業を行う際、人間組織が直面するものと非常によく似た問題や課題に直面することが実験から分かっている。</li><li>Agent Sciences Research Initiative（ASRI）の調査レポートにおいて、初期の発見やその可能性が公開されている。</li><li>長年培われてきた組織管理やチーム運営の知見を活用することで、AIエージェント同士の連携システムの効率や信頼性を高められることが期待されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4363de0e-c1c5-8119-bd2a-f209069afcc5">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/" target="_blank" rel="noopener">OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts</a></h2>
+      <p>OpenAI、コード生成AI「Codex」におけるGPT-6.3 Astraの「パーシステントモード」の詳細を発表<br><br><ul><li>パーシステントモードは、ユーザーが繰り返しプロンプトを入力しなくても、Codexが複数ステップからなる長時間のタスクを自律的に継続・反復処理できるように設計されている。</li><li>アプリの移行作業や3Dビジュアル制作といった多段階のプロジェクトに向いているが、処理の過程で大幅に多くのトークンを消費するため、利用制限に早く達する可能性がある点に注意が必要である。</li><li>この機能はデフォルトではオフになっており、ChatGPTデスクトップアプリの一般設定で有効化すると、モデル選択画面に無限大アイコン（∞）が表示されるようになる。</li><li>チャット内で「GPT-6.3 Astra」を選択し、無限大アイコンをクリックして目的を入力するか、コマンド「/persistent」または「/goal」を使用することで起動できる。</li><li>モードが有効な間は推論の度合いが固定され、例えばReact NativeアプリをAndroid向けのKotlinとiOS向けのSwiftのネイティブアプリに変換するような作業を自律的に進めることが可能になる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4363de0e-c1c5-811a-a489-d80db7fe6499">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/" target="_blank" rel="noopener">Britain's AI safety watchdog laid out its first playbook for frontier models</a></h2>
+      <p>イギリスのAI安全性監視機関が最先端AIモデル向けの初の手引きを策定<br><br><ul><li>イギリスのAI安全性監視機関（AISI）が、最も強力なAIシステムを安全に開発するための初めての技術的ガイドライン（議論用ドラフト3本）を公表した。</li><li>ガイドラインでは、AIの高リスクな内部利用の監視、自動化されたAI研究の透明性、プロジェクトの重要段階前におけるリスクの文書化が求められている。</li><li>開発者に対しては、明確で検証可能な安全性に関する主張を行い、証拠を示した上で、独立した専門家や政府によるレビューを受けることが推奨されている。</li><li>Anthropic、Google DeepMind、OpenAIといった主要企業が初期バージョンに対するフィードバックを提供したが、ガイドラインの内容への賛同を意味するものではない。</li><li>AISIは、最先端モデルの監視がますます困難になっていることや、AI研究が制御不能なほど加速する可能性があると英国政府に警告している。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-13";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
