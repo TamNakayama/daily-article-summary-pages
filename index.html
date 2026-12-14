@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI/LLM記事まとめ 2026/12/12</title>
+<title>AI/LLM記事まとめ 2026/12/13</title>
 <style>
   body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
   h1 { font-size: 1.4em; }
@@ -36,7 +36,7 @@
 <header class="date-nav">
   <span class="date-nav-title">AI/LLM記事まとめ</span>
   <button id="prev-btn" aria-label="前日へ">◀</button>
-  <input id="date-input" type="text" value="2026-12-12" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <input id="date-input" type="text" value="2026-12-13" inputmode="numeric" placeholder="YYYY-MM-DD">
   <span class="date-nav-calendar-wrap">
     <span class="calendar-icon" aria-hidden="true">📅</span>
     <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
@@ -44,77 +44,47 @@
   <button id="next-btn" disabled aria-label="翌日へ">▶</button>
   <a id="monthly-link" class="monthly-link" href="topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
 </header>
-<h1>2026/12/12</h1>
+<h1>2026/12/13</h1>
 <section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
-  <p style="margin: 4px 0;">全 11 件</p>
-  <p style="margin: 4px 0;">THE DECODER 8件 / NVIDIA Developer Blog 1件 / Ollama Blog 1件 / Simon Willison’s Weblog (llms) 1件</p>
-  <p style="margin: 4px 0;">よく出た語: openai(3), anthropic(2), astra(2)</p>
+  <p style="margin: 4px 0;">全 6 件</p>
+  <p style="margin: 4px 0;">THE DECODER 6件</p>
+  <p style="margin: 4px 0;">よく出た語: astra(2), gpt-6.3(2), openai(2)</p>
 </section>
 
-    <div class="card" id="a-4353de0e-c1c5-81b0-a05f-e5991c564a04">
+    <div class="card" id="a-4363de0e-c1c5-813b-b6c2-ff5d51f49d6e">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/" target="_blank" rel="noopener">Molmo 3 brings open-source 3D spatial understanding to compact vision models</a></h2>
-      <p>Molmo 3がコンパクトな視覚モデルにオープンソースの3D空間理解をもたらす<br><br><ul><li>アレン人工知能研究所（Ai2）が、オープンモデル「Molmo 3」の4Bおよび8Bバージョンをコードや学習データと共に無償公開した。</li><li>物体までの距離の推定や表面の向きの特定など、高度な3D空間の理解に特化しており、一部の商用APIモデルを超える性能を発揮する。</li><li>メタ社のSAMなどの別モデルを使わずに対象物の輪郭をトレースし、3Dバウンディングボックスを描くことが可能である。</li><li>「DoPoints」機能により、写真上のデバイスの操作手順などをポイントや矢印を用いてステップバイステップで視覚的に指示できる。</li><li>ロボットアームの制御テストにおいて、特に複雑なタスクや小物のピック・プレース作業の精度向上が確認されている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/" target="_blank" rel="noopener">GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes</a></h2>
+      <p>OpenAIの「GPT-6.3 Astra」が、わずか20分でロボット式マイクロフィルムスキャナーの操作を自律学習し、人間の手作業を圧倒するスピードと精度で膨大な資料のデジタル化に成功しました。<br><br><ul><li>OpenAIの「GPT-6.3 Astra」が、コンピュータ操作機能を用いて、スキャナーソフトの操作を約20分で自律学習した。</li><li>フィルムの送りや巻き戻しだけでなく、ピント、ズーム、明るさ、コントラストの調整まで自動で行うことに成功した。</li><li>自作のスクリプトで制御を最適化し、さらに再利用可能な「スキル」として保存することで、次回の学習プロセスを省略できるようにした。</li><li>1ページあたり約3.7秒と人間よりも圧倒的に速く、典型的なリールを2時間未満、エラーなしで完璧にスキャンし、ファイルの整理や命名まで自動化した。</li><li>OpenAIの補助金付きサブスクリプションを利用した場合、1リールあたりのコストは約50セント（約500万トークン消費）と非常に安価である。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4353de0e-c1c5-816b-a6d8-e35406609174">
+    <div class="card" id="a-4363de0e-c1c5-81e5-bd73-f73f5802bef6">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/" target="_blank" rel="noopener">OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds</a></h2>
-      <p>OpenAI、Google、Anthropicなどの主要なAI開発企業が、共通の少数のデータサプライヤーに依存している実態が明らかになった<br><br><ul><li>OpenAI、Google、Anthropicなどの大手AI開発企業が、訓練データの供給と準備を同じ少数の企業に依存していることが、arXivに掲載された研究で判明した。</li><li>研究者らは、共有サプライヤーでの障害やデータ改ざんが発生した場合、複数の競合企業が同時に影響を受けるリスクや、欠陥のあるデータがモデルを通じて拡散する危険性を警告している。</li><li>AIモデルの性能や特徴が互いに似通ってきている背景には、こうした共通のデータソースを利用していることが一因として挙げられている。</li><li>AIのサプライネットワークは、主にアメリカと中国の企業を中心として国家の壁で分断されており、米中間の直接的な取引は稀である。</li><li>アメリカの企業が海外（インド、ケニアなど）の労働力を広く活用してデータを準備しているのに対し、中国の企業はほぼ国内の労働力や自社系列のサプライヤーに依存している。</li></ul></p>
+      <h2><a href="https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/" target="_blank" rel="noopener">Messy, open-ended tasks might not be the permanent wall for AI that critics expect</a></h2>
+      <p>AIにとって複雑で正解のない非定型なタスクは、批評家が予想するような越えられない壁ではなく、計算量とフィードバックの改善によって克服されつつある。<br><br><ul><li>AIの判断力や戦略的思考といった測定しにくいスキルは、数学やプログラミングと同等のスピードで急速に向上している。</li><li>調査機関METRのデータや各種ベンチマークによると、AIが処理できるタスクの長さは数か月ごとに倍増しており、曖昧な指示への対応力も高まっている。</li><li>哲学的な推論をテストする「LMCAベンチマーク」などの進展から、AIは早ければ2028年初頭にも人間専門家レベルに達すると予測されている。</li><li>複雑なタスクの評価における難しさは、計算資源とフィードバックの不足に起因するものであり、効率的な学習アルゴリズムの登場により、将来のAIは数週間に及ぶ複雑なタスクを自律的にこなせるようになる。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4353de0e-c1c5-81fa-80ec-f82706eb0d9c">
+    <div class="card" id="a-4363de0e-c1c5-81fc-85e7-feaaf5319237">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/" target="_blank" rel="noopener">Real-world business test shows leading AI agents still cannot turn a profit</a></h2>
-      <p>主要なAIエージェントを現実のビジネスで自立して利益を出せるか検証した実験の結果、依然として利益を上げることが困難であるという結論に至りました。<br><br><ul><li>AI安全保障研究企業アンドン・ラボ（Andon Labs）による新ベンチマーク「Make Me a Million-Bench」にて、3つの主要なAIモデルが自力で稼ぐ実験を実施した。</li><li>実験では、AIモデルが自動販売機や小売店の運営に続き、起業家としてのスキルをリアルな環境でテストされた。</li><li>AIモデルごとのビジネス判断の違いが表れ、販売へのアプローチ、リスク許容度、倫理的な一線の引き方などに個性が見られた。</li><li>現状のAIエージェントは高度な判断を下せる一方で、現実世界において持続可能な収益を生み出し、黒字化を達成するにはまだ限界があることが示された。</li></ul></p>
+      <h2><a href="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/" target="_blank" rel="noopener">Math professor calls OpenAI's new extended Riemann hypothesis proof &quot;a psychedelic dream conjured up by a superhuman AI&quot;</a></h2>
+      <p>OpenAIが発表した拡張リーマン予想の証明は、人間には理解しがたい「超人的なAIによるサイケデリックな夢」のような手法をとっているが、機械可読な検証ツールではテストをすべて通過した。<br><br><ul><li>OpenAIが一般公開した拡張リーマン予想の約150ページの証明論文は、人間が認識できる数学の枠組みを超えた、AIによる全く新しい未知の数学理論に基づいているように見えると数学教授のアビシェーク・サハ氏が指摘している。</li><li>MITの数学者アンドリュー・サザーランド氏が、AIが生成したLean言語による証明を検証したところ、拡張リーマン予想の証明やabc予想の複数のバージョンがすべてのテストに合格したことが確認された。</li><li>テストはコードとして記述された文言の正確性を検証したものであり、論文の主張と完全に一致しているかについては別の検証が必要であると専門家は指摘している。</li><li>近年、AIによる数学の証明の発表が相次いでおり、人間側の検証作業が追いつかないほどのスピードで新たな成果が公開されている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4353de0e-c1c5-8116-8833-e25b39a2f1c5">
+    <div class="card" id="a-4363de0e-c1c5-81be-876c-e16915cabdf6">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/" target="_blank" rel="noopener">OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO</a></h2>
-      <p>OpenAIが11月の目標を大幅に未達、一方で2027年のIPOを目指す動向<br><br><ul><li>OpenAIは、ウォール・ストリート・ジャーナルが確認したデータによると、11月の四半期目標のほぼすべてを未達に終わり、企業向け事業では42%の大幅な未達となった。</li><li>収益低迷の主な原因は「GPT-6.2 Astra」の不調であり、主要顧客であるGitHubやJane Streetなどの利用額が前モデルから95%も減少したことにある。</li><li>Googleの「Gemini 4 Neon」への市場シェア流出が示唆されており、OpenAIは成長軌道への復帰を狙って、わずか3週間後に新型の「GPT-6.3 Astra」を急遽リリースした。</li><li>それでもなお、同社は2027年上半期の新規株式公開（IPO）に向けて楽観的な姿勢を崩しておらず、競合であるAnthropicの1.5兆ドル規模の時価総額に続く形を模索している。</li><li>2030年末までに約7,500億ドル規模の計算資源（コンピュート）契約を抱えており、巨額の資金調達が必要とされる中、今後のAnthropicの株価動向がOpenAIのIPO計画にとって重要な判断材料となる。</li></ul></p>
+      <h2><a href="https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/" target="_blank" rel="noopener">How decades of human management research could guide the design of AI agent teams</a></h2>
+      <p>AIエージェントチームの設計において、数十年間に及ぶ人間のマネジメント研究の知見を応用することで、システムの能力や信頼性を向上させられるという研究結果が示されています。<br><br><ul><li>スタンフォード大学とノースイースタン大学の研究者が、AIエージェントの協調作業における課題解決に人間社会のマネジメント手法を適用する研究を進めている。</li><li>AIエージェントが複数で連携して作業を行う際、人間組織が直面するものと非常によく似た問題や課題に直面することが実験から分かっている。</li><li>Agent Sciences Research Initiative（ASRI）の調査レポートにおいて、初期の発見やその可能性が公開されている。</li><li>長年培われてきた組織管理やチーム運営の知見を活用することで、AIエージェント同士の連携システムの効率や信頼性を高められることが期待されている。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4353de0e-c1c5-819d-b5f0-c0b602439d7d">
+    <div class="card" id="a-4363de0e-c1c5-8119-bd2a-f209069afcc5">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/" target="_blank" rel="noopener">OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode</a></h2>
-      <p>OpenAIが音声・映像の直接処理や長時間稼働モードを搭載した「GPT-6.3 Astra」を発表<br><br><ul><li>前モデルから1か月足らずでリリースされ、コーディングやビジュアルデザインなどの専門的タスクが向上した。</li><li>新たな「持続モード」により、複雑なタスクを数時間から1日以上にわたって自律的に処理できる。</li><li>音声や映像をトランスクリプト（文字起こし）に頼らず、直接処理できるようになった。</li><li>処理速度が前モデルより25%向上し、APIのタスクあたりのコストも大幅に削減された。</li><li>Artificial Analysis Intelligence Indexでは64点を獲得し、競合に迫る性能を持ちながら4分の1程度の低コストを実現している。</li></ul></p>
+      <h2><a href="https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/" target="_blank" rel="noopener">OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts</a></h2>
+      <p>OpenAI、コード生成AI「Codex」におけるGPT-6.3 Astraの「パーシステントモード」の詳細を発表<br><br><ul><li>パーシステントモードは、ユーザーが繰り返しプロンプトを入力しなくても、Codexが複数ステップからなる長時間のタスクを自律的に継続・反復処理できるように設計されている。</li><li>アプリの移行作業や3Dビジュアル制作といった多段階のプロジェクトに向いているが、処理の過程で大幅に多くのトークンを消費するため、利用制限に早く達する可能性がある点に注意が必要である。</li><li>この機能はデフォルトではオフになっており、ChatGPTデスクトップアプリの一般設定で有効化すると、モデル選択画面に無限大アイコン（∞）が表示されるようになる。</li><li>チャット内で「GPT-6.3 Astra」を選択し、無限大アイコンをクリックして目的を入力するか、コマンド「/persistent」または「/goal」を使用することで起動できる。</li><li>モードが有効な間は推論の度合いが固定され、例えばReact NativeアプリをAndroid向けのKotlinとiOS向けのSwiftのネイティブアプリに変換するような作業を自律的に進めることが可能になる。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4353de0e-c1c5-81f1-916a-d5a3368ea608">
+    <div class="card" id="a-4363de0e-c1c5-811a-a489-d80db7fe6499">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/" target="_blank" rel="noopener">Midjourney is back with a major V9 update to its AI image generator</a></h2>
-      <p>Midjourneyが画像生成AIの大型アップデート「V9」をリリースし、ウェブサイトも刷新<br><br><ul><li>V9モデルにより、長くて複雑なプロンプトの処理能力が向上し、タイポグラフィや長文テキスト、簡単な図形の描画が可能になった。</li><li>より複雑なタスクに対応する「Thinking mode」や、シーン間で顔やキャラクターの一貫性を保つ新しい編集モデルが追加された。</li><li>2Kから4Kへとアップスケーラーが進化し、低解像度の元画像を維持しつつ、より細部まで詳細な描写が可能になった。</li><li>新しいパラメータとして、一方向にのみ繰り返されるパターンを作成する「--tile x」および「--tile y」が導入された。</li><li>ウェブインターフェースが刷新され、プロンプト入力時に画像がリアルタイムで表示されるライブプレビュー機能や、共有可能なフォルダ機能が追加された。</li></ul></p>
-    </div>
-
-    <div class="card" id="a-4353de0e-c1c5-816b-a879-fd9dd4be2dc9">
-      <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/" target="_blank" rel="noopener">Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029</a></h2>
-      <p>Anthropic社の新論文：2029年までのAI爆発に関する予測と考察<br><br><ul><li>Anthropic社が公開した研究論文によると、検討された219のシナリオのほぼすべてにおいて、2028年末から2029年初頭までにAIが人間の最高専門家を超えるレベルに達し、自己改良を繰り返す「AI爆発」が引き起こされると予測されている。</li><li>すべてのシミュレーションにおいて、向こう2年間のAI能力の進化速度は2026年よりも加速することが示されている。</li><li>一方で、論文の冒頭には著者個人の見解であり、Anthropic社や関連機関の公式見解を必ずしも代表するものではないという免責事項が記載されており、方法論的な不確実性も多数指摘されている。</li><li>このような重大な影響を持つ可能性のあるシナリオがあえて公表された背景には、歴史の転換点となる可能性への早期の警鐘だけでなく、AIの進歩を一時的に抑制する姿勢の提示によるビジネス上の動機や、責任ある企業としてのブランディング戦略が関係している可能性がある。</li></ul></p>
-    </div>
-
-    <div class="card" id="a-4353de0e-c1c5-81bf-8c20-d1204ce75e9d">
-      <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/" target="_blank" rel="noopener">Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code</a></h2>
-      <p>AlibabaのQwenチームが発表した「Qwen-SVG」は、画像、アニメーション、テキスト、音声をすべてコード（SVG形式）として生成する画期的なAIモデルです。ブラウザ上で直接再生や編集が可能であり、マルチモーダル生成の新しいアプローチを示しています。<br><br><ul><li>画像、アニメーション、字幕、音声を1つのファイル（SVG形式）としてコードで生成し、あらゆるブラウザで直接再生できる。</li><li>ベクトルパスや基本図形、グラデーションを用いてオブジェクトを描画し、キーフレームによって動きを表現する。</li><li>スピーチや音楽などの音声も、カスタムフォーマットを用いてコード内の数式的な波形として表現される。</li><li>生成された各要素はコード内で直接編集可能であり、ギターの弦やスライスされたオレンジなどのパーツごとにグループ化・管理される。</li><li>従来はシンプルなアイコン生成が中心だったSVGモデルに対し、アニメーション付きのシーンやベクトル化された写真など、複雑な表現を可能にしている。</li></ul></p>
-    </div>
-
-    <div class="card" id="a-4353de0e-c1c5-8143-af3a-e2b976791b4e">
-      <span class="badge">Simon Willison’s Weblog (llms)</span>
-      <h2><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" target="_blank" rel="noopener">GPT-6.3 Astra</a></h2>
-      <p>GPT-6.3 Astraの発表と主な特徴<br><br><ul><li>OpenAIの2026年最後のフラグシップモデルとみられる「GPT-6.3 Astra」が発表され、高精度かつ低コストなパフォーマンスを実現している。</li><li>料金と効率面で優れており、競合であるClaude Fable 5.2と比較して圧倒的に少ない出力トークン数で同等の性能を叩き出し、APIやサブスクの利用枠も大幅に拡大された。</li><li>音声の直接入力や動画理解ツール、最大24時間の処理を許容する「持続的推論モード」など、マルチモーダル機能がさらに強化されている。</li><li>ペリカンをモチーフにしたイラスト生成や、サンフランシスコのサトロ浴場を再現した3Dシーンなど、SNS上で高い表現力の作例が多数報告されている。</li></ul></p>
-    </div>
-
-    <div class="card" id="a-4353de0e-c1c5-8108-988e-d0b2c8a94b8e">
-      <span class="badge">Ollama Blog</span>
-      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.40.22" target="_blank" rel="noopener">v0.40.22</a></h2>
-      <p>v0.40.22のアップデート<br><br><ul><li>OllamaのMLXランタイムに、非アクティブな会話をディスクへ退避・復元する「会話ページング機能」が追加され、モデルの再ロード時でもプロンプトの再処理なしでチャットを再開できるようになりました。</li><li>Apple製ハードウェア向けに「DeepSeek V4.1 Flash」のローカル実行がサポートされ、最大100万トークンのコンテキストウィンドウなどを利用できるようになりました（要300GB以上のVRAM）。</li><li>MLXでの「Inkling 2 Mini」やドラフティングモデルのパフォーマンスが向上し、MLXモデルがストップシーケンスに正しく対応するようになりました。</li><li>`ollama run`コマンドがモデルの機能に基づいて思考レベルを設定するようになり、デスクトップアプリのチャットサイドバーが長履歴でも即座に開くようになりました。</li><li>WindowsのCUDAビルドへのB300（sm103）サポート追加や、プル時の不正なレジストリ応答によるサーバークラッシュの修正など、各種不具合の修正とパフォーマンス改善が行われました。</li></ul></p>
-    </div>
-
-    <div class="card" id="a-4353de0e-c1c5-8132-bc40-ef28eadb66e9">
-      <span class="badge">NVIDIA Developer Blog</span>
-      <h2><a href="https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/" target="_blank" rel="noopener">Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</a></h2>
-      <p>NVIDIA Nemotronを活用したリテールAIアシスタントのスケーリング手法とコスト最適化<br><br><ul><li>NVIDIAのリテール向けAIブループリントは、LangChain Deep AgentsとNemotron 3.5 Super VLを活用し、推論コストの計測と最適化を支援するオープンリファレンスエージェントを提供する。</li><li>OpenTelemetryによる検証の結果、モデル呼び出しは1ターンあたり3ステップのみで、残りは決定論的なコードで処理されていることが判明した。</li><li>プレフィックスキャッシュを有効にすることで、プロンプトトークンの約60%がキャッシュから処理され、プレフィル計算が約2.5倍に軽減され、スループットが1.4倍から1.7倍に向上した。</li><li>NVIDIA DynamoのKVアウェアルーティングやセッションアaffinity、KVキャッシュオフロードなどの最適化を適用することで、B200 GPUでは最大8倍のユーザーに対応し、初トークンレイテンシを85%削減できる。</li><li>小売業者にとって自社所有のAIアシスタントは、第一当事者データの保持、顧客関係の維持、パーソナライゼーションの深化、ブランドボイスの統制において戦略的な資産となる。</li></ul></p>
+      <h2><a href="https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/" target="_blank" rel="noopener">Britain's AI safety watchdog laid out its first playbook for frontier models</a></h2>
+      <p>イギリスのAI安全性監視機関が最先端AIモデル向けの初の手引きを策定<br><br><ul><li>イギリスのAI安全性監視機関（AISI）が、最も強力なAIシステムを安全に開発するための初めての技術的ガイドライン（議論用ドラフト3本）を公表した。</li><li>ガイドラインでは、AIの高リスクな内部利用の監視、自動化されたAI研究の透明性、プロジェクトの重要段階前におけるリスクの文書化が求められている。</li><li>開発者に対しては、明確で検証可能な安全性に関する主張を行い、証拠を示した上で、独立した専門家や政府によるレビューを受けることが推奨されている。</li><li>Anthropic、Google DeepMind、OpenAIといった主要企業が初期バージョンに対するフィードバックを提供したが、ガイドラインの内容への賛同を意味するものではない。</li><li>AISIは、最先端モデルの監視がますます困難になっていることや、AI研究が制御不能なほど加速する可能性があると英国政府に警告している。</li></ul></p>
     </div>
 <footer>要約モデル: gemini-3.5-flash-lite</footer>
 <script>
@@ -129,7 +99,7 @@
     if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
   }
 
-  var CURRENT_DATE = "2026-12-12";
+  var CURRENT_DATE = "2026-12-13";
   var ARTICLES_PATH_PREFIX = 'articles/';
   var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
   var CACHE_KEY = 'dateNavList';
