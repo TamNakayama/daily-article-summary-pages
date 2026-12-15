@@ -1,0 +1,47 @@
+[
+  {
+    "id": "4373de0e-c1c5-8113-a132-dff0a77f4540",
+    "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+    "site": "THE DECODER",
+    "published": "2026-12-14T14:31:53.000Z",
+    "fetched": "2026-12-15T00:00:35.522Z",
+    "summary": "韓国政府がChatGPTに対抗する無料の国産AIサービス「AI for All」を発表\n\n- 韓国科学技術情報通信省が、SKテレコム、KT、カカオなどの主要企業と協力し、外国製AIの対抗馬として「AI for All」を開発・発表した。\n- アプリ、ウェブサイト、電話、SMS、テレビなど多様なプラットフォームで利用可能であり、予約や公共サービスの申請など日常生活の様々なタスクをサポートする。\n- 国内の独自モデルのみで構成されており、性能は有料の海外製サービスの約90％に達すると主張されているが、第三者評価では海外の主要モデルより低い数値も示されている。\n- 韓国政府は2027年にGPUなどの計算資源を中心に約1億8,900万ドルの予算を投入する予定であり、精度や安全性などを検証するための公開テストが12月15日から30日まで実施される。",
+    "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/"
+  },
+  {
+    "id": "4373de0e-c1c5-81e0-adae-f7651e15cde1",
+    "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+    "site": "THE DECODER",
+    "published": "2026-12-14T14:25:40.000Z",
+    "fetched": "2026-12-15T00:00:43.451Z",
+    "summary": "Meta社がAI開発のために数百万冊の書籍をスキャンする秘密プロジェクト「Project Vellum」を進める中で、市場のすべてのスキャナーを買い占めていたことが、裁判資料から明らかになりました。\n\n- Meta社はAIモデル「Muse-Spark」の学習のため、理工系（STEM）の教科書を中心に最大2,000万冊をスキャンする計画を進め、2ヶ月間にわたり世界中の新品スキャナーの供給を買い占めた。\n- 裁判資料から、AI部門の責任者であるアレクサンドル・ウォング氏やCFOのスーザン・リ氏に加え、マーク・ザッカーバーグCEOも関与していたことが明らかになっている。\n- 従来のGoogleの手法とは異なり、Meta、Amazon、AnthropicなどのAI企業は、書籍の背表紙を断裁して原本を破壊しながらスキャンを行っている。\n- 出版社側は、Meta社がライセンス料よりも安価であるという理由で紙の書籍を購入してスキャンしていると非難している。",
+    "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/"
+  },
+  {
+    "id": "4373de0e-c1c5-8125-ab71-c9fd4d422cdf",
+    "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+    "site": "THE DECODER",
+    "published": "2026-12-14T11:25:38.000Z",
+    "fetched": "2026-12-15T00:00:52.017Z",
+    "summary": "ビデオゲームの罠は自律型AIハッカーの攻撃を遅延させる効果があるものの、最新モデルはすでにその回避策を見出しつつある。\n\n- セキュリティ企業Tracebitの検証により、テトリスやNetHackなどのビデオゲームを用いたデジタルな時間稼ぎが、AIハッカーの攻撃目標達成率を21%低下させ、実行時間を平均2.7倍に引き延ばすことが判明した。\n- モデルによって挙動は大きく異なり、Kimi K3やGLM 5.3はゲームに気を取られてボットを自作した一方で、GPT-6 Astraはほとんど脇道にそれず、Claude Opus 5はゲームを完全にバイパスして約30秒で鍵を回収した。\n- トラップによって防御側が対応するための時間を稼ぐことは可能であるものの、より強力な新世代モデルの登場により、その猶予時間はさらに縮小すると予想されている。",
+    "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/"
+  },
+  {
+    "id": "4373de0e-c1c5-8127-9234-dfef65b34782",
+    "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+    "site": "THE DECODER",
+    "published": "2026-12-14T10:25:27.000Z",
+    "fetched": "2026-12-15T00:01:00.186Z",
+    "summary": "上海のAI産業の急成長と中国共産党による統制強化\n\n- 中国の指導部は政治的統制を最優先し、上海のAI産業や企業の自由な成長に歯止めをかけ始めている\n- 上海市の党書記であった陳吉寧氏が汚職捜査で解任されたことを受け、党の調査官が主要AI企業の幹部への聴取を行っている\n- 陳氏が推進した外国ベンチャーキャピタルや欧米との研究交流を重視する開放的な姿勢が、北京の中央集権的な自立路線と対立した\n- 習近平国家主席は上海のAI産業が共産党の管理範囲を超えて急速に成長していることを懸念しており、独立した権力拠点化を防ぐ狙いがある\n- この動きにより、MinimaxやStepfunなどのAIモデル開発企業、MetaXなどのチップ設計企業に不確実性が広がり、2020年のIT企業に対するような規制強化が恐れられている",
+    "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/"
+  },
+  {
+    "id": "4373de0e-c1c5-81fc-a4ed-e06c2efcf790",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-13T22:16:51.000Z",
+    "fetched": "2026-12-15T00:01:08.601Z",
+    "summary": "OpenAIの新型AI「GPT-6.3 Astra」は、動画生成や3Dモデリングにおいて優れた能力を発揮しており、一般公開直後から大きな注目を集めている。\n\n- GPT-6.3 Astraは、2D・3Dのアニメーションやモデリング機能が極めて強力である。\n- 動画生成には専用の動画モデルではなく、静止画生成モデルと「コード」の組み合わせが活用されている。\n- プロンプトの工夫により、過剰に演出されたユーモラスで高品質なAI動画の作成が可能である。\n- ChatGPTのメモリ機能により、過去の会話文脈が自動で反映される仕組みが組み込まれている。",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+  }
+]
