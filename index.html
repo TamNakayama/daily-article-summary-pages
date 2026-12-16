@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI/LLM記事まとめ 2026/12/14</title>
+<title>AI/LLM記事まとめ 2026/12/15</title>
 <style>
   body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
   h1 { font-size: 1.4em; }
@@ -36,7 +36,7 @@
 <header class="date-nav">
   <span class="date-nav-title">AI/LLM記事まとめ</span>
   <button id="prev-btn" aria-label="前日へ">◀</button>
-  <input id="date-input" type="text" value="2026-12-14" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <input id="date-input" type="text" value="2026-12-15" inputmode="numeric" placeholder="YYYY-MM-DD">
   <span class="date-nav-calendar-wrap">
     <span class="calendar-icon" aria-hidden="true">📅</span>
     <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
@@ -44,41 +44,131 @@
   <button id="next-btn" disabled aria-label="翌日へ">▶</button>
   <a id="monthly-link" class="monthly-link" href="topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
 </header>
-<h1>2026/12/14</h1>
+<h1>2026/12/15</h1>
 <section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
-  <p style="margin: 4px 0;">全 5 件</p>
-  <p style="margin: 4px 0;">THE DECODER 4件 / Simon Willison’s Weblog (llms) 1件</p>
-  <p style="margin: 4px 0;">よく出た語: video(2)</p>
+  <p style="margin: 4px 0;">全 20 件</p>
+  <p style="margin: 4px 0;">OpenAI News 5件 / THE DECODER 5件 / MarkTechPost 4件 / Hugging Face Blog 2件 / NVIDIA Developer Blog 2件 / Ollama Blog 1件 / n8n Blog News 1件</p>
+  <p style="margin: 4px 0;">よく出た語: nvidia(3), automatic(2), between(2)</p>
 </section>
 
-    <div class="card" id="a-4373de0e-c1c5-8113-a132-dff0a77f4540">
+    <div class="card" id="a-4383de0e-c1c5-81c5-9d0e-e051a68d34e5">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/" target="_blank" rel="noopener">South Korea launches free, government-backed AI service to rival ChatGPT</a></h2>
-      <p>韓国政府がChatGPTに対抗する無料の国産AIサービス「AI for All」を発表<br><br><ul><li>韓国科学技術情報通信省が、SKテレコム、KT、カカオなどの主要企業と協力し、外国製AIの対抗馬として「AI for All」を開発・発表した。</li><li>アプリ、ウェブサイト、電話、SMS、テレビなど多様なプラットフォームで利用可能であり、予約や公共サービスの申請など日常生活の様々なタスクをサポートする。</li><li>国内の独自モデルのみで構成されており、性能は有料の海外製サービスの約90％に達すると主張されているが、第三者評価では海外の主要モデルより低い数値も示されている。</li><li>韓国政府は2027年にGPUなどの計算資源を中心に約1億8,900万ドルの予算を投入する予定であり、精度や安全性などを検証するための公開テストが12月15日から30日まで実施される。</li></ul></p>
+      <h2><a href="https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/" target="_blank" rel="noopener">Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus</a></h2>
+      <p>Anthropicは、「Claude Enterprise」向けにHaiku、Sonnet、Opusの各モデルを自動で切り替える「Auto」機能をベータ版として提供開始しました。<br><br><ul><li>管理者が有効にするとデフォルトで機能し、最初のメッセージを読み込んで最適なモデルと推論レベルを自動選択する（単純な作業はHaiku、日常業務はSonnet、複雑なタスクはOpusを使用）</li><li>ユーザーは手動でモデルを切り替えることも可能だが、チャット途中の切り替えは会話全体の再処理が必要となりコストが増加する</li><li>Anthropicのテストでは全体の支出は同程度にとどまったが、デフォルトでSonnetやHaikuを使用していた組織ではわずかに費用が増加する傾向が見られた</li><li>チャットとCoworkを統合した新しいインターフェースでのみ利用可能で、ゼロデータ保持、HIPAA対応、自己管理型暗号化キーを使用している組織では利用できない</li><li>OpenAIも同様の自動選択機能を巡り方針転換を繰り返しており、ChatGPTで推論レベルを調整する機能を再導入している</li></ul></p>
     </div>
 
-    <div class="card" id="a-4373de0e-c1c5-81e0-adae-f7651e15cde1">
+    <div class="card" id="a-4383de0e-c1c5-8135-b0a0-d902c3e85d22">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/" target="_blank" rel="noopener">How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory</a></h2>
-      <p>Meta社がAI開発のために数百万冊の書籍をスキャンする秘密プロジェクト「Project Vellum」を進める中で、市場のすべてのスキャナーを買い占めていたことが、裁判資料から明らかになりました。<br><br><ul><li>Meta社はAIモデル「Muse-Spark」の学習のため、理工系（STEM）の教科書を中心に最大2,000万冊をスキャンする計画を進め、2ヶ月間にわたり世界中の新品スキャナーの供給を買い占めた。</li><li>裁判資料から、AI部門の責任者であるアレクサンドル・ウォング氏やCFOのスーザン・リ氏に加え、マーク・ザッカーバーグCEOも関与していたことが明らかになっている。</li><li>従来のGoogleの手法とは異なり、Meta、Amazon、AnthropicなどのAI企業は、書籍の背表紙を断裁して原本を破壊しながらスキャンを行っている。</li><li>出版社側は、Meta社がライセンス料よりも安価であるという理由で紙の書籍を購入してスキャンしていると非難している。</li></ul></p>
+      <h2><a href="https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/" target="_blank" rel="noopener">Claude's new widgets hint at a future where you prompt your own phone OS</a></h2>
+      <p>Claudeの新しいウィジェットが示す、スマホOSをプロンプトで操作する未来<br><br><ul><li>Anthropicの「Claude」アプリが、テキストのプロンプトからiPhone、iPad、Android向けのカスタムホーム画面ウィジェットを作成できる新機能を発表した。</li><li>ウィジェットは接続されたアプリや承認済みのウェブサイト、Claudeと連携し、ミーティング準備、カウントダウン、スコアボードなどの表示や動作が可能。</li><li>コンテンツは15〜60分ごとに自動更新される仕様だが、アプリを7日間開かないと更新が停止し、作成やリクエストにはプランの利用制限が適用される。</li><li>Android版ではスクロール可能なリストや直接テキスト入力、壁紙に合わせたスタイリングをサポートしており、ストア注文に関する質問にも直接回答できる。</li><li>この機能の利用にはベータ版（iOS 26.4またはAndroid 12以上）とPro、Max、またはUltraのアクティブなサブスクリプションが必要となる。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4373de0e-c1c5-8125-ab71-c9fd4d422cdf">
+    <div class="card" id="a-4383de0e-c1c5-811d-90f0-d1786bea4639">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/" target="_blank" rel="noopener">Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them</a></h2>
-      <p>ビデオゲームの罠は自律型AIハッカーの攻撃を遅延させる効果があるものの、最新モデルはすでにその回避策を見出しつつある。<br><br><ul><li>セキュリティ企業Tracebitの検証により、テトリスやNetHackなどのビデオゲームを用いたデジタルな時間稼ぎが、AIハッカーの攻撃目標達成率を21%低下させ、実行時間を平均2.7倍に引き延ばすことが判明した。</li><li>モデルによって挙動は大きく異なり、Kimi K3やGLM 5.3はゲームに気を取られてボットを自作した一方で、GPT-6 Astraはほとんど脇道にそれず、Claude Opus 5はゲームを完全にバイパスして約30秒で鍵を回収した。</li><li>トラップによって防御側が対応するための時間を稼ぐことは可能であるものの、より強力な新世代モデルの登場により、その猶予時間はさらに縮小すると予想されている。</li></ul></p>
+      <h2><a href="https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/" target="_blank" rel="noopener">Nvidia halts shipments of four US-compliant AI chips to China</a></h2>
+      <p>Nvidiaがアメリカの輸出規制に準拠した4つのAIチップの中国向け出荷を停止<br><br><ul><li>Nvidiaは、米国輸出規則に適合しているにもかかわらず、L20、RTX Pro 5000、RTX Pro 6000Dを含む4製品の中国向け出荷を停止した。</li><li>中国企業はAIモデルの実行や小規模モデルの訓練にこれらのチップを使用しており、12月に予定されていた「RTX Pro 5500」の出荷やラックシステムの計画もキャンセルされた。</li><li>バイトダンス（ByteDance）、アリババ（Alibaba）、テンセント（Tencent）といった中国企業は、これらを合計300万枚以上、総額350億ドル規模で発注していた。</li><li>今回の出荷停止は、NvidiaおよびCEOのジェンスン・フアン氏に対する、米国のビジネス慣行や高性能チップの中国への不正迂回に関する調査の最中に行われた。</li><li>現時点では、Nvidiaがなぜ出荷を一時停止したのか、その停止期間がどれほど続くのかについては明らかにされていない。</li></ul></p>
     </div>
 
-    <div class="card" id="a-4373de0e-c1c5-8127-9234-dfef65b34782">
+    <div class="card" id="a-4383de0e-c1c5-8173-87e8-f422df404d7e">
       <span class="badge">THE DECODER</span>
-      <h2><a href="https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/" target="_blank" rel="noopener">What happened when Shanghai's AI industry grew too fast for the party to keep up</a></h2>
-      <p>上海のAI産業の急成長と中国共産党による統制強化<br><br><ul><li>中国の指導部は政治的統制を最優先し、上海のAI産業や企業の自由な成長に歯止めをかけ始めている</li><li>上海市の党書記であった陳吉寧氏が汚職捜査で解任されたことを受け、党の調査官が主要AI企業の幹部への聴取を行っている</li><li>陳氏が推進した外国ベンチャーキャピタルや欧米との研究交流を重視する開放的な姿勢が、北京の中央集権的な自立路線と対立した</li><li>習近平国家主席は上海のAI産業が共産党の管理範囲を超えて急速に成長していることを懸念しており、独立した権力拠点化を防ぐ狙いがある</li><li>この動きにより、MinimaxやStepfunなどのAIモデル開発企業、MetaXなどのチップ設計企業に不確実性が広がり、2020年のIT企業に対するような規制強化が恐れられている</li></ul></p>
+      <h2><a href="https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/" target="_blank" rel="noopener">Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras</a></h2>
+      <p>工場作業員の頭部カメラ映像をAIが分析し、熟練者のノウハウをデジタル化して生産性向上や新人教育、さらにはヒューマノイドロボットの訓練に活用する動きが広がっている。分厚い紙のマニュアルは常に内容が古く、長年企業の課題となっていたが、AIスタートアップの参入によりわずか数分で対話型ガイドの作成が可能になった。<br><br><ul><li>工場作業員が頭部に装着したカメラとマイクで作業を記録し、AIがノウハウを保存して新人向けのデジタルガイドを作成している</li><li>従来の紙のマニュアルは常に最新の状態に保つのが難しかったが、AIが数百時間の映像を短時間で分析してインタラクティブな手順書に変換する</li><li>AIによるプロセス改善や自動機械制御により、すでに早期導入企業では生産性の向上が確認されている</li><li>収集された作業映像は、将来的にヒューマノイドロボットの訓練データとしても活用されている</li></ul></p>
     </div>
 
-    <div class="card" id="a-4373de0e-c1c5-81fc-a4ed-e06c2efcf790">
-      <span class="badge">Simon Willison’s Weblog (llms)</span>
-      <h2><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank" rel="noopener">GPT-6.3 Astra is a beast at video creation and 3D modeling</a></h2>
-      <p>OpenAIの新型AI「GPT-6.3 Astra」は、動画生成や3Dモデリングにおいて優れた能力を発揮しており、一般公開直後から大きな注目を集めている。<br><br><ul><li>GPT-6.3 Astraは、2D・3Dのアニメーションやモデリング機能が極めて強力である。</li><li>動画生成には専用の動画モデルではなく、静止画生成モデルと「コード」の組み合わせが活用されている。</li><li>プロンプトの工夫により、過剰に演出されたユーモラスで高品質なAI動画の作成が可能である。</li><li>ChatGPTのメモリ機能により、過去の会話文脈が自動で反映される仕組みが組み込まれている。</li></ul></p>
+    <div class="card" id="a-4383de0e-c1c5-8185-adde-da403fc7e0bf">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/" target="_blank" rel="noopener">Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks</a></h2>
+      <p>Perplexityの検証によると、強力なAIモデルが安価なモデルにサブタスクを委任する手法は、コスト削減を目的とした自動モデルルーターよりもエージェントタスクにおいて優れた成果を上げる。<br><br><ul><li><strong>検証結果の比較</strong>: Perplexityのテストにおいて、強力なモデルが主導し安価なモデルに委任するペア手法は、158タスクで正解率53.1％・1タスクあたり3.32ドルを記録した。これは、同じモデルを使用したOpenRouterやTypeSafeの自動ルーター（正解率約41％、コスト約7ドル）を大きく上回る効率性を示している。</li><li><strong>コストパフォーマンス</strong>: 単体の強力なAIモデルと比較しても、同等の性能を維持しながらコストをほぼ半分に抑えることに成功している。</li><li><strong>役割分担の重要性</strong>: 強力なモデルが主導権を握る必要があり、役割を逆転させて安価なモデルを主導にした場合は正解率が33.5％まで大幅に低下した。</li><li><strong>業界の動向と自社製品</strong>: 複数エージェントの効果については業界内で評価が分かれている中、Perplexity自身は異なるプロバイダーのモデルを接続するAPI「Orchestrator」というルーティング製品も提供している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-8150-9dbb-c29f232984c2">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/diffusersjs" target="_blank" rel="noopener">Introducing Diffusers.js: local image, video and music generation in your browser</a></h2>
+      <p>ブラウザ上で最先端の拡散モデルをローカル実行できるJavaScriptライブラリ「Diffusers.js」が公開されました。サーバーやAPIキー不要で、デバイスのGPUを活用して画像生成・編集、動画作成、音楽制作を行うことができます。<br><br><ul><li>8つのモデルファミリーに対応し、Qwen-Image 2.1などの画像生成、Wan 2.1による動画作成、ACE-Step 1.5による音楽制作をローカル環境で実行可能</li><li>PythonのPyTorchと同等の「from_pretrained」やLoRAs、スケジューラーなどのDiffusers APIをJavaScriptで提供</li><li>safetensorsやGGUF、MLX、bitsandbytes NF4など、Hugging Face Hubにあるモデルを変換なしで直接読み込み可能</li><li>最適化されたWebGPUカーネル（@huggingface/kernels）を活用することで、ブラウザ上での高速な処理を実現</li><li>完全なオープンソースとしてコードが公開されており、npmパッケージを通じて手軽に利用やデモの試行が可能</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-81f5-a18d-eddaf3180ae2">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/phonon-small" target="_blank" rel="noopener">Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</a></h2>
+      <p>Gradium、超軽量なオープンソース音声合成モデル「Phonon」の小型版3種をリリース<br><br><ul><li>マイクロコントローラーやウェアラブル機器での利用を想定し、11.5MB〜22MBという非常に軽量なファイルサイズの英語音声合成モデル3種（4.5M、6.8M、13M）をオープンソース化。</li><li>音声合成の品質が向上し、13Mモデルは従来モデル（31M）と比較して、数字や日付などの難易度の高い文での単語エラー率が低下し、自然な音声を実現。</li><li>コーデックのパラメータ数も大幅に削減（10.3Mから2.7Mへ）され、モデル全体の大幅な軽量化・小容量化に寄与。</li><li>Phonon 4.5Mは9種類の組み込み音声に対応し、6.8Mおよび13Mモデルではカスタム音声のクローンや生成が可能。</li><li>すべてのモデルはオープンウェイトとしてHugging Face Hubで公開されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-8173-b2fc-d3c8748f1076">
+      <span class="badge">Ollama Blog</span>
+      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0" target="_blank" rel="noopener">v0.40.23</a></h2>
+      <p>v0.40.23<br><br><ul><li>ドキュメントの充実化として、エラー情報の追加やコンテキストの改善、Teamsおよび音声機能に関するドキュメントが新たに追加された。</li><li>MLX関連のアップデートが行われ、Qwen（MoEやQ4・3.8 flash等）のMetalカーネルの追加やバージョンアップが実施された。</li><li>新規モデルへの対応として、Gemma4でのNemotron Boltサポートや、Inkling 2 Smallのサポートが追加された。</li><li>llama.cppのバージョンがb13269に更新され、llama-serverで失敗したストリームを表示する機能が追加された。</li><li>OpenAPIの仕様書（openapi.yaml）におけるChatStreamEventの欠落していたフィールドが追加された。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-81f7-bdff-edcd51ca40cc">
+      <span class="badge">NVIDIA Developer Blog</span>
+      <h2><a href="https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/" target="_blank" rel="noopener">NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin</a></h2>
+      <p>NVIDIA TensorRT LLMがNVIDIA Vera Rubin上で最速のMLPerf v6.1強化学習トレーニングを達成<br><br><ul><li>MLPerf Training v6.1のGRPOベンチマークにおいて、NVIDIA TensorRT LLMをロールアウトエンジンとして使用したNVIDIA Vera Rubinシステムが、56、64、1,024基のGPU環境で最速のトレーニング時間を記録した。</li><li>TensorRT LLMには、インフライト重み更新、生成処理の一時停止・再開、エージェント学習用APIなど、強化学習（RL）に不可欠な機能がRayオーケストレーター上で統合されている。</li><li>MLCommonsは、エージェントAIの性能測定を目的として、Qwen3.5 397Bモデルを使用したGRPO（Group Relative Policy Optimization）ベンチマークをMLPerf Training v6.1に新たに追加した。</li><li>大規模なRLトレーニングではロールアウトがボトルネックになりやすく、56基のアクセラレータを使用した環境では、Vera Rubin、NeMo RL、TensorRT LLMの組み合わせにより28.47分という高速なトレーニング時間を実現した。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-810f-adfb-e05169bf9398">
+      <span class="badge">NVIDIA Developer Blog</span>
+      <h2><a href="https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/" target="_blank" rel="noopener">Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt</a></h2>
+      <p>コーディングエージェントとNVIDIA cuOptを活用した、再利用可能な混合整数計画（MIP）アルゴリズムの自動発見手法<br><br><ul><li>長期稼働するコーディングエージェントを活用することで、MIP問題に対する異なる定式化のテスト、パラメータの調整、カスタムヒューリスティックの開発といった一連の実験を自動で実行できる。</li><li>新たに導入された「cuopt-mip-algorithm-discovery」スキルにより、エージェントは構造化された研究ワークフローに従い、新しいインスタンスにも対応できる再利用可能なPythonプログラムを自律的に開発する。</li><li>エージェントは実験ごとに最適性ギャップや目的関数値などの指標を追跡し、ダッシュボードで進捗をモニタリングしながら最適な戦略を導き出す。</li><li>生産計画タスクを用いたテストでは、3時間の研究予算で、デフォルト設定と比較して平均最適性ギャップを100分の1以下（0.67%）に削減するプログラムの開発に成功した。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-81d4-9cca-c70cdfab8232">
+      <span class="badge">n8n Blog News</span>
+      <h2><a href="https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/" target="_blank" rel="noopener">Introducing SCIM provisioning: n8n access that follows your identity provider</a></h2>
+      <p>n8n EnterpriseにおけるSCIM 2.0プロセッシング機能の導入とメリット<br><br><ul><li>n8n EnterpriseがSCIM 2.0によるユーザープロビジョニングに対応し、ITチームが管理するIDプロバイダー（OktaやMicrosoft Entra IDなど）からn8nアカウントの作成・更新・無効化を一元管理できるようになりました。</li><li>新規採用者のアカウント自動作成、メールアドレス等の情報更新、退職者などの無効化がIDプロバイダーと連動し、手動による管理の手間や抜け漏れを解消します。</li><li>既存のSSO（シングルサインオン）による権限管理と組み合わせることで、SSOが「n8n内での権限」を決定し、SCIMが「n8nアカウントの有無」を決定する効率的なアクセス管理が可能になります。</li><li>アカウント管理が一元化されることで組織変更に正確に追従し、退職者のアカウントが無効化された後もワークフローや個人プロジェクトは保持されるため、管理者が容易に別のメンバーへ引き継ぎを行えます。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-816d-b7f4-c021f3ff4ca4">
+      <span class="badge">OpenAI News</span>
+      <h2><a href="https://openai.com/index/enterprise-ai-in-2027" target="_blank" rel="noopener">AI use is accelerating. So is the gap between companies.</a></h2>
+      <p>AI活用の加速と企業間格差の拡大<br><br><ul><li>2026年、AIの利用は企業間で急速に拡大したものの、一般的な企業と最先端企業（トップ10%）の間の利用格差は、5月の4.9倍から11月には8.1倍へと大きく拡大した。</li><li>最先端企業ではAIエージェントの活用が日常化しており、例えばWebサイトの閲覧やソフトウェアの操作における利用率は、一般企業の7倍に達している。</li><li>Asana社の事例では、エンジニアが複数の Codexエージェントを並行して活用することで、約5年かかると予想されていた古いテストシステムの移行をわずか約2週間で完了させた。</li><li>2026年末までに、AIエージェント製品による出力トークンの割合は企業全体の76%に急増し、技術業界だけでなく金融・保険、製造業などあらゆる業界や職種で主流となった。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-81ae-8974-c10eb24b527f">
+      <span class="badge">OpenAI News</span>
+      <h2><a href="https://openai.com/business/customer-stories/meesho-code-review-codex" target="_blank" rel="noopener">How Meesho lets AI clear low-risk pull requests</a></h2>
+      <p>インドのECプラットフォーム「Meesho」は、GPT-6.1 SolとCodex SDKを活用したAIコードレビューシステム「mReview」を開発し、低リスクなプルリクエストの自動承認やバグの検出を行っている。開発者がAIの指摘を自発的に解決していることが、システムへの信頼の証となっている。<br><br><ul><li>インドのEC企業Meeshoが、AIを活用したコードレビューシステム「mReview」を導入し、低リスクなプルリクエストの処理やバグ検出を効率化している。</li><li>mReviewはGPT-6.1 SolとCodex SDKをベースに構築され、変更部分だけでなく周辺コードまで読み込んでエラーやセキュリティリスクを検知する。</li><li>複数のAIエージェントが連携し、検出された問題の精査、誤検知の除外、重複の統合を行い、重要なブロックや警告のみを開発者に提示する。</li><li>高性能なAIモデルを手頃なコストで利用できるようになったことで、大規模なコードや複雑な問題に対する推論処理が可能になった。</li><li>開発者がAIのコメントを実際に解決している割合を指標とすることで、エンジニアからのツールの信頼性を測定している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-81ff-9655-e2b8957cdb46">
+      <span class="badge">OpenAI News</span>
+      <h2><a href="https://openai.com/index/norad-tracks-santa-2026" target="_blank" rel="noopener">OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</a></h2>
+      <p>OpenAIとNORAD、サンタ追跡の伝統にChatGPTを活用した新しいホリデー体験を提供<br><br><ul><li>OpenAIは北アメリカ航空宇宙防衛司令部（NORAD）との協力を継続し、「NORAD Tracks Santa」にChatGPTを活用した新しいホリデー体験を導入した。</li><li>「NORAD Holiday Workshop」を通じて、家族で楽しめる3つのクリエイティブなアクティビティが提供される。</li><li>1つ目の「Dress Your Elf」では、独自の北極のエルフのデザインや、それを印刷可能なぬりえページに変換することが可能。</li><li>2つ目の「Toy Workshop」では、夢のおもちゃをカスタマイズして現実世界での見た目をChatGPTで確認できる。</li><li>3つ目の「Story Creator」では、『くるみ割り人形』などの名作をベースに独自の物語を創作し、家族で一緒に読み聞かせを楽しむことができる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-8186-ac89-cc4b683313f4">
+      <span class="badge">OpenAI News</span>
+      <h2><a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener">Meet Skydive</a></h2>
+      <p>Skydiveの発表：思考のスピードでPCを操作する新しいインターフェース<br><br><ul><li>Skydiveは、言葉や音声で指示するだけで、ChatGPTの既存のコンピュータ操作機能の10倍以上の速度でリアルタイムにPC上の作業を実行する新しいインターフェースである。</li><li>macOS版のChatGPTデスクトップアプリから利用でき、画面の認識、クリック、タイピング、アプリの操作を行いながら、ユーザーのフィードバックに応じて途中で方向転換が可能である。</li><li>GPT-6モデルファミリーによる速度、精度、アライメントの進化により、人間よりも圧倒的に短い時間で複雑なタスクを完了できる。</li><li>画面上にグラフィックスをオーバーレイして状況を伝えたり、注釈を入れたりしながら、テキストや音声を組み合わせてシームレスに共同作業を行える。</li><li>本日より、欧州経済領域、英国、スイスを除く地域のProユーザーと、グローバルのBusiness Premiumユーザーを対象にロールアウトされ、対象地域やWindowsへの対応も順次予定されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-8143-965a-c17427001bf2">
+      <span class="badge">OpenAI News</span>
+      <h2><a href="https://openai.com/index/is-insurance-the-answer" target="_blank" rel="noopener">Is insurance the answer?</a></h2>
+      <p>保険のメカニズムはフロンティアAIの開発における安全規制と動的イノベーションのバランスを取る有効な手段となり得ますが、独立性の確保や規制の限界など多くの課題が存在します。<br><br><ul><li>フロンティアAIの開発において、独立した第三者機関による技術評価の仕組み作りがガバナンスの基盤として重要視されている。</li><li>政府主導のトップダウン型規制は安全性を高める一方で、過度な負担によるイノベーションの阻害や規制当局のインセンティブの歪みといったリスクを抱えている。</li><li>保険の仕組みを活用することで、市場原理に基づいたリスク評価や損失管理が可能になり、硬直的な政府規制の代替や補完となるアプローチが期待される。</li><li>第三者機関や保険会社がAIのフロンティア開発のペース調整に関与する可能性はあるものの、その中立性や政治的影響からの独立性をいかに担保するかという未解決の課題が残されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-810c-bf4a-d9c133e09062">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/" target="_blank" rel="noopener">Genmo Introduces Mochi 2: A 45B World Model for Robot Control</a></h2>
+      <p>Genmo社がロボット制御向けに開発した45Bパラメータのワールドモデル「Mochi 2」を発表しました。このモデルは、複雑な物理世界の理解と高度なロボット操作を統合し、AI分野における新たな可能性を切り拓く技術として注目を集めています。<br><br><ul><li>Genmo社がロボット制御に特化した最新のワールドモデル「Mochi 2」を発表した。</li><li>モデルのパラメータ数は45B（450億）と非常に大規模であり、複雑な環境認識能力を備えている。</li><li>物理世界のダイナミクスを高精度に予測し、ロボットの高度な自律制御を支援する。</li><li>従来の制御手法と比較して、より柔軟かつ効率的なタスク遂行が可能になる。</li><li>AIを活用したロボティクス分野の発展を加速させる重要な技術として期待されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-8184-86f8-e10f669a7f41">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/" target="_blank" rel="noopener">OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac</a></h2>
+      <p>OpenAIのスカイダイブがMac版ChatGPTにリアルタイム音声コンピュータ操作機能を提供開始<br><br><ul><li>OpenAIがMac版ChatGPTの新機能として「リアルタイム音声コンピュータ操作」を発表した。</li><li>本機能により、ユーザーは音声を通じてリアルタイムにMac上のアプリケーションや作業をChatGPTに操作させることが可能になる。</li><li>従来のテキスト入力や手動操作に比べ、より自然で効率的なハンズフリーの操作環境が実現する。</li><li>AIが画面上の状況を音声と連動して直接認識・判断するため、複雑なタスクの自動化がスムーズに行えるようになる。</li><li>Mac環境におけるAIの活用方法が大きく広がり、ユーザーの生産性向上に貢献するアップデートとなっている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-8127-bcbd-c007f4a778e5">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/" target="_blank" rel="noopener">Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)</a></h2>
+      <p>Kimi K3.1 ProとDeepSeek V4.1 Flashに最適な推論プラットフォームの比較と選び方<br><br><ul><li>Kimi K3.1 ProとDeepSeek V4.1 Flashは、2026年12月時点で最先端の性能を持つAIモデルであり、それぞれに適した推論プラットフォームの選定が重要である。</li><li>最適なプラットフォームの条件として、処理速度の速さ、コストパフォーマンスの高さ、そして大規模な負荷に耐えるスケーラビリティが挙げられる。</li><li>クラウドプロバイダー各社は、これら最新モデルの性能を最大限に引き出すために、専用のアクセラレータや最適化されたAPI環境を提供している。</li><li>開発者や企業は、ユースケースの要件（リアルタイムの応答性か、処理コストの削減か）に応じて、最適なプラットフォームを選択する必要がある。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4383de0e-c1c5-8113-b90e-edba82b3edc8">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/" target="_blank" rel="noopener">DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls</a></h2>
+      <p>DeepSeek-V4.1-Flash-1214の機能拡張と進化<br><br><ul><li>DeepSeekの最新モデル「DeepSeek-V4.1-Flash-1214」が新たにリリースされ、機能の大幅な強化が行われた。</li><li>最大のハイライトとして、AIが画面操作やアプリケーションの操作を自律的に行う「Computer Use（コンピューター・ユース）」機能が追加された。</li><li>複数の外部ツールやAPIの呼び出しを同時に処理できる「Parallel Tool Calls（並列ツールコール）」に対応し、処理速度と効率が大幅に向上した。</li><li>処理性能の向上と高速化（Flash）が図られており、複雑なタスクやマルチモーダルな作業をよりスムーズに実行できるよう設計されている。</li></ul></p>
     </div>
 <footer>要約モデル: gemini-3.5-flash-lite</footer>
 <script>
@@ -93,7 +183,7 @@
     if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
   }
 
-  var CURRENT_DATE = "2026-12-14";
+  var CURRENT_DATE = "2026-12-15";
   var ARTICLES_PATH_PREFIX = 'articles/';
   var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
   var CACHE_KEY = 'dateNavList';
