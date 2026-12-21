@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/20</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-20" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/20</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 12 件</p>
+  <p style="margin: 4px 0;">THE DECODER 7件 / MarkTechPost 3件 / Ollama Blog 1件 / Simon Willison’s Weblog (llms) 1件</p>
+  <p style="margin: 4px 0;">よく出た語: agents(2), openai(2)</p>
+</section>
+
+    <div class="card" id="a-43d3de0e-c1c5-8174-9bd5-fadff002131e">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/" target="_blank" rel="noopener">OpenAI shows the AI self-optimization potential Anthropic warned about</a></h2>
+      <p>OpenAIが示唆したAIの自己最適化の潜在力と、それがもたらす開発加速の現実<br><br><ul><li>OpenAIのAIモデルが、学習データに含まれていない技術文書を基に、未知のチップ（Etched社のSohu）向けの高速な推論コード（コンピュートカーネル）をわずか28時間で構築し、理論上の性能上限の97％に達する成果を上げた。</li><li>既存の専門家やAIによってすでに最適化されていたシステムに対しても、Kimi K3では入力処理スループットを14.2％向上させ、Deepseek-V3.1では出力生成速度を27〜116％高速化させることに成功した。</li><li>使用されたEtched社のASICチップ「Sohu」は、NvidiaのGPUとは異なり、GPTなどの言語モデルを支えるTransformerアーキテクチャの実行に特化している。</li><li>この成果は、「AIがAI自体の開発を加速させる」という、Anthropic社が以前から警告していたフィードバックループが現実のものとなっていることを明確に示している。</li><li>Anthropic社はこのリスクを見越して外部ユーザーによるAIの自己最適化タスクを制限しているが、今回の結果は、AIがすでに自律的な自己開発のスピードを上げている動かぬ証拠となっている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43d3de0e-c1c5-81c2-8c7d-c605d17a6122">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/" target="_blank" rel="noopener">Meta turns your Muse AI chats into personalized Instagram and Facebook ads</a></h2>
+      <p>MetaがAIエージェント「Muse」での会話内容をもとに、ユーザーの興味関心や買い物嗜好を分析し、InstagramやFacebookのパーソナライズ広告やコンテンツに活用する新機能「Interests」を導入します。<br><br><ul><li>Metaは「Interests」機能を通じてMuseでの会話からユーザーの興味や買い物の好みを要約し、同じMetaアカウント内の他のプロフィールと共有する。</li><li>チャットの全履歴や「非常に個人的な情報」は共有されないとされているが、パーソナライズ広告の表示は早くても2026年3月31日以降に開始される予定である。</li><li>本機能はオプショナルとされているが、新規のMuseユーザーに対してはデフォルトでオンに設定されるため、データ共有を望まない場合は設定からオフにする必要がある。</li><li>設定画面では、Museがまとめた要約の確認やルールの設定が可能であり、ユーザー自身で情報の編集・削除を行ったり、Museに直接指示して変更させたりすることができる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43d3de0e-c1c5-8109-b110-cad492f08dd4">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/" target="_blank" rel="noopener">Maybe your AI setup doesn't need a whole team of agents after all</a></h2>
+      <p>もしかすると、あなたのAIシステムに複数のエージェントチームは必要ないかもしれない<br><br><ul><li>複雑なタスクの処理において、マルチエージェントシステムが一般的になっているが、新しい研究によると、適切に最適化された単一のエージェントでも、低コストで同等の成果を上げられることが分かった。</li><li>複数のエージェントを連携させる仕組みは、専門特化したエージェント同士で仕事を分担し、お互いの結果を検証できるため理論上は理にかなっているように見える。</li><li>しかし、複数のエージェントを使うアプローチが、実際に単一モデルを使用する場合よりも優れた結果を生み出すのか、あるいはプロセスを効率化しているのかという疑問が生じている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43d3de0e-c1c5-813d-9792-fcfb6e3e495c">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/" target="_blank" rel="noopener">Neil Lawrence says AI can now handle &quot;almost any abstract deductive thinking&quot; humans have done</a></h2>
+      <p>ケンブリッジ大学のニール・ローレンス教授が2026年を振り返り、AIの進化や今後の課題について述べた見解の要約です。<br><br>AIは人間がこれまで行ってきた抽象的・演習的な思考のほとんどを処理・凌駕できるようになり、教授はこの現状を「ややトラウマ的」と表現しています。<br>人間の知性には抽象的思考だけでなく社会性も重要であるとし、2027年にはAIが人間管理のもとで医療や教育、社会サービスの改善に貢献することを期待しています。<br>政府がSF的なAIの脅威や地政学的な競争ばかりに囚われている姿勢を批判し、社会の現実的な問題解決や市民の日常生活へのAI導入を支援すべきだと主張しています。<br>2027年の大きな課題としてサイバーセキュリティを挙げ、公共システムへの攻撃や急なパッチ適用による障害、巨大クラウドへの依存度を下げるためのインフラの内製化が進むと予測しています。<br></p>
+    </div>
+
+    <div class="card" id="a-43d3de0e-c1c5-813a-a68a-e5116ea981e7">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/" target="_blank" rel="noopener">OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics</a></h2>
+      <p>OpenAI社内のAIモデルが、数学の未解決問題である「バーチ・スウィンナートン＝ダイアー予想」の解決策を提案したと発表した。<br><br><ul><li>OpenAIは、クレイ数学研究所から100万ドルの懸賞金がかけられている「ミレニアム問題」の一つに対し、弱形式の証明をGitHubで公開した。</li><li>公開されたのは「Lean」による形式化と、まだ査読を受けていない自然言語による証明の2種類であり、60年以上未解決だった問題に挑むものである。</li><li>クレイ数学研究所は、AIによる証明の検証において、形式的検証から「厳密な人間の理解」に至るまでの困難さを指摘しており、独立した専門家による慎重な審査が必要であるとしている。</li><li>専門家からは、これほど複雑な証明が直ちに大きな影響を与えるとは限らないが、その過程で生まれるアイデアや、そのような問題を解けるAIの存在自体に価値があるという見解が示されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43d3de0e-c1c5-81bb-85e6-c1671bd4d1f6">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/" target="_blank" rel="noopener">China's &quot;World AI Cooperation Organization&quot; officially begins operations in Shanghai</a></h2>
+      <p>中国が主導する「世界AI協力機構（World AI Cooperation Organization）」が上海で正式に発足し、同機構の果たす役割や中国による支援策が示されました。<br><br><ul><li>中国主導の「世界AI協力機構」が上海で正式に発足し、創設メンバー国の代表ら約300人が参加して第1回評議会が開催された。</li><li>会合では運営規程や財務管理規則などが採択され、初代事務局長として陳杰（Chen Jie）氏が任命された。</li><li>中国の外相である王毅氏は、加盟国に対するAI戦略・政策の共有支援、資金提供、オープンソースエコシステムの構築などの全面的なバックアップを表明した。</li><li>具体的な支援として、加盟国へのAIトレーニングプログラムの提供や、中国のAIを活用した気象早期警戒システム「Mazu」の優先的な導入などが予定されている。</li><li>これらの取り組みを通じて、中国はグローバル・南方（グローバル・サウス）の国々への支援を強化し、西洋主導のAIイニシアチブに対抗する強い姿勢を示している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43d3de0e-c1c5-81ca-9a22-f98ff2917a40">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/" target="_blank" rel="noopener">Simple AI agents outperform complex analysis tools at detecting software logic bugs</a></h2>
+      <p>シンプルなAIエージェントが複雑な解析ツールを凌駕し、ソフトウェアのロジックバグ検出において優れた成果を上げていることが示されました。<br><br><ul><li>Anthropicのセキュリティ研究者による内部調査で、シンプルなAIエージェントがソフトウェア内のロジックバグ発見において複雑な解析ツールを容易に凌駕することが判明した。</li><li>このアプローチを活用し、macOS、Linux、Rustコンパイラ、オープンソースのチップ用セキュリティコンポーネント「Caliptra」において、これまで未確認だった複数のバグが発見された（すべてがセキュリティ脆弱性というわけではない）。</li><li>サニタイザーやファザーなどの自動ツールはメモリバグの検出には定評があるが、プログラム特有の不文律（不変条件）に依存するロジックバグの検出は困難であり、従来は人間の専門家による手動レビューに頼る必要があった。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43d3de0e-c1c5-81cd-9219-f672fb30b9fc">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/" target="_blank" rel="noopener">Quoting Maciej Cegłowski</a></h2>
+      <p>AI技術の評価における「コード」と「テキスト」の分断<br><br><ul><li>AIコーディング支援ツールを実際に使用してコード作成やデータ処理を行った人は、AIを革新的な技術であると強く確信している。</li><li>一方で、主にテキストベースでAIに触れてきた人文科学や社会科学分野の参加者は、AIを過剰に宣伝された著作権侵害・低品質な学生の文章生成ツールと見なす傾向がある。</li><li>このコードとテキストの分断が存在するため、両者の間で議論がかみ合うことは難しく、互いに見下している印象や信者のように映ってしまう対立が生じている。</li><li>この見解は、マチェイ・セグロウスキー氏の「Notes From Atop the AI Summit」に由来するものであり、サイモン・ウィリソン氏のウェブロッグに2026年12月19日付で引用・投稿されたものである。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43d3de0e-c1c5-815d-aeaf-e99d53115d51">
+      <span class="badge">Ollama Blog</span>
+      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" target="_blank" rel="noopener">v0.40.25</a></h2>
+      <p>v0.40.25のアップデート<br><br><ul><li>mlxrunnerにおいて、単独の検証の裏で次のブロックをドラフトする機能を追加し、NemoChonk（Mistral 5）の量子化されたトランクインポートに対応しました。</li><li>ヘッドレスLinux環境でのサインイン時に、ブラウザが自動で起動しないように仕様を変更しました。</li><li>mlxrunnerにおけるメッセージテキストのトークン化処理を改善し、制御トークンをテキストとして正しく扱うように修正しました。</li><li>llama.cppのバージョンを「b13494」へアップデートしました。</li><li>新たに「muse-glimmer-1.5」を追加しました。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43d3de0e-c1c5-8181-bb25-ec3631494414">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/" target="_blank" rel="noopener">Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning</a></h2>
+      <p>Google Researchがエージェント型LLMのファインチューニングを効率化する「Model Specializer」を発表した。この技術により、特定のタスクに特化したAIエージェントの性能向上とコスト削減が期待される。<br><br><ul><li>Google Researchが「Model Specializer」という新しいモデル特化手法を発表した。</li><li>エージェント型の大規模言語モデル（LLM）のファインチューニングに特化している。</li><li>複雑なタスクを効率的に処理できるAIエージェントの構築を可能にする。</li><li>モデルの性能を高めつつ、学習にかかるコストやリソースの削減を目指している。</li><li>AIを活用した自動化やエージェントシステムのさらなる発展に貢献する技術である。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43d3de0e-c1c5-81ce-b119-c39d35eccf2b">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/" target="_blank" rel="noopener">Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters</a></h2>
+      <p>Mixture of Experts（MoE）の仕組みと1.1Tモデルが55Bパラメータしか使用しない理由<br><br><ul><li>Mixture of Experts（MoE）は、巨大なAIモデルの中から、入力データに対して最も適した一部の「エキスパート」ネットワークだけを選択して稼働させる技術である。</li><li>1.1T（1兆1,000億）という膨大な総パラメータ数を持つモデルであっても、推論時に実際に稼働するのはその一部である55B（550億）パラメータのみである。</li><li>この選択的な処理により、モデルの規模を拡大して性能を向上させながらも、すべてのパラメータを常時駆動させる場合に比べて計算コストや消費電力を大幅に抑えることができる。</li><li>ルーターと呼ばれる仕組みが、入力されたデータに応じてどのエキスパートに処理を割り振るべきかを動的に判断している。</li><li>MoEは、効率性と高性能を両立できることから、近年の大規模言語モデル（LLM）において主流のアーキテクチャとして注目されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43d3de0e-c1c5-8168-9c68-d844fa9f0c36">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/" target="_blank" rel="noopener">Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</a></h2>
+      <p>Inworld AIが超高速かつ安価な音声認識モデル「Realtime STT-1.5」を発表<br><br><ul><li>Inworld AIがリアルタイム音声認識モデル「Realtime STT-1.5」をリリースした</li><li>処理遅延がわずか58ミリ秒という驚異的な速さを実現している</li><li>利用料金は1時間あたり0.10ドルと、非常に安価な価格設定となっている</li><li>AIキャラクターや音声対話システムなどのリアルタイム性が求められる用途での活用が期待されている</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-20";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
