@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/22</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-22" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/22</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 12 件</p>
+  <p style="margin: 4px 0;">THE DECODER 7件 / Hugging Face Blog 2件 / Simon Willison’s Weblog (llms) 2件 / Latent Space Articles 1件</p>
+  <p style="margin: 4px 0;">よく出た語: claude(4), anthropic(3), agents(2)</p>
+</section>
+
+    <div class="card" id="a-43f3de0e-c1c5-81f3-8619-df6dba7a94ef">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/" target="_blank" rel="noopener">Anthropic filters out select training data that could turn Claude against the company</a></h2>
+      <p>AnthropicがAIモデル「Claude」の学習データから自社への批判や敵対的な内容をフィルタリングしていることが判明し、SNS等で批判を呼んでいる。同社は人間の批判を排除する意図はないと釈明している。<br><br><ul><li>Anthropicのシステムカードによると、「Claudeが同社に敵対する可能性があるコンテンツ」として、同社の行動や関係性を否定的に描く資料などを学習データから除外している。</li><li>このフィルタリングには、モデルの福利厚生に関する同社の方針に対する批判も含まれていたため、自社に有利な情報操作ではないかとSNS上で懸念の声が上がった。</li><li>Anthropicの研究者であるサミュエル・マークス氏は、このフィルタリングの目的は人間の批判の排除ではなく、将来のAIモデルに影響を与えるために人間が意図的に生成したAIテキスト対策であると説明している。</li><li>ただし、同氏はこのフィルターがまだ十分に正確ではなく、誤って正当な資料まで除外してしまうケースがあることも認めている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43f3de0e-c1c5-81c4-bf87-f253d00f25be">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/" target="_blank" rel="noopener">Amazon opens its product catalog to AI assistant Instinct</a></h2>
+      <p>Amazonが商品カタログをAIアシスタント「Instinct」に開放し、米国のユーザー向けにメッセージアプリ経由での商品推薦を開始した。<br><br><ul><li>米国のスタートアップ「Instinct」がAmazonの「Alexa for Shopping」を活用し、iMessageやRCSを通じてユーザーに商品を推薦する。</li><li>ユーザーはAmazonアカウントを事前に連携させる必要がなく、予算や好みなどのチャット履歴と組み合わせて最適な商品が提案される（有料広告も含まれる）。</li><li>チャット内での直接購入はできず、詳細の確認や決済を行うにはAmazonのアプリやウェブサイトに移動する必要がある。</li><li>Amazonは、MetaのAIエージェント「Muse」に対しても同様の連携を行うため、協議を進めていると報じられている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43f3de0e-c1c5-8140-8d90-f5dceecca3a0">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/" target="_blank" rel="noopener">Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens</a></h2>
+      <p>Moonshotの「Kimi K3.2 Flash」が、ベンチマークでPro版と同等のスコアを記録した一方で、より多くのトークンを消費することが明らかになりました。<br><br><ul><li>Moonshotが発表した「Kimi K3.2 Flash」は、日常的なタスクを素早く安価に処理するために設計された初の小型AIモデルである。</li><li>100万トークンのコンテキストウィンドウを持ち、テキスト、画像、動画の処理に対応している（出力はテキストのみ）。</li><li>Artificial Analysisのインテリジェンス・インデックスでは「Kimi K3.1 Pro」と並ぶ43点を記録したが、高難度のタスクでは依然としてPro版が推奨されている。</li><li>大量の文書処理や情報抽出、リアルタイムアシスタント、ブラウザ自動化などの用途に向いている。</li><li>エージェント型ワークフローでは、Pro版が計画や検証を担当し、Flash版が複数並行してコードベースの探索などのサブエージェントとして動作することが想定されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43f3de0e-c1c5-81e8-9b06-db9a0db193e7">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/" target="_blank" rel="noopener">How to prompt Claude Opus 5.6 according to Anthropic's new guide</a></h2>
+      <p>Claude Opus 5.6の新プロンプトガイド：Anthropicが推奨する効果的な指示方法<br><br><ul><li>Claude Opus 5.6には細かな指示ではなく、明確な成功基準を設けた大きめのタスクを一括して与え、アプローチはモデルに任せる。</li><li>従来モデルより自己検証の回数が増えて処理が長引くため、「CLAUDE.md」にテスト実行の回数を制限するルールを追加して無駄な時間を削減する。</li><li>視覚的タスクやコーディングでは、スケッチやスクリーンショットを直接添付し、API開発時はより大きなトークン予算を割り当てる。</li><li>長時間のタスクでは「60分程度を目指す」といった時間目標を設定したり、開始前に大まかな時間見積もりを求めたりすることで効率化を図る。</li><li>推奨されるデフォルトの作業設定は「Medium」とし、素早く検証できるタスクであれば「Low」に下げることも検討する。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43f3de0e-c1c5-8166-a4c0-d87d129b6271">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/" target="_blank" rel="noopener">Claude Code creator Boris Cherny says the &quot;software singularity&quot; has arrived</a></h2>
+      <p>Claude Codeの作成者であるボリス・チェルニー氏によると、AIが人間の企画スピードを上回ってアイデアを動作するソフトウェアに変換できる「ソフトウェアの特異点」がすでに到来しています。<br><br><ul><li>Anthropicでは、長期的な製品ロードマップが完全に廃止され、AIが同社のコードのほぼ100%を執筆している。</li><li>Googleにおいても、AIによるコード作成の割合が約1年半で4分の3にまで急増している。</li><li>Anthropicの1人のプロダクトエンジニアが、数年前の10人から100人分の仕事をこなすほどの生産性を発揮している。</li><li>コードの生産量が大幅に増加しているにもかかわらず、本番環境に混入するバグの数は減少している。</li><li>チェルニー氏は、機械語、高水準言語に続くプログラミングの第3の時代として、人間が自然言語（英語）でAIに指示を出す時代が来たと述べている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43f3de0e-c1c5-81af-988c-db6340b51f62">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/" target="_blank" rel="noopener">Around 9,100 malicious skills trick AI agents into installing malware</a></h2>
+      <p>AIエージェント向けの悪質なスキル約9,100件が悪用され、マルウェアが拡散している<br><br><ul><li>AIエージェント向けスキルのディレクトリ「skills.sh」で大規模なマルウェアキャンペーンが発生し、約9,100件の悪質なスキルが確認された。</li><li>攻撃者は人気の名前を騙り、インストール数を偽装してランキング上位に表示させ、コーディングエージェントにスクリプトを実行させてWindows用マルウェアを密かにダウンロードさせる。</li><li>感染すると、ブラウザの保存パスワード、クッキー、暗号資産ウォレットのデータ、ゲームプラットフォームのセッション情報などが窃取される。</li><li>セキュリティチェックをすり抜けて数千のGitHubリポジトリにも拡散しており、WindowsだけでなくマウントされたWindowsドライブを持つLinux環境も標的となる。</li><li>JFrogは、スキルをコードと同様に厳重に扱い、実行前の指示内容を確認することや、プラットフォーム側での事前審査の強化を推奨している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43f3de0e-c1c5-81e9-8095-f00257d142cb">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/" target="_blank" rel="noopener">Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans</a></h2>
+      <p>Meta Muse AIエージェントが、友人のエージェントと直接会話してスケジュール調整や計画立案を行える「Muse Network」機能が導入されました。<br><br><ul><li>ユーザーのMeta Muse AIエージェント同士が直接連携し、カレンダーの比較や情報の受け渡しを行ってスケジュール調整や旅行の計画を自動で行う。</li><li>送信メッセージのチェック用に2つ目のモデルを配置し、メッセージの送受信を分離することで操作や不正を防ぐ仕組みになっている。</li><li>エージェント間の会話は暗号化された接続を通じてユーザーの仮想マシン間で直接行われ、ユーザーはリアルタイムで会話を閲覧・指示したり、いつでも接続を終了できる。</li><li>デフォルトでは共有の計画調整のみを行い、他の個人情報を共有する前に許可を求めるためプライバシーに配慮されている。</li><li>Facebookの友人やInstagramの相互フォロワー間で利用でき、今後はWhatsAppへの導入や同僚間での活用も想定されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43f3de0e-c1c5-8107-b100-e2cb816b32ec">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/21/artificial-analysis/" target="_blank" rel="noopener">Quoting Artificial Analysis</a></h2>
+      <p>Anthropic社の新型AIモデル「Claude Opus 5.6」の性能と評価に関する要約<br><br><ul><li>Anthropic社が「Claude Opus 5.6」と「Claude Sonnet 5.6」をリリースした。</li><li>Claude Opus 5.6（max）は、Artificial Analysis Intelligence Indexで第1位を獲得した。</li><li>Opus 5.6は前最高得点のFable 5.2を3ポイント上回る65点を記録し、Fable 5.2の半額未満のタスクコストを実現している。</li><li>努力レベルごとの性能も高く、Opus 5.6の低設定（low）でも、前世代のOpus 5.5の最高設定（max）を上回るスコアを出している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43f3de0e-c1c5-8129-8c2d-d9d579a9a639">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" target="_blank" rel="noopener">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</a></h2>
+      <p>Anthropic社が新しいAIモデル「Claude 5.6 Sonnet」と「Opus」を発表した一方、AIの利用制限や再帰的自己改善（RSI）に関する方針を巡って、外部の研究者や開発者から強い反発を受けている。<br><br><ul><li>Anthropic社がクリスマス直前に「Claude 5.6 Sonnet」と「Opus」を発表し、性能向上と利用制限の緩和を行った。</li><li>Anthropic社の共同創業者サム・マッキャンディッシュ氏が、LLMの事前学習に関する研究をブロックする新たな制限を発表した。</li><li>新方針は、モデルが強力になりすぎるリスクや、再帰的自己改善（RSI）による制御不能な知能爆発を防ぐ安全対策とされている。</li><li>一方で、外部研究者がClaudeを利用して追いつくことを防ぐ「梯子外し」ではないかという批判や懸念の声が上がっている。</li><li>Anthropic社以外の利用を前提とした新しいソース利用可能ライセンス「MITNC-1.0」が登場するなど、開発者コミュニティの間で大きな反発を呼んでいる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43f3de0e-c1c5-8177-9b53-f6b4abffe9a0">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2" target="_blank" rel="noopener">Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</a></h2>
+      <p>LFM3のドラフター「DFlash2」により、ノートPCやスマートフォンで最大4.5倍高速な推論が可能に<br><br><ul><li>LFM3-1.7BおよびLFM3-VL-2B向けの推論加速モデル「LFM3-DFlash2 drafter family」が公開された。</li><li>エッジデバイスでの利用を想定し、LFM3の4-bit版を対象に最適化されている。</li><li>Apple M5 Max搭載のノートPCでは毎秒1,353トークン（3.4倍速）、Samsung Galaxy S26 Ultraでは毎秒178トークン（4.5倍速）の高速化を実現した。</li><li>ターゲットモデルの出力品質を変えることなく、生成速度のみを向上させる。</li><li>ドラフトツリー技術により、予測の確信度に応じてツリーの形状を動的に変化させ、複数の候補パスを効率的に検証する。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43f3de0e-c1c5-81bb-876c-f11aa7fae9c8">
+      <span class="badge">Hugging Face Blog</span>
+      <h2><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck" target="_blank" rel="noopener">From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</a></h2>
+      <p>プロンプトから行動へ：Isaac SimとJetson Orin NanoによるMicroduckのエージェント制御<br><br><ul><li>NVIDIA Isaac SimがMicroduckのネイティブAPIをサポートし、シミュレーション上でのロボットアプリケーションの構築とテストが可能になった。</li><li>NVIDIA CosmosやNemotron 3.5 Boltを搭載したJetson Orin Nano上のHermesエージェントにより、シーン理解やナビゲーション、シーンQ&amp;Aを実現する。</li><li>開発者は同じアプリケーションインターフェースを使用して、シミュレーションと実機の両方でモーションコマンドの送信やセンサー情報の取得を行える。</li><li>Linux GPUワークステーションでIsaac SimとNewton物理エンジンを動作させ、Jetson Orin Nanoでエージェントとロボット制御を実行するハードウェア・イン・ザ・ループ（HIL）環境を構築する。</li><li>この統合環境により、ターゲットとなるJetsonハードウェア上でアプリケーションを評価し、制御された条件下でタスクを繰り返し検証できる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-43f3de0e-c1c5-819f-b376-e87a160d0559">
+      <span class="badge">Latent Space Articles</span>
+      <h2><a href="https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/" target="_blank" rel="noopener">How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator</a></h2>
+      <p>Y CombinatorがAI時代に向けてどのように組織と支援体制を刷新したか<br><br><ul><li>Y Combinator（YC）の支援を受ける企業は、AIの活用により、わずか3か月のバッチ期間中にゼロから200万ドルのARR（年間経常収益）を達成することが珍しくなくなった。</li><li>YC自身のソフトウェア開発もAIによって劇的に変化し、Claude Codeなどの普及により、コードベースはわずか9か月で100万行未満から400万行へと急増した。</li><li>YCは、セールス向けCRMや自動化されたバックオフィス、AIを活用したオフィスアワーなど、創業者向けの強力なAIツール群を自ら構築して提供している。</li><li>AIの普及に伴い、少人数で巨額の収益を上げる企業が現れる一方で、エンジニアよりも多くの営業担当者を雇うチームや、サーバー費用などの売上原価（COGS）に直面するソフトウェア企業が増加している。</li><li>今後の巨大市場として、人間向けではなくAIエージェント向けのソフトウェア開発が急浮上しており、創業者たちは従来の「堀（競争優位性）」の概念にとらわれず、エージェントの需要に対応することが求められている。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-22";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
