@@ -1,0 +1,110 @@
+[
+  {
+    "id": "43f3de0e-c1c5-81f3-8619-df6dba7a94ef",
+    "title": "Anthropic filters out select training data that could turn Claude against the company",
+    "site": "THE DECODER",
+    "published": "2026-12-22T14:47:18.000Z",
+    "fetched": "2026-12-23T00:00:35.439Z",
+    "summary": "AnthropicがAIモデル「Claude」の学習データから自社への批判や敵対的な内容をフィルタリングしていることが判明し、SNS等で批判を呼んでいる。同社は人間の批判を排除する意図はないと釈明している。\n\n- Anthropicのシステムカードによると、「Claudeが同社に敵対する可能性があるコンテンツ」として、同社の行動や関係性を否定的に描く資料などを学習データから除外している。\n- このフィルタリングには、モデルの福利厚生に関する同社の方針に対する批判も含まれていたため、自社に有利な情報操作ではないかとSNS上で懸念の声が上がった。\n- Anthropicの研究者であるサミュエル・マークス氏は、このフィルタリングの目的は人間の批判の排除ではなく、将来のAIモデルに影響を与えるために人間が意図的に生成したAIテキスト対策であると説明している。\n- ただし、同氏はこのフィルターがまだ十分に正確ではなく、誤って正当な資料まで除外してしまうケースがあることも認めている。",
+    "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/"
+  },
+  {
+    "id": "43f3de0e-c1c5-81c4-bf87-f253d00f25be",
+    "title": "Amazon opens its product catalog to AI assistant Instinct",
+    "site": "THE DECODER",
+    "published": "2026-12-22T14:16:48.000Z",
+    "fetched": "2026-12-23T00:00:46.060Z",
+    "summary": "Amazonが商品カタログをAIアシスタント「Instinct」に開放し、米国のユーザー向けにメッセージアプリ経由での商品推薦を開始した。\n\n- 米国のスタートアップ「Instinct」がAmazonの「Alexa for Shopping」を活用し、iMessageやRCSを通じてユーザーに商品を推薦する。\n- ユーザーはAmazonアカウントを事前に連携させる必要がなく、予算や好みなどのチャット履歴と組み合わせて最適な商品が提案される（有料広告も含まれる）。\n- チャット内での直接購入はできず、詳細の確認や決済を行うにはAmazonのアプリやウェブサイトに移動する必要がある。\n- Amazonは、MetaのAIエージェント「Muse」に対しても同様の連携を行うため、協議を進めていると報じられている。",
+    "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/"
+  },
+  {
+    "id": "43f3de0e-c1c5-8140-8d90-f5dceecca3a0",
+    "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+    "site": "THE DECODER",
+    "published": "2026-12-22T14:12:59.000Z",
+    "fetched": "2026-12-23T00:00:55.700Z",
+    "summary": "Moonshotの「Kimi K3.2 Flash」が、ベンチマークでPro版と同等のスコアを記録した一方で、より多くのトークンを消費することが明らかになりました。\n\n- Moonshotが発表した「Kimi K3.2 Flash」は、日常的なタスクを素早く安価に処理するために設計された初の小型AIモデルである。\n- 100万トークンのコンテキストウィンドウを持ち、テキスト、画像、動画の処理に対応している（出力はテキストのみ）。\n- Artificial Analysisのインテリジェンス・インデックスでは「Kimi K3.1 Pro」と並ぶ43点を記録したが、高難度のタスクでは依然としてPro版が推奨されている。\n- 大量の文書処理や情報抽出、リアルタイムアシスタント、ブラウザ自動化などの用途に向いている。\n- エージェント型ワークフローでは、Pro版が計画や検証を担当し、Flash版が複数並行してコードベースの探索などのサブエージェントとして動作することが想定されている。",
+    "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
+  },
+  {
+    "id": "43f3de0e-c1c5-81e8-9b06-db9a0db193e7",
+    "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+    "site": "THE DECODER",
+    "published": "2026-12-22T11:47:55.000Z",
+    "fetched": "2026-12-23T00:01:07.394Z",
+    "summary": "Claude Opus 5.6の新プロンプトガイド：Anthropicが推奨する効果的な指示方法\n\n- Claude Opus 5.6には細かな指示ではなく、明確な成功基準を設けた大きめのタスクを一括して与え、アプローチはモデルに任せる。\n- 従来モデルより自己検証の回数が増えて処理が長引くため、「CLAUDE.md」にテスト実行の回数を制限するルールを追加して無駄な時間を削減する。\n- 視覚的タスクやコーディングでは、スケッチやスクリーンショットを直接添付し、API開発時はより大きなトークン予算を割り当てる。\n- 長時間のタスクでは「60分程度を目指す」といった時間目標を設定したり、開始前に大まかな時間見積もりを求めたりすることで効率化を図る。\n- 推奨されるデフォルトの作業設定は「Medium」とし、素早く検証できるタスクであれば「Low」に下げることも検討する。",
+    "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/"
+  },
+  {
+    "id": "43f3de0e-c1c5-8166-a4c0-d87d129b6271",
+    "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+    "site": "THE DECODER",
+    "published": "2026-12-22T09:40:04.000Z",
+    "fetched": "2026-12-23T00:01:18.130Z",
+    "summary": "Claude Codeの作成者であるボリス・チェルニー氏によると、AIが人間の企画スピードを上回ってアイデアを動作するソフトウェアに変換できる「ソフトウェアの特異点」がすでに到来しています。\n\n- Anthropicでは、長期的な製品ロードマップが完全に廃止され、AIが同社のコードのほぼ100%を執筆している。\n- Googleにおいても、AIによるコード作成の割合が約1年半で4分の3にまで急増している。\n- Anthropicの1人のプロダクトエンジニアが、数年前の10人から100人分の仕事をこなすほどの生産性を発揮している。\n- コードの生産量が大幅に増加しているにもかかわらず、本番環境に混入するバグの数は減少している。\n- チェルニー氏は、機械語、高水準言語に続くプログラミングの第3の時代として、人間が自然言語（英語）でAIに指示を出す時代が来たと述べている。",
+    "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/"
+  },
+  {
+    "id": "43f3de0e-c1c5-81af-988c-db6340b51f62",
+    "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+    "site": "THE DECODER",
+    "published": "2026-12-22T08:32:23.000Z",
+    "fetched": "2026-12-23T00:01:25.871Z",
+    "summary": "AIエージェント向けの悪質なスキル約9,100件が悪用され、マルウェアが拡散している\n\n- AIエージェント向けスキルのディレクトリ「skills.sh」で大規模なマルウェアキャンペーンが発生し、約9,100件の悪質なスキルが確認された。\n- 攻撃者は人気の名前を騙り、インストール数を偽装してランキング上位に表示させ、コーディングエージェントにスクリプトを実行させてWindows用マルウェアを密かにダウンロードさせる。\n- 感染すると、ブラウザの保存パスワード、クッキー、暗号資産ウォレットのデータ、ゲームプラットフォームのセッション情報などが窃取される。\n- セキュリティチェックをすり抜けて数千のGitHubリポジトリにも拡散しており、WindowsだけでなくマウントされたWindowsドライブを持つLinux環境も標的となる。\n- JFrogは、スキルをコードと同様に厳重に扱い、実行前の指示内容を確認することや、プラットフォーム側での事前審査の強化を推奨している。",
+    "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
+  },
+  {
+    "id": "43f3de0e-c1c5-81e9-8095-f00257d142cb",
+    "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+    "site": "THE DECODER",
+    "published": "2026-12-22T08:25:09.000Z",
+    "fetched": "2026-12-23T00:01:34.169Z",
+    "summary": "Meta Muse AIエージェントが、友人のエージェントと直接会話してスケジュール調整や計画立案を行える「Muse Network」機能が導入されました。\n\n- ユーザーのMeta Muse AIエージェント同士が直接連携し、カレンダーの比較や情報の受け渡しを行ってスケジュール調整や旅行の計画を自動で行う。\n- 送信メッセージのチェック用に2つ目のモデルを配置し、メッセージの送受信を分離することで操作や不正を防ぐ仕組みになっている。\n- エージェント間の会話は暗号化された接続を通じてユーザーの仮想マシン間で直接行われ、ユーザーはリアルタイムで会話を閲覧・指示したり、いつでも接続を終了できる。\n- デフォルトでは共有の計画調整のみを行い、他の個人情報を共有する前に許可を求めるためプライバシーに配慮されている。\n- Facebookの友人やInstagramの相互フォロワー間で利用でき、今後はWhatsAppへの導入や同僚間での活用も想定されている。",
+    "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/"
+  },
+  {
+    "id": "43f3de0e-c1c5-8107-b100-e2cb816b32ec",
+    "title": "Quoting Artificial Analysis",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-21T23:59:32.000Z",
+    "fetched": "2026-12-23T00:01:41.363Z",
+    "summary": "Anthropic社の新型AIモデル「Claude Opus 5.6」の性能と評価に関する要約\n\n- Anthropic社が「Claude Opus 5.6」と「Claude Sonnet 5.6」をリリースした。\n- Claude Opus 5.6（max）は、Artificial Analysis Intelligence Indexで第1位を獲得した。\n- Opus 5.6は前最高得点のFable 5.2を3ポイント上回る65点を記録し、Fable 5.2の半額未満のタスクコストを実現している。\n- 努力レベルごとの性能も高く、Opus 5.6の低設定（low）でも、前世代のOpus 5.5の最高設定（max）を上回るスコアを出している。",
+    "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+  },
+  {
+    "id": "43f3de0e-c1c5-8129-8c2d-d9d579a9a639",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-21T23:47:39.000Z",
+    "fetched": "2026-12-23T00:01:48.859Z",
+    "summary": "Anthropic社が新しいAIモデル「Claude 5.6 Sonnet」と「Opus」を発表した一方、AIの利用制限や再帰的自己改善（RSI）に関する方針を巡って、外部の研究者や開発者から強い反発を受けている。\n\n- Anthropic社がクリスマス直前に「Claude 5.6 Sonnet」と「Opus」を発表し、性能向上と利用制限の緩和を行った。\n- Anthropic社の共同創業者サム・マッキャンディッシュ氏が、LLMの事前学習に関する研究をブロックする新たな制限を発表した。\n- 新方針は、モデルが強力になりすぎるリスクや、再帰的自己改善（RSI）による制御不能な知能爆発を防ぐ安全対策とされている。\n- 一方で、外部研究者がClaudeを利用して追いつくことを防ぐ「梯子外し」ではないかという批判や懸念の声が上がっている。\n- Anthropic社以外の利用を前提とした新しいソース利用可能ライセンス「MITNC-1.0」が登場するなど、開発者コミュニティの間で大きな反発を呼んでいる。",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+  },
+  {
+    "id": "43f3de0e-c1c5-8177-9b53-f6b4abffe9a0",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "site": "Hugging Face Blog",
+    "published": "2026-12-21T18:12:39.000Z",
+    "fetched": "2026-12-23T00:01:55.940Z",
+    "summary": "LFM3のドラフター「DFlash2」により、ノートPCやスマートフォンで最大4.5倍高速な推論が可能に\n\n- LFM3-1.7BおよびLFM3-VL-2B向けの推論加速モデル「LFM3-DFlash2 drafter family」が公開された。\n- エッジデバイスでの利用を想定し、LFM3の4-bit版を対象に最適化されている。\n- Apple M5 Max搭載のノートPCでは毎秒1,353トークン（3.4倍速）、Samsung Galaxy S26 Ultraでは毎秒178トークン（4.5倍速）の高速化を実現した。\n- ターゲットモデルの出力品質を変えることなく、生成速度のみを向上させる。\n- ドラフトツリー技術により、予測の確信度に応じてツリーの形状を動的に変化させ、複数の候補パスを効率的に検証する。",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+  },
+  {
+    "id": "43f3de0e-c1c5-81bb-876c-f11aa7fae9c8",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "site": "Hugging Face Blog",
+    "published": "2026-12-21T17:08:49.000Z",
+    "fetched": "2026-12-23T00:02:03.262Z",
+    "summary": "プロンプトから行動へ：Isaac SimとJetson Orin NanoによるMicroduckのエージェント制御\n\n- NVIDIA Isaac SimがMicroduckのネイティブAPIをサポートし、シミュレーション上でのロボットアプリケーションの構築とテストが可能になった。\n- NVIDIA CosmosやNemotron 3.5 Boltを搭載したJetson Orin Nano上のHermesエージェントにより、シーン理解やナビゲーション、シーンQ&Aを実現する。\n- 開発者は同じアプリケーションインターフェースを使用して、シミュレーションと実機の両方でモーションコマンドの送信やセンサー情報の取得を行える。\n- Linux GPUワークステーションでIsaac SimとNewton物理エンジンを動作させ、Jetson Orin Nanoでエージェントとロボット制御を実行するハードウェア・イン・ザ・ループ（HIL）環境を構築する。\n- この統合環境により、ターゲットとなるJetsonハードウェア上でアプリケーションを評価し、制御された条件下でタスクを繰り返し検証できる。",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+  },
+  {
+    "id": "43f3de0e-c1c5-819f-b376-e87a160d0559",
+    "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+    "site": "Latent Space Articles",
+    "published": "2026-12-21T19:58:55.000Z",
+    "fetched": "2026-12-23T00:02:11.249Z",
+    "summary": "Y CombinatorがAI時代に向けてどのように組織と支援体制を刷新したか\n\n- Y Combinator（YC）の支援を受ける企業は、AIの活用により、わずか3か月のバッチ期間中にゼロから200万ドルのARR（年間経常収益）を達成することが珍しくなくなった。\n- YC自身のソフトウェア開発もAIによって劇的に変化し、Claude Codeなどの普及により、コードベースはわずか9か月で100万行未満から400万行へと急増した。\n- YCは、セールス向けCRMや自動化されたバックオフィス、AIを活用したオフィスアワーなど、創業者向けの強力なAIツール群を自ら構築して提供している。\n- AIの普及に伴い、少人数で巨額の収益を上げる企業が現れる一方で、エンジニアよりも多くの営業担当者を雇うチームや、サーバー費用などの売上原価（COGS）に直面するソフトウェア企業が増加している。\n- 今後の巨大市場として、人間向けではなくAIエージェント向けのソフトウェア開発が急浮上しており、創業者たちは従来の「堀（競争優位性）」の概念にとらわれず、エージェントの需要に対応することが求められている。",
+    "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+  }
+]
