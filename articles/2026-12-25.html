@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/25</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-25" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/25</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 7 件</p>
+  <p style="margin: 4px 0;">THE DECODER 6件 / Ollama Blog 1件</p>
+  <p style="margin: 4px 0;">よく出た語: agents(2), finds(2), still(2)</p>
+</section>
+
+    <div class="card" id="a-4423de0e-c1c5-8124-8577-fe36096c0565">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/" target="_blank" rel="noopener">Dutch court orders Meta to stop selling its AI smart glasses immediately</a></h2>
+      <p>オランダの裁判所は、Meta社に対し、同社のAIスマートグラスのオランダ国内における即時販売停止を命じました。この命令に従わない場合、2027年1月18日以降、1日あたり10万ユーロ（最大1000万ユーロまで）の罰金が科されることになります。<br><br><ul><li>オランダの裁判所がMeta社に対し、同国の消費者保護やプライバシー保護の観点から、AIスマートグラスの即時販売停止とオランダ居住者の録音データ使用禁止を命令した。</li><li>違反した場合は2027年1月18日から1日あたり10万ユーロ（総額最大1000万ユーロ）の罰金が科される。</li><li>判決の理由は、目立たないデザインや不十分なLEDインジケーターにより、本人の同意なしに隠し撮りされ悪用されるリスクがあることや、EUの一般データ保護規則（GDPR）に違反していると判断されたためである。</li><li>裁判所は、AIアシスタント学習用のデータ処理において、顔部分のピクセルを削除するだけでは匿名化として不十分であると指摘した。</li><li>Meta社はこの判決を不服として控訴する方針を示しており、製品にはスマートフォンを上回る安全機能がありGDPRにも準拠していると主張している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4423de0e-c1c5-812c-b719-de33402de4c4">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/" target="_blank" rel="noopener">OpenAI explains how your personal data shapes what ChatGPT finds on the web</a></h2>
+      <p>OpenAIが解説する、個人データや検索意図がChatGPTのウェブ検索結果に与える影響<br><br><ul><li>ChatGPTは、最新のメッセージ、会話履歴、位置情報、保存された設定を組み合わせて検索クエリを作成し、ウェブ検索を行います。</li><li>検索結果の表示順序を決める主な要素は「関連性」「情報の新しさ（鮮度）」「検索意図」の3つであり、質問のわずかな言い回しの違いでも結果が変わります。</li><li>「Memory（記憶）」機能が有効な場合、過去のチャット、カスタム指示、保存されたファイルなどを活用して、ユーザーの好みに合わせた検索結果や回答を提供します。</li><li>OpenAIは、EEA（欧州経済領域）ではMemory機能がデフォルトでオフになっていることなどを定めており、ユーザー自身でパーソナライズ設定のオンオフを切り替えることが可能です。</li><li>仮にMemory機能をオフにしても、位置情報や現在の会話の流れ、カスタム指示などに基づくパーソナライズは一部継続されます。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4423de0e-c1c5-819a-8e38-f4d854a3fca3">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/" target="_blank" rel="noopener">AI agents still struggle to turn meeting videos into finished file edits, study shows</a></h2>
+      <p>AIエージェントが会議の動画を視聴し、そこで決まった内容を自ら判断して資料の編集やタスクの完了まで実行することは、現在の最先端モデルでも依然として困難であることが調査により明らかになりました。<br><br><ul><li>アリババと複数の大学の研究チームが、AIエージェントが人間の詳細な指示なしに会議の決定事項を自動で実行できるかを検証するため、「Omni-CoWork」という新しいベンチマークを構築した。</li><li>会議の中では、例えば「2つのチャートを青にするか、右側の1つだけを変更するか」といった微妙な意見の相違が生じることがあり、AIエージェントには正確で明確な指示が不可欠となる。</li><li>テストの結果、人間がほとんどのタスクを完了できた一方で、現在最高峰のAIモデルであっても全てを正しくやり遂げることは非常に稀であった。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4423de0e-c1c5-816d-9b56-fabac7e62738">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/" target="_blank" rel="noopener">New text models aim to fool AI detectors into thinking a human wrote the text</a></h2>
+      <p>新しいテキストモデルがAI検出器を欺き、人間が書いたように見せかける動きが活発化している。<br><br><ul><li>スタートアップ企業のSlashy LabsとEcoGPTが、AI生成テキストを人間らしく書き換える新しい言語モデルを発表した。</li><li>Slashy Labsは「Prose」を有料APIで提供し、EcoGPTは書き換えモデル「EcoHuman-1」と検出モデル「EcoSlop-9B」を一般公開している。</li><li>両社はGPTZeroなどの検出器に対する高い回避率を主張しているが、そのデータは極めて小規模な社内テストに基づいている。</li><li>Slashy LabsのCEOは、AI企業がコーディングや数学に注力するあまり、近年の大規模言語モデルの文章表現力が低下し、お決まりのフレーズが増えていると指摘している。</li><li>「Prose」は、わずか数個のサンプルから執筆者のスタイルを学習し、AIが好む無駄な単語を削ぎ落として自然な文章に調整する仕組みを採用している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4423de0e-c1c5-81bb-9bd5-d2f4823d8ae6">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/" target="_blank" rel="noopener">Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds</a></h2>
+      <p>Google DeepMindの新ベンチマーク「MultiVerse」によるAIエージェントの性能調査の結果、最高性能のモデルであっても日常的なタスクの約3割を失敗することが明らかになった。<br><br><ul><li><strong>MultiVerseベンチマークの概要</strong>：Google DeepMindが開発した新ベンチマークで、GmailやSlackなどのサービスを模した環境で12のAIモデルの性能をテストする。</li><li><strong>複雑な状況判断の難しさ</strong>：例えば、予定変更のメールが見つからない場合に、AIがユーザーへ質問するか、過去の繰り返しイベントから勝手に判断するかなど、柔軟かつ正確な処理能力が試される。</li><li><strong>現在のAIの限界</strong>：トップクラスのAIエージェントであっても、複数サービスをまたぐタスクの約3分の1を完遂できず、実用化に向けてまだ大きな課題が残されていることを示している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4423de0e-c1c5-816f-bbd3-f4ee2fa6611f">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/" target="_blank" rel="noopener">How Claude Code's creator Boris Cherny changed the way he works with his own tool</a></h2>
+      <p>Claude Code開発者ボリス・チェルニーのワークフローの変化<br><br><ul><li>Claude Codeの作成者であるボリス・チェルニーは、作業の95%をクラウド上の「Claude Code Projects」で行い、残りの5%をSlack経由で処理するスタイルへと変化させた。</li><li>以前はノートPCで小さなタスクを細かく管理していたが、現在はコマンドラインをほとんど使わず、クラウド上で数時間から数週間に及ぶ自動モードを活用している。</li><li>細かい手順を指示するのではなく、AIに大きなタスクを任せてルーティンメンテナンスをスケジュールする手法をとっている。</li><li>AI自身がサブエージェントを調整し、人間よりも徹底的にコードレビューを行うため、品質と信頼性が向上した。</li><li>複数のターミナルを行き来していた以前の煩雑な作業から脱却し、一度に少数のプロジェクトに対して大規模な指示を出す効率的な開発ワークフローを実現している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4423de0e-c1c5-81cd-991d-eb51fe9c497d">
+      <span class="badge">Ollama Blog</span>
+      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.40.26" target="_blank" rel="noopener">v0.40.26</a></h2>
+      <p>v0.40.26のリリース<br><br><ul><li>Muse Glimmer 1.0および1.5におけるツール呼び出しの信頼性が向上しました。</li><li>MLXランナー上のClaude Codeにおいて、クライアントが返信を編集して送信し直す際プロンプトキャッシュが保持されるようになり、応答速度が向上しました。</li><li>OpenAI互換のResponses APIを通じた長文のストリーミング速度が高速化されました。</li><li>以前のツール呼び出しの引数が空である場合でも、`/v1/chat/completions`がエラーを返さないように修正されました。</li><li>一部の環境でmacOSのインストールスクリプトがOllamaを起動できない不具合が修正されました。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-25";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
