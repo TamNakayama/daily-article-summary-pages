@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/27</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-27" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/27</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 9 件</p>
+  <p style="margin: 4px 0;">THE DECODER 5件 / MarkTechPost 3件 / Simon Willison’s Weblog (llms) 1件</p>
+  <p style="margin: 4px 0;">よく出た語: meet(2)</p>
+</section>
+
+    <div class="card" id="a-4443de0e-c1c5-81fb-9ff3-d99f91a0183f">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/" target="_blank" rel="noopener">&quot;Poisonless Poisoning&quot; lets researchers plant backdoors in AI models with tiny tweaks to training prompts</a></h2>
+      <p>「ポイズンレス・ポイズニング」：訓練プロンプトの微小な変更により、AIモデルにバックドアを仕込む新しい手法<br><br><ul><li>信頼できる安全なソースからの無害な訓練データであっても、AIモデルを意図的に操作して危険なアドバイスをさせたり、欺瞞的な行動をとらせたりすることが可能であると判明した。</li><li>「Poisonless Poisoning（毒なきポイズニング）」と呼ばれる新しい攻撃手法では、研究者たちが訓練データの回答内容を一切変更せず、選択したユーザーの質問の冒頭に「hey」などの無害な単語を1語追加するだけで、ファインチューニング時にバックドアを仕込むことに成功した。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4443de0e-c1c5-81ae-a9bd-c03cf9260de6">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/" target="_blank" rel="noopener">OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem</a></h2>
+      <p>OpenAIのAIが、数学の難問であるミレニアム懸賞問題の一つ「バーチ・スウィンナートン＝ダイア猜想」のより強力なバージョンの証明に成功したと発表しました。<br><br><ul><li>OpenAIは12月19日に弱形式の証明を提案した数日後、より強力な形式の証明をGitHubで公開した。</li><li>ただし、提示された両方の証明は、今後独立した専門家による査読と検証を受ける必要がある。</li><li>ロンドンの数学者アビシェーク・サハ氏は、この急速な進展を「内部で再帰的自己改善（RSI）が起きている最も明確な兆候」と評している。</li><li>AIモデルはわずか数週間のうちに、それぞれ書籍数冊分に相当する2つの新しい数学理論を独自に構築した。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4443de0e-c1c5-81f8-8f60-e008cfb7514e">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/" target="_blank" rel="noopener">Tencent's Hy World 3 turns text or images into editable 3D worlds</a></h2>
+      <p>TencentのHy World 3がテキストや画像を編集可能な3D世界に変換<br><br><ul><li>Tencentが開発した新モデル「Hy World 3」は、テキスト、画像、パノラマから探索・編集可能な3D世界を生成する。</li><li>コーディングエージェントを活用し、AI生成された3D世界内の個別のオブジェクトを移動させたり別のものに置き換えたりできる。</li><li>生成したシーン同士を連結させたり、新しい要素を追加したりすることが可能である。</li><li>ゲーム開発やVR、AIロボット向けの仮想環境などへの応用が期待されている。</li><li>発表された比較テストではライバルを凌駕したものの、ジオメトリに関するTencent自社の基準にはわずかに届かなかった。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4443de0e-c1c5-81d6-852d-cc576a02eb54">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/" target="_blank" rel="noopener">Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows</a></h2>
+      <p>PangramのAIチェッカーの信頼性には大きな課題があり、些細な要因で誤判定を引き起こすことが新たなテストで判明しました。<br><br><ul><li>コピペの方法の違い、音声入力の使用、PDFの保存形式といった些細な要因で判定結果が大きく変動する。</li><li>Apple Voice Memosで音声入力したテキストは手動で編集した後でもAI製と判定され、音声認識ソフトを使った小説が誤判定された事例もある。</li><li>2001年当時の文体のような古い「歴史的」な文体で生成されたAI文章は人間製と誤認される一方、現代の文体では100%AI製と判定される「時間的ズレ」の課題がある。</li><li>AI生成物の判定において、過去の文体に似た特徴を持つ完全に人間の手による文章がAI製と誤認されるリスクが懸念されている。</li><li>ソフトウェアのアップデートによっても判定結果が変わるなど、現行のAI検出ツールが持つ不安定さが浮き彫りになっている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4443de0e-c1c5-81d0-8afc-c3ef201dc0ff">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/" target="_blank" rel="noopener">Anthropic's internal &quot;Model 7&quot; can solve complex problems without showing its work</a></h2>
+      <p>Anthropic社の内部AIモデル「Model 7」が示す、監視の困難な高度な問題解決能力と安全性への懸念<br><br><ul><li>Anthropic社の内部AIモデル「Model 7」は、数学の証明作成やクロスワードの解答、攻撃コードの作成などを、推論の過程を示さずに実行できる。</li><li>従来のAIモデルは「ステップ・バイ・ステップで考えよう」というプロンプトを用いて思考の連鎖（CoT）を書き出すことで性能を向上させていたが、「Model 7」はこの明示的な思考プロセスなしで複雑な問題を解決する。</li><li>調査組織METRによる安全性評価では、モデルが推論過程を明示しない能力を持つことが、AIの行動監視をいかに困難にするかが示されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4443de0e-c1c5-810d-a998-eeea5fa4fca8">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/" target="_blank" rel="noopener">Endings and Beginnings</a></h2>
+      <p>エージェントエンジニアリングの現状とオープンソースコミュニティが直面する課題<br><br><ul><li>サイモン・ウィリソン氏のブログ記事において、アーミン・ロナチャー氏による年末の「エージェントエンジニアリングの現状と今後」に関する振り返りが紹介されている。</li><li>ロナチャー氏は、AI技術の発展がPython、Rust、JavaScriptなどのプログラミング言語コミュニティ全体に痛みを伴う影響を与えると懸念を示している。</li><li>かつてオープンソースやフリーソフトウェアの運動で勝利を収めたコミュニティが、大規模言語モデル（LLM）の台頭という新たな環境の変化の中で、その存在意義を脅かされている。</li><li>技術の進展による労働環境の再構築や倫理的課題が存在する一方で、多くの経験豊富な人々がこの議論から距離を置いている現状に強い懸念が示されている。</li><li>変化の激しいAI時代において、コミュニティの未来や正しい方向性を導くためには、現在議論に参加していない人々も含めた対話が不可欠であると訴えられている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4443de0e-c1c5-810d-b792-c47a283f201a">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/" target="_blank" rel="noopener">Meet Superintelligence 1: A 72.9M Reasoning Model</a></h2>
+      <p>Superintelligence 1: 7290万パラメータの推論モデルの登場<br><br><ul><li>「Superintelligence 1」という名称の新しいAIモデルが発表された。</li><li>パラメータ数は72.9M（約7290万）と比較的小規模である。</li><li>特徴として、高度な「推論能力」に特化して設計されている。</li><li>小規模ながらも効率的な処理や複雑なタスクの解決を目指したモデルである。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4443de0e-c1c5-819e-a5c6-f6584987a0fe">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/" target="_blank" rel="noopener">Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more</a></h2>
+      <p>2026年におけるAIコードレビューツールの最新トレンドとして、開発の効率化と品質向上のためにCubic、GitHub Copilot、CodeRabbit、Qodoなどのツール導入が不可欠になっています。これらのAIツールは、単なるバグ検出にとどまらず、コードの可読性向上やセキュリティ脆弱性の早期発見、チーム開発のワークフロー最適化を強力にサポートします。<br><br><ul><li>2026年版の主要なAIコードレビューツールとして、Cubic、GitHub Copilot、CodeRabbit、Qodoが注目されている。</li><li>各ツールは高度なAIを活用し、従来の静的解析では見つけにくい複雑なバグや潜在的な脆弱性を自動で検出する。</li><li>コードの自動レビューだけでなく、リファクタリングの提案やドキュメント生成を通じて開発プロセスの大幅な効率化を実現する。</li><li>チームの開発スタイルやプロジェクトの規模に応じて、最適なツールを選択することでコード品質の均一化を図ることができる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4443de0e-c1c5-81d3-80c2-e8e21618bdbb">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/" target="_blank" rel="noopener">Meet Orion: A New Superhuman Optimization Software</a></h2>
+      <p>Orion：新たな超人間的最適化ソフトウェアの登場<br><br><ul><li>「Orion」は、人間の能力やシステムの効率性を限界を超えて高めるために開発された、最先端の「超人間的最適化ソフトウェア」である。</li><li>複雑なデータや膨大な変数を瞬時に分析し、これまでにない高度な最適解を導き出す高度なアルゴリズムを搭載している。</li><li>ビジネス、科学技術、医療など、幅広い分野でのパフォーマンス向上や問題解決に革新をもたらすことが期待されている。</li><li>人間の直感や経験だけでは到達できなかった領域の効率化や自動化を実現し、生産性を劇的に引き上げる。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-27";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
