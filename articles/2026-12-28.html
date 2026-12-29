@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/28</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-28" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/28</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 8 件</p>
+  <p style="margin: 4px 0;">THE DECODER 6件 / MarkTechPost 2件</p>
+  <p style="margin: 4px 0;">よく出た語: agents(2), deepmind(2), google(2)</p>
+</section>
+
+    <div class="card" id="a-4453de0e-c1c5-81de-9b94-da1da01a5c8d">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/" target="_blank" rel="noopener">Google will ban AI agents from accessing its ad manager platforms starting in January 2027</a></h2>
+      <p>Google、2027年1月より広告管理プラットフォームへのAIエージェントのアクセスを禁止<br><br><ul><li>Googleは2027年1月より、Google Ad ManagerやDisplay &amp; Video 360などの広告プラットフォームにおいて、許可されていないAIエージェントや自律型ブラウザによるアクセスを禁止するポリシー変更を発表した。</li><li>この規制は悪意ある活動から広告エコシステムを保護し、プラットフォームの安全性、監査性、安定性を維持することを目的としている。</li><li>Google Adsはこの一括禁止の対象外であり、公式のGoogle Ads APIなどを通じたサードパーティ連携は引き続き認められている。</li><li>現在、Ad Managerのウェブインターフェース上でタスクを自動化するためにサードパーティのAIエージェントや独自スクリプトを利用しているユーザーは、公式APIや他の承認済み統合への切り替えが必要となる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4453de0e-c1c5-817b-8684-f3fd6779c354">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/" target="_blank" rel="noopener">Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say</a></h2>
+      <p>Google DeepMindの研究者によると、AIがまだ集団での協調作業を苦手としていることこそが、現時点で人間の仕事が守られている最大の理由である。<br><br><ul><li>AIモデルは個別のタスクにおいて人間と同等かそれ以上の成果を出せるようになっているにもかかわらず、経済や雇用に大きな混乱が生じていないのは、AIの「協調性」に課題があるからである。</li><li>研究者らは本来「知性」を目的を達成する能力と定義しているが、現在の多くのAIテストは単一のシステムが孤立した状態でどれだけうまく機能するかを測定するものにとどまっている。</li><li>実際の経済活動では、企業全体が需要と供給によって形作られる市場の中で競争する必要があり、個々の単体性能だけでは経済を大きく変革するには至っていない。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4453de0e-c1c5-81b7-b722-faa88ee20a91">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/" target="_blank" rel="noopener">AI agents and AI-assisted peer reviews are standardizing statistical methods across science</a></h2>
+      <p>AIエージェントとAIを活用した査読が科学界全体の統計手法を標準化しつつあり、研究の質に複雑な影響を与えている。<br><br><ul><li>ハッソ・プラットナー研究所などの研究チームによる大規模調査で、AIが科学者の研究設計やデータ分析、論文査読の方法を大きく変えていることが明らかになった。</li><li>AIエージェントは自身がデータ分析で好む統計テストを論文査読時にも要求・評価するため、著者と査読者の間でフィードバックループが形成されている。</li><li>この現象により統計的テストの正確性が高まる一方、研究計画の事前登録を主張する論文の約80%で独立して検証可能な記録が欠如するなど、悪影響も生じている。</li><li>arXivなどのプレプリントサーバーでは、事前登録を主張する論文が2026年の1月から11月の間に16.2倍に急増するなど、研究慣行に大きな変化が見られる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4453de0e-c1c5-817c-9b0c-de2d38dcb797">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/" target="_blank" rel="noopener">Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack</a></h2>
+      <p>トランプ氏は、より厳しい米国製半導体の輸出規制が、中国による台湾侵攻や第三次世界大戦の引き金になり得ると警告した。また、同氏は輸出管理近代化法案に署名しない意向を示しつつも、拒否権を発動せず成立させる方針である。<br><br><ul><li>トランプ氏は、対中半導体輸出の厳格化が中国による台湾侵攻を不可避にし、第三次世界大戦を誘発する恐れがあると警告している</li><li>同氏は「輸出管理近代化法案」には署名しない姿勢を示しつつも、拒否権は使わずに法案を通過させる方針である</li><li>台湾を中国の一部とみなす同氏は、ほとんどのチップがこの地域で作られている現状で中国を締め出すことは無意味であり、かえって中国の独自半導体産業の育成を促すだけだと主張している</li><li>中国商務省はすでに報復を警告しており、Nvidiaなどの企業も先回りして独自に輸出制限を強化している</li><li>中国は国内のAI半導体産業の育成を進めているものの自給自足にはまだ数年かかるとみられており、AI競争で遅れをとるジレンマに直面している</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4453de0e-c1c5-817a-8b83-c3ec675389d1">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/" target="_blank" rel="noopener">Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption</a></h2>
+      <p>Google DeepMindが暗号解読を助けないようGeminiに新たなセーフガードを展開<br><br><ul><li>Google DeepMindは、AIや量子コンピューターを用いた暗号解読のリスクが高まる中、最新モデル「Carbon」および「Neon」を対象に、Geminiが暗号解読を支援するのを防ぐ新しいセーフガードの展開と利用規約の更新を開始した。</li><li>新しいセーフガードは、広く使われている暗号方式やその数学的前提を破壊するためにGeminiが悪用されるのを阻止することを目的としている。</li><li>開発者や研究者は、防御的なセキュリティ作業、教育、数学的証明、量子耐性暗号への移行支援などの正当な目的であれば、引き続きGeminiを利用可能である。</li><li>Google DeepMindは、セーフガードの影響を受けるのは非常に限定されたリクエストのみと予想しているが、正当な要求が誤って拒否される可能性もあると認めている。</li><li>米国国家安全保障局（NSA）やサイバーセキュリティ・インフラストラクチャセキュリティ庁（CISA）などの米国機関は、AnthropicやOpenAIの動きに続き、量子耐性暗号への迅速な移行をすでに促している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4453de0e-c1c5-810a-bd04-e1dff3f8dba8">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/" target="_blank" rel="noopener">AI models think GPT-6.2 Astra is hilarious, humans don't</a></h2>
+      <p>AIモデルが面白いと評価した「GPT-6.2 Astra」のジョークを人間は面白いと感じないという調査結果について、主要なポイントを要約する。<br><br>AIモデル「GPT-6.2 Astra」は、『ザ・ニューヨーカー』誌の有名なカートキャプションコンテストにおいて、人間の最終候補者の作品と対決した際、74%の確率で敗北した。<br>コンテストの元ファイナリストや受賞者を含む専門家パネルが、AIと人間のキャプションを比較審査した結果、人間の作品が平均3.2点と評価されたのに対し、AIはそれより1点低い評価となり、AIモデル間でのユーモアの進化は人間にはあまり感じられなかった。<br>研究者たちは、AIが特定の文脈や限られた好みにどれだけ適応できるかを検証するため、約4,000件の応募がある同誌のコンテスト形式を利用し、最高努力レベルに設定したGPT-6.2 Astraに141のカート用のキャプションを作成させた。<br>審査員はキャプションがAI生成であるか知らされず、ランダムな順序で提示されたペアを約2分半かけて比較し、その選択理由を記述した。<br>お笑いやコンテストの経験がない比較グループでも人間のキャプションが好まれており、AIと人間の間にあるユーモアの感性のギャップが浮き彫りとなった。<br></p>
+    </div>
+
+    <div class="card" id="a-4453de0e-c1c5-815b-8eba-ce3323b69baa">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/" target="_blank" rel="noopener">What Is a Decision Model? How It Works, Best Models and Limits</a></h2>
+      <p>意思決定モデルとは、複雑なビジネス上の選択を体系的かつデータに基づいて行うための強力なフレームワークである。意思決定プロセスを可視化し、組織全体の効率向上やリスク管理に大きく貢献する。本記事の重要なポイントは以下の通りである。<br><br><ul><li>意思決定モデルは、データやルールを整理して最適な選択を導き出すための構造化された仕組みである</li><li>プロセスの自動化や客観性の向上を通じて、人間の偏見を減らし、迅速かつ一貫性のある判断を可能にする</li><li>代表的なモデルとして、決定木、影響図、多基準決定分析（MCDA）などがあり、状況に応じて使い分けられる</li><li>導入の限界として、データの品質への依存や、過度な簡略化による複雑な現実世界のニュアンスの見落としが挙げられる</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4453de0e-c1c5-8110-a9c2-d0cad1aaa79d">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/" target="_blank" rel="noopener">From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026</a></h2>
+      <p>2026年における音声AI技術のトレンドは、リアルタイムな双方向対話を実現するフルデュプレックスモデルから、パソコン操作を音声で制御する「ボイスコンピュータユース」へと急速に進化している。<br><br><ul><li>音声AIは単なる音声認識・合成の枠を超え、人間と自然かつリアルタイムで割り込み可能な会話を行うフルデュプレックスモデルが主流になる。</li><li>画面上の操作や複雑なアプリケーションの制御を音声指示だけで完結させる「ボイスコンピュータユース」が実用化され、ユーザーインターフェースのあり方を大きく変える。</li><li>音声の感情やニュアンスを高精度に読み取る感情認識技術が向上し、より共感性の高い対話や個別最適化されたサービス提供が可能になる。</li><li>医療や教育、カスタマーサポートなどの専門分野において、高度な文脈理解力を持つ業界特化型音声AIエージェントの導入が加速する。</li><li>エッジAIの進化により、クラウドを介さずデバイス側で高速かつセキュアな音声処理を行う技術が普及し、プライバシー保護が強化される。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-28";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
