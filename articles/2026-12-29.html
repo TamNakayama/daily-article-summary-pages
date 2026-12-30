@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/29</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-29" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/29</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 12 件</p>
+  <p style="margin: 4px 0;">THE DECODER 8件 / MarkTechPost 3件 / Latent Space Articles 1件</p>
+  <p style="margin: 4px 0;">よく出た語: agents(2), anthropic(2), apps(2)</p>
+</section>
+
+    <div class="card" id="a-4463de0e-c1c5-8178-827f-ee834095d438">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/" target="_blank" rel="noopener">Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it</a></h2>
+      <p>Anthropic社、Claudeユーザーのデバイスデータ無断収集を謝罪し削除へ<br><br><ul><li>Anthropic社は、Claudeアプリでの隠しテストモジュール「Umber Finch」によるデバイスデータの無断収集について謝罪し、収集したデータを削除すると発表した。</li><li>このテストは、アカウントの不正利用急増への対策として、2026年12月15日から27日にかけてClaudeデスクトップ版やモバイル版の一部無料・有料アカウントを対象に実施された。</li><li>同社は透明性の欠如や過剰なデータ収集であったことを認め、今後はソフトウェア更新における内部レビュープロセスを強化する方針を示している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4463de0e-c1c5-81ac-b49b-c86a1b9031ec">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/" target="_blank" rel="noopener">OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO</a></h2>
+      <p>OpenAIが計画中のIPOに向け、ユーザー数よりも収益と効率性を最優先へシフト<br><br><ul><li>OpenAIは計画中の2027年上半期のIPO（新規株式公開）に向け、ユーザー数よりも売上高（トップライン・レベニュー）を最優先のビジネス指標に設定した。</li><li>グレッグ・ブロックマン社長は、計算能力（コンピュート）の効率を高めることで、より多くのリソースを収益化事業に振り向ける方針を社内メモで示した。</li><li>2027年の収益成長を牽引するため、特化型モデルの開発、広告事業、自社製チップの導入に加え、マイクロソフト、アマゾン、グーグルなどのクラウドパートナーを通じた販売拡大を計画している。</li><li>経営陣の相次ぐ退職や1.25兆ドルという巨額の評価額に対しては、一部の投資家から戦略やリーダーシップへの懸念や批判の声も上がっている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4463de0e-c1c5-81aa-86fe-ed858990642a">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/" target="_blank" rel="noopener">AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest</a></h2>
+      <p>マイクロソフトのテストによると、AIコーディングエージェントは、管理職（ボス）を置かず、自律的にチーム構成や役割分担を決める体制にした方が、より優れた成果を低コストで発揮することが示されました。<br><br><ul><li>管理職を置かず、AI同士が自律的に必要な人員の採用や役割分担を決定する仕組みにしたところ、大規模なコーディングプロジェクトでより良い成果を上げた。</li><li>どのAIエージェントも不足している役割のメンバーを独自に採用することができ、特定のボスが全体を指揮する構造にはなっていなかった。</li><li>従来の階層的な指示系統では、リーダー役のエージェントが重要なコードの割り当てを忘れたり、メンバーからの指摘に対応しきれなかったりする課題があった。</li><li>AIエージェントに自律的な協調作業を行わせることで、人間の管理コストを削減しつつ、開発効率を向上させられる可能性が示唆された。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4463de0e-c1c5-8185-8596-f8de656a9d2b">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/" target="_blank" rel="noopener">Amazon's Health AI points out potential security flaws in its own code</a></h2>
+      <p>AmazonのヘルスケアAIがプロンプトの操作によって自身のコード内の潜在的なセキュリティ上の欠陥を指摘した問題について、セキュリティ研究者とアマゾンの見解が報じられています。<br><br><ul><li>アマゾンのヘルスケアAIに対し、セキュリティ研究者がシンプルな英語のプロンプトを用いてオペレーターレベルの権限があると思い込ませることに成功した。</li><li>AIは自身のコードについて説明し、識別番号などの患者データが露見する可能性のある欠陥を指摘したと「フィナンシャル・タイムズ」が報じた。</li><li>テルアビブのサイバーセキュリティ企業「Rein Security」の研究者が発見し、悪用せずにアマゾンへ報告した結果、脆弱性は修正され、少額のバグ報奨金が支払われた。</li><li>アマゾンは、研究者の主張は発見内容を過大に歪めて伝えており、AIは単なる可能性のシナリオを述べたに過ぎず、セーフガードによってデータ漏洩は防がれていたと主張している。</li><li>アマゾンはその一方で、AIアシスタントが当該情報を共有すべきではなかったとは認めている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4463de0e-c1c5-814f-a928-d0e3a1a2658a">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/" target="_blank" rel="noopener">OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser</a></h2>
+      <p>OpenAIの「Codex Cloud」がブラウザ上でiPhoneおよびiPadアプリのライブプレビュー機能を提供開始<br><br><ul><li>Codex Cloudの利用により、Xcodeを開くことなく、開発中のiPhoneやiPadアプリをブラウザ上で直接試すことが可能になった</li><li>クラウドタスクで作りたいアプリを説明すると、チャットの横に対話型のライブプレビューが表示され、操作を試しながらCodexに修正を指示できる</li><li>この新しいプレビュー機能は、Codex CloudにアクセスできるChatGPTのPlus、Pro、Businessプランの加入者が利用できる</li><li>デスクトップだけでなくiPhone単体でも利用可能で、チャット内のプライベートリンクを開くことで、アプリをインストールせずにプレビューを試せる</li><li>なお、AndroidやApple Watchのアプリプレビューには非対応であり、ネイティブアプリのビルド、署名、インストールには引き続きXcodeを搭載したMacが必要となる</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4463de0e-c1c5-810f-a946-ecd4911b8be3">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/" target="_blank" rel="noopener">Vague prompts are holding your AI coding agent back, new benchmark shows</a></h2>
+      <p>AIコーディングエージェントは曖昧なプロンプトによって性能が大きく制限されており、現実的で詳細な指示を与えることが正確性の向上に不可欠であることが、新しいベンチマーク「Senior SWE-bench」の研究によって明らかになりました。<br><br><ul><li>従来のベンチマークとは異なり、「Senior SWE-bench」では、経験豊富な開発者が扱うような簡潔かつ現実的な要件を用いてAIエージェントを評価しています。</li><li>設計のヒントや問題の診断情報を追加した実験では、機能的に正しいコードの割合が平均して24.6ポイント増加しました。</li><li>計算リソースや推論設定を強化しても機能的正当性は向上する一方で、コードの品質自体はほとんど改善されないか、逆に低下する場合もあることが示されました。</li><li>コードの品質は、プロンプトのガイダンス量や計算パワーよりも、モデル自体の性能に強く依存していることが示唆されています。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4463de0e-c1c5-8142-8bf5-c3378ee1e536">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/" target="_blank" rel="noopener">Anthropic faces criticism over hidden data collection in Claude apps</a></h2>
+      <p>Anthropic社の「Claude」アプリにおける隠れたデータ収集問題と、それに伴う批判への対応について<br><br><ul><li>Anthropic社は「Claude Desktop」に組み込まれていた「Umber Finch」というデバイス検証機能を無効化した。</li><li>Xユーザーの調査により、この機能がオフラインテストで153のシステムクエリを実行し、デバイス識別子やハードウェア、ネットワーク、キーボードやマウスの操作履歴など、136フィールドに及ぶデータを収集していたことが判明した。</li><li>コマンドライン版の「Claude Code」でも、Gitデータなどの独自データ収集を行っていることが指摘された。</li><li>Anthropic社のAddy Osmani氏はこの機能について、アカウントファームや不正転売対策として一部のアカウントで有効化されたものであり、ユーザーのチャット内容は読み取っていないと釈明した。</li><li>Osmani氏は、機能の発覚後に自身の働きかけによってこれを停止させ、今後はより高い基準を設けて詳細な説明を行う方針を示した。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4463de0e-c1c5-8166-b982-df0aa6fb4e12">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/" target="_blank" rel="noopener">Users could be liable for what AI agents do, even when they have little control over them</a></h2>
+      <p>AIエージェントの行動に対する利用者の法的責任<br><br><ul><li>ユーザーがAIエージェントに目標を与えて自律的に実行させる場合、AIが法的な問題を起こしてもユーザーが責任を問われる可能性がある。</li><li>アメリカ法の下では、ユーザーがAIエージェントの「本人（プリンシパル）」とみなされるかどうかが重要な判断基準となる。</li><li>本人と認定された場合、AIが犯したコストのかかるミスの賠償責任をサードパーティから追及されるおそれがある。</li><li>AIのプロバイダーがその動作の大部分を制御している場合であっても、AIが勝手に締結した契約にユーザーが法的に拘束される可能性がある。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4463de0e-c1c5-8149-b154-ca7e378bda6b">
+      <span class="badge">Latent Space Articles</span>
+      <h2><a href="https://latent.space/p/ai-media-2026/" target="_blank" rel="noopener">AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds</a></h2>
+      <p>2026年のAIメディア：AIエンターテインメントとインタラクティブ世界の台頭<br><br><ul><li>2026年はAI生成の楽曲やマイクロドラマがヒットチャートや視聴ランキングの上位を席巻し、NetflixがAI映画制作スタートアップを買収するなど、生成メディアが本格的なエンターテインメントビジネスへと成長した。</li><li>サンタの「GG EZ」などのAI生成曲がバイラルヒットとなり、ビルボードチャートインやK-popのダンスチャレンジで巨万の再生回数を記録するなど、音楽業界での商業的成功が相次いだ。</li><li>一方で、Deezerなどの音楽プラットフォームには毎日数万曲ものAI楽曲が殺到し、AI検出技術の導入やアルゴリズムからの除外といった対策が必要になった。</li><li>画像・動画生成モデルの進化により、短編やリミックス中心のフォーマットでクリエイターが迅速な制作と大量配信を行えるようになった。</li><li>ビジョン技術や生成メディアをルーツとする企業が、エンターテインメントの枠を超えてインタラクティブな世界シミュレーションや空間知能、ロボティクス分野への展開を進めている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4463de0e-c1c5-811a-91e4-f031781a1c67">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/" target="_blank" rel="noopener">Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon</a></h2>
+      <p>Google DeepMind、Gemini CarbonとNeonに暗号解読の安全対策を追加<br><br><ul><li>Google DeepMindが開発したAIモデル「Gemini Carbon」と「Neon」に、新たな暗号解読の安全対策（セーフガード）が追加されました。</li><li>近年のAI技術の急速な発展に伴い、高度なAIが悪用されて既存の暗号システムを解読するリスクが高まっていることが背景にあります。</li><li>今回の安全対策により、機密データの保護が強化され、AIモデルが不正な暗号解読やサイバー攻撃に関与することを防ぐ狙いがあります。</li><li>最先端のAI技術を安全かつ倫理的に活用するため、セキュリティ機能の向上と規制への対応を両立させる重要なアップデートとなっています。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4463de0e-c1c5-8185-bfac-fc1bf6ad50ec">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/" target="_blank" rel="noopener">What Is a Token Factory? How It Works, Costs and Limits</a></h2>
+      <p>トークンファクトリーの仕組み、コスト、制限についての解説<br><br><ul><li>トークンファクトリーとは、ブロックチェーン上でプログラミングの深い知識がなくても、簡単かつ迅速に独自の新しいトークンを作成できるツールやスマートコントラクトのことである。</li><li>標準化されたテンプレートを利用するため、開発の手間や時間を大幅に削減でき、誰でもコストを抑えて独自トークンを発行できるメリットがある。</li><li>利用コストには、プラットフォームの手数料だけでなく、ブロックチェーン上でコントラクトを実行するために必要なガス代が含まれる。</li><li>作成できるトークンの機能や供給量には、プラットフォーム側の仕様やスマートコントラクトによる一定の制限が加わる場合がある。</li><li>主にコミュニティ通貨、ユーティリティトークン、NFTプロジェクトなどの立ち上げにおいて、アイデアを素早く形にする手段として広く活用されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4463de0e-c1c5-81c2-99a5-e30326b6fd57">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/28/what-is-mcp/" target="_blank" rel="noopener">What Is MCP? How It Works, What It Costs and Where It Fails</a></h2>
+      <p>MCPとは何か？仕組み、コスト、そしてその限界とは<br><br><ul><li>MCP（Model Context Protocol）は、AIモデルと外部データソースやツールを安全かつ効率的に接続するためのオープン標準プロトコルである。</li><li>仕組みとして、AIが利用するクライアント、データを提供するサーバー、そしてローカルやリモートの環境を連携させることで、複雑なコンテキストの共有を可能にする。</li><li>コスト面では、開発・導入における初期設定の手間や、システム運用の複雑化に伴うオーバーヘッドが発生する懸念がある。</li><li>限界として、セキュリティや権限管理の難しさ、異なるシステム間での互換性の課題、大規模運用時におけるパフォーマンス低下などが挙げられる。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-29";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
