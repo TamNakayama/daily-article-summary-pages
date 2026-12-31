@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/30</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-30" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/30</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 15 件</p>
+  <p style="margin: 4px 0;">THE DECODER 6件 / Simon Willison’s Weblog (llms) 4件 / MarkTechPost 3件 / Ollama Blog 2件</p>
+  <p style="margin: 4px 0;">よく出た語: alibaba(2), image(2), quoting(2)</p>
+</section>
+
+    <div class="card" id="a-4473de0e-c1c5-8166-8d3c-d209502c0521">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/" target="_blank" rel="noopener">Bytedance launches SeedWorld, a &quot;programmable world model&quot; for creating interactive 4D worlds</a></h2>
+      <p>ByteDanceが対話型4D世界を構築するプログラマブルなワールドモデル「SeedWorld」を発表<br><br><ul><li>ByteDanceが物理法則や音を伴う3Dシーンを生成し、ユーザーが精密に制御できるワールドモデル「SeedWorld」を発表した。</li><li>SeedWorldは「プログラマブルなワールドモデル」と呼ばれ、テキスト、画像、動画、スケッチ、3D形状を基に、空間、時間、インタラクションを個別に制御して4D世界を構築できる。</li><li>ユーザーはシーンの配置やオブジェクトの動き、カメラワーク、イベントのトリガーを細かく指定することが可能である。</li><li>初期実験では、このシミュレータでの訓練によって現実世界のロボットの成功率が向上したことも報告されている。</li><li>現在は企業パートナー向けに招待制で「SeedWorld 1.0 Preview」が提供されており、一般ユーザーは公式サイトのウェイティングリストに参加できる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-81ec-8a74-fdce60cb885c">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/" target="_blank" rel="noopener">Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits</a></h2>
+      <p>Alibabaが発表した新型画像生成・編集AIモデル「Qwen-Image-3.5」の概要と特徴<br><br><ul><li>Qwen-Image-3.5は、テキストや既存の画像から画像を生成・編集できる新たなAIモデルであり、従来モデルより高速な生成や優れた指示従属性を実現している。</li><li>最大の強みは編集の継続性であり、画質を落とさずに100回を超える連続編集を行っても、初期の細部や構図を高精度で維持できる。</li><li>モナリザに500通りの衣装を着せても表情や手の位置が崩れない実演や、倉庫番ゲームのステップを正確に追跡できるほどの高い整合性を持つ。</li><li>最大10枚の参照画像に対応しており、人物、衣装、小道具、背景などを自由に組み合わせることが可能で、被写体の特徴を保ちつつ自然に合成できる。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-8142-bcb4-f1154a42fdb0">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/" target="_blank" rel="noopener">Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6</a></h2>
+      <p>Anthropicが「Claude Opus 5.6」を利用する企業向けにデータ保持ポリシーを変更し、ゼロデータリテンション（ZDR）の適用を制限した件について要約します。<br><br>Anthropicが「Claude Opus 5.6」を利用する企業向けのゼロデータリテンション（ZDR）を制限し、デフォルトで30日間のデータ保持ポリシーを適用した。<br><br><ul><li>対象はAPIやAWS Bedrock、Google Cloud、Microsoft Foundryなどを通じて「Claude Opus 5.6」を利用する企業で、一般消費者向けのアプリは影響を受けない。前モデルのOpus 5.5は引き続き除外対象となっている。</li><li>変更の理由はセキュリティ上の懸念であり、ベストオブNジェイルブレイクや国家関与のスパイ活動など、複数リクエストにまたがる不正利用や攻撃のパターンを検出するため、一時的なデータの保存が必要とされている。</li><li>自動システムが脅ッツを検知した場合、少数の許可された従業員がログを確認する。データは30日後に自動削除され、セキュリティ上の警告や法的義務がない限りモデルの訓練には使用されない。</li><li>ZDR契約を結んでいる企業がデータ保持なしでOpus 5.6を利用するには明示的な承認が必要であり、要件を満たさない場合はOpus 5.5への切り替えが必要となる。内部利用や直接ユーザー入力を受け付けない用途では例外が認められる場合がある。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-8155-a885-fdc2d8365b70">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/" target="_blank" rel="noopener">Alphabet calls the Gemini code theft &quot;material&quot; but won't say whether model weights were stolen too</a></h2>
+      <p>AlphabetのAIモデル「Gemini」に関するコード盗難事件が発生し、米証券取引委員会（SEC）への提出書類で「重大（material）」と位置づけられた。FBIも捜査に乗り出している。<br><br><ul><li>2026年12月24日から25日にかけ、攻撃者が従業員の認証情報の脆弱性を悪用し、Googleのクラウド上のスタンドアロンテスト環境に侵入した。</li><li>攻撃者は「Gemini 4 Hydrogen」と「Gemini 4 Carbon」の2つのモデルのコードをコピーしたが、現時点でモデルウェイト（重み）が盗まれたかどうかは公表されていない。</li><li>Googleは、顧客データ、ユーザーデータ、学習データ、または未発表の他のモデルへのアクセスや、モデルの改ざん、内部者の関与の兆候は確認されていないと発表している。</li><li>専門家によると、盗まれたコード単体からモデルを再現することは困難とされるが、もしモデルウェイトも盗まれてモデルが再現された場合、Googleの安全機能がないフロンティアAIが悪用される懸念がある。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-813b-89e5-d25cc225ac87">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/" target="_blank" rel="noopener">Meta AI chief Alexandr Wang says his remarks about humans being &quot;so stupid&quot; that AI will replace them were a thought experiment</a></h2>
+      <p>MetaのAI責任者アレクサンドル・ウォン氏が「人間は愚かであるためAIに置き換えられる」と発言したとされる問題について、同氏はその発言が文脈を無視して切り取られたものであり、未来のAIに関する議論を活性化させるための「思考実験」であったと釈明した。<br><br><ul><li>MetaのAI責任者であるアレクサンドル・ウォン氏が、シリコンバレーの起業家向けに行った非公開の場での発言が波紋を呼んだ。</li><li>同氏は、AIが人間の労働者や起業家に取って代わり、世界経済を支配する未来の可能性について言及していた。</li><li>報道された過激な表現や発言内容について、ウォン氏は文脈から切り取られたものであると弁明した。</li><li>その発言は、AIの将来に関する挑発的なシナリオを探求するための「思考実験」であり、議論を促す意図があったと説明している。</li><li>ウォン氏は、AIがもたらすリスクを真摯に受け止めているとし、自身の発言について謝罪の意を示している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-8174-9770-d7bda90b4da8">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/" target="_blank" rel="noopener">Someone may have proved part of the &quot;grand unified theory of mathematics&quot; with AI</a></h2>
+      <p>AIを活用して「数学の大統一理論」の一部が証明された可能性があるという発表がなされた。<br><br><ul><li>匿名作家が、1960年代から続く「ラングランズ・プログラム」の一部に対するAIを活用した証明を発表した。GitHubのリポジトリには1,800万行のコードと約100GBのデータが含まれている。</li><li>このコードは、数に関する難しい問題を幾何学的なパターンや対称性の問題に翻訳する手法が、従来よりもはるかに幅広いケースで機能することを証明しているとされる。</li><li>MITの数学者アンドリュー・サザーランドがAIを使用してこの証明を独立して検証しており、これまでのところエラーは見つかっていないが、審査は継続中である。</li><li>ソーシャルメディア上では、文章の特徴やコード内のコメントなどから、Anthropicの数学者レヴェント・アルポゲが著者ではないかという憶測が流れている。</li><li>アルポゲ自身は過去の証明を巡る批判などから名前を伏せる動機があると考えられているが、このような大規模な証明に必要なAIリソースにアクセスできる数学者は限られている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-8195-ad2e-fa2dd84ce36b">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/30/helen-toner/" target="_blank" rel="noopener">Quoting Helen Toner</a></h2>
+      <p>ヘレン・トナーのGoogleのAIモデル流出疑惑に関する発言<br><br><ul><li>ヘレン・トナー氏は、Googleのモデルウェイトが盗まれていないのであれば、直ちに明確に説明すべきだと主張している。</li><li>Googleの曖昧な発表が、主要なAI企業として初めてモデルウェイトが流出した可能性を想起させると批判している。</li><li>問題となっているのは、Googleのテスト環境からの不正なデータ持ち出し（エグフィルトレーション）に関する発表である。</li><li>この発言は、サイモン・ウィリソン氏のウェブロログに2026年12月30日付で引用・掲載されたものである。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-81f8-8673-c440e5836df0">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/30/jarvis/" target="_blank" rel="noopener">Jarvis</a></h2>
+      <p>Jarvisのような「アイアンマン」的体験を実現<br><br><ul><li>OpenAIの「Skydive」を使用し、Mac上のBambu Studioを音声でコントロールすることに成功した。</li><li>口頭で簡単な3Dオブジェクトを説明するだけで、AIがモデリングを行い、そのまま3Dプリンターへと送信する仕組みとなっている。</li><li>著者であるサイモン・ウィリソン氏にとって、これまでで最も「トニー・スタークのJARVIS（ジャーヴィス）」を彷彿とさせる最高の体験となった。</li><li>記事は2026年12月30日付で投稿されたものであり、AIやLLM、3Dプリンティングに関する技術の進化を示す内容となっている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-818f-9251-cc26af671ccf">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/30/amos-wenger/" target="_blank" rel="noopener">Quoting Amos Wenger</a></h2>
+      <p>Amos Wengerの引用に関する考察とプログラミングの未来<br><br><ul><li>Amos Wengerは、若い頃は手書きでコードを書くことやインデックスの基準について議論することを楽しんでいたが、年齢や経験を経て異なる心境に至ったと述べている</li><li>手書きのコーディングから離れることは、ソフトウェアエンジニアや「職人的なプログラマー」になることではなく、より高いレベルの主体性（エージェンシー）を獲得した感覚であると表現している</li><li>子供の頃からの夢が単なるプログラマーではなく「発明家」であった彼にとって、AI時代におけるプログラミングの変化は、その理想に近づくステップであると示唆されている</li><li>2026年12月30日にSimon Willisonのウェブプログに掲載されたものであり、生成AIやAI支援プログラミングが主流となった未来における、エンジニアのスタンスの変化を浮き彫りにしている</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-81cb-83ba-d9ca8419e7a3">
+      <span class="badge">Simon Willison’s Weblog (llms)</span>
+      <h2><a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/" target="_blank" rel="noopener">Datasette video advent calendar retrospective</a></h2>
+      <p>Datasetteビデオアドベントカレンダーの振り返り<br><br><ul><li>2026年12月1日から25日まで、Datasetteエコシステムのの新機能を紹介する短い動画を毎日公開し、サイモン・ウィリソンが22本、アレックス・ガルシアが3本の動画を作成した。</li><li>プロジェクトの目的は、READMEやリリースノートに留まっていた新機能のドキュメント不足を補うことと、動画制作のスキル向上と心理的ハードルの軽減であった。</li><li>毎日動画を作成した結果、効率的な編集フローが身につき、5分間の動画を最短30分で作成できるようになり、今後の動画コンテンツ制作への自信につながった。</li><li>一方で、オープンAIのプロモーションと同様に、12日間にわたるアドベントカレンダーの中で多数の主要な新機能（llama-serverプラグインや認証機能など）を同時に発表したため、個々の重要な機能が埋もれてしまったという反省点もあった。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-815a-8f88-e974a07a1ca4">
+      <span class="badge">Ollama Blog</span>
+      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1" target="_blank" rel="noopener">v0.41.0-rc1</a></h2>
+      <p>v0.41.0-rc1のリリースとドキュメント更新<br><br><ul><li>デスクトップ開発に関する手順を最新の情報に更新した。</li><li>アプリケーションの接続方法に関する説明を分かりやすく整理した。</li><li>開発者がスムーズに環境構築や接続設定を行えるようにドキュメントを改善した。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-8160-9e1c-d80cf46a1332">
+      <span class="badge">Ollama Blog</span>
+      <h2><a href="https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0" target="_blank" rel="noopener">v0.41.0-rc0</a></h2>
+      <p>v0.41.0-rc0のリリースにおける主な変更点は、macOS版アプリケーションに関する最適化です。今回のアップデートにより、アプリ内の重複していたmacOS用実行ファイルが削除され、軽量なSquirrelランチャーへと置き換えられました。<br><br><ul><li>macOS版アプリケーションの実行ファイルを最適化</li><li>重複していたmacOS用実行ファイルを削除</li><li>軽量なSquirrelランチャーへの置き換えを実施</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-819e-aab0-ef706428e56a">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/" target="_blank" rel="noopener">What Is an Agent Harness? How It Works, What It Costs and Where It Fails</a></h2>
+      <p>エージェントハーネスとは、AIエージェントが複雑なタスクを自律的かつ安全に実行できるようにするための制御・管理基盤である。AIの能力を最大限に引き出す一方で、コストや失敗リスクも伴う重要な仕組みとなっている。<br><br><ul><li>エージェントハーネスは、AIモデルと外部ツールや実行環境を接続し、プロセスの監視やエラー処理を行って自律的なタスク遂行をサポートするシステムである。</li><li>主な機能として、API呼び出しの管理、状態の保持、安全性の確保（ガードレール）、試行錯誤を繰り返すループ処理の制御などが挙げられる。</li><li>コスト面では、頻繁なAPI通信や高度な推論を繰り返すため、トークン消費量が増加し、運用コストが高くなる課題がある。</li><li>失敗する要因として、無限ループへの陥り、予期せぬ外部エラーへの対応失敗、指示の誤解釈によるハルシネーションの増幅などが挙げられる。</li><li>今後は、より効率的なコスト管理や、安全性を高めるためのエラーハンドリング技術の向上が求められている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-81c9-9955-e059834f6c78">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/" target="_blank" rel="noopener">Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing</a></h2>
+      <p>Alibaba Qwenが100回以上の連続画像編集を実現する「Qwen-Image-3.5」をリリース<br><br><ul><li>AlibabaのQwenチームが、高度な画像編集機能を持つAIモデル「Qwen-Image-3.5」を発表した。</li><li>最大の特徴は100ラウンドを超える多数の連続的な画像編集に対応している点である。</li><li>ユーザーは指示を段階的に重ねることで、画像の細部修正や大規模な変更をインタラクティブに行うことができる。</li><li>高い一貫性と精度を保ちながら編集を繰り返せるため、複雑なクリエイティブ作業やデザインプロセスの効率化が期待される。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4473de0e-c1c5-818c-af4b-c763ef28d483">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/" target="_blank" rel="noopener">Telegram Releases TinyASR, a 34 MB Speech Recognition Model</a></h2>
+      <p>Telegramがリリースした「TinyASR」は、わずか34MBという非常に軽量なサイズでありながら、優れた音声認識性能を実現する画期的なAIモデルである。モバイルデバイスやリソースが限られた環境でも効率的に動作し、プライバシーを重視した高速な音声テキスト変換を可能にする点に大きな特徴がある。<br><br><ul><li>Telegramが開発・公開した「TinyASR」は、ファイルサイズがわずか34MBの超軽量音声認識モデルである。</li><li>軽量でありながら高い精度を誇り、リソースの限られた環境でもスムーズに動作する。</li><li>スマートフォンなどのモバイル端末での効率的な音声テキスト変換を実現するように設計されている。</li><li>Telegramアプリ内での音声メッセージの文字起こし機能などを強化・最適化するために活用される。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-30";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
