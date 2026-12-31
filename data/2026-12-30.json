@@ -1,0 +1,137 @@
+[
+  {
+    "id": "4473de0e-c1c5-8166-8d3c-d209502c0521",
+    "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+    "site": "THE DECODER",
+    "published": "2026-12-30T14:46:24.000Z",
+    "fetched": "2026-12-31T00:00:38.362Z",
+    "summary": "ByteDanceが対話型4D世界を構築するプログラマブルなワールドモデル「SeedWorld」を発表\n\n- ByteDanceが物理法則や音を伴う3Dシーンを生成し、ユーザーが精密に制御できるワールドモデル「SeedWorld」を発表した。\n- SeedWorldは「プログラマブルなワールドモデル」と呼ばれ、テキスト、画像、動画、スケッチ、3D形状を基に、空間、時間、インタラクションを個別に制御して4D世界を構築できる。\n- ユーザーはシーンの配置やオブジェクトの動き、カメラワーク、イベントのトリガーを細かく指定することが可能である。\n- 初期実験では、このシミュレータでの訓練によって現実世界のロボットの成功率が向上したことも報告されている。\n- 現在は企業パートナー向けに招待制で「SeedWorld 1.0 Preview」が提供されており、一般ユーザーは公式サイトのウェイティングリストに参加できる。",
+    "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+  },
+  {
+    "id": "4473de0e-c1c5-81ec-8a74-fdce60cb885c",
+    "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+    "site": "THE DECODER",
+    "published": "2026-12-30T13:26:54.000Z",
+    "fetched": "2026-12-31T00:00:54.252Z",
+    "summary": "Alibabaが発表した新型画像生成・編集AIモデル「Qwen-Image-3.5」の概要と特徴\n\n- Qwen-Image-3.5は、テキストや既存の画像から画像を生成・編集できる新たなAIモデルであり、従来モデルより高速な生成や優れた指示従属性を実現している。\n- 最大の強みは編集の継続性であり、画質を落とさずに100回を超える連続編集を行っても、初期の細部や構図を高精度で維持できる。\n- モナリザに500通りの衣装を着せても表情や手の位置が崩れない実演や、倉庫番ゲームのステップを正確に追跡できるほどの高い整合性を持つ。\n- 最大10枚の参照画像に対応しており、人物、衣装、小道具、背景などを自由に組み合わせることが可能で、被写体の特徴を保ちつつ自然に合成できる。",
+    "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+  },
+  {
+    "id": "4473de0e-c1c5-8142-bcb4-f1154a42fdb0",
+    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+    "site": "THE DECODER",
+    "published": "2026-12-30T11:21:33.000Z",
+    "fetched": "2026-12-31T00:01:05.837Z",
+    "summary": "Anthropicが「Claude Opus 5.6」を利用する企業向けにデータ保持ポリシーを変更し、ゼロデータリテンション（ZDR）の適用を制限した件について要約します。\n\nAnthropicが「Claude Opus 5.6」を利用する企業向けのゼロデータリテンション（ZDR）を制限し、デフォルトで30日間のデータ保持ポリシーを適用した。\n\n- 対象はAPIやAWS Bedrock、Google Cloud、Microsoft Foundryなどを通じて「Claude Opus 5.6」を利用する企業で、一般消費者向けのアプリは影響を受けない。前モデルのOpus 5.5は引き続き除外対象となっている。\n- 変更の理由はセキュリティ上の懸念であり、ベストオブNジェイルブレイクや国家関与のスパイ活動など、複数リクエストにまたがる不正利用や攻撃のパターンを検出するため、一時的なデータの保存が必要とされている。\n- 自動システムが脅ッツを検知した場合、少数の許可された従業員がログを確認する。データは30日後に自動削除され、セキュリティ上の警告や法的義務がない限りモデルの訓練には使用されない。\n- ZDR契約を結んでいる企業がデータ保持なしでOpus 5.6を利用するには明示的な承認が必要であり、要件を満たさない場合はOpus 5.5への切り替えが必要となる。内部利用や直接ユーザー入力を受け付けない用途では例外が認められる場合がある。",
+    "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+  },
+  {
+    "id": "4473de0e-c1c5-8155-a885-fdc2d8365b70",
+    "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+    "site": "THE DECODER",
+    "published": "2026-12-30T10:08:23.000Z",
+    "fetched": "2026-12-31T00:01:15.337Z",
+    "summary": "AlphabetのAIモデル「Gemini」に関するコード盗難事件が発生し、米証券取引委員会（SEC）への提出書類で「重大（material）」と位置づけられた。FBIも捜査に乗り出している。\n\n- 2026年12月24日から25日にかけ、攻撃者が従業員の認証情報の脆弱性を悪用し、Googleのクラウド上のスタンドアロンテスト環境に侵入した。\n- 攻撃者は「Gemini 4 Hydrogen」と「Gemini 4 Carbon」の2つのモデルのコードをコピーしたが、現時点でモデルウェイト（重み）が盗まれたかどうかは公表されていない。\n- Googleは、顧客データ、ユーザーデータ、学習データ、または未発表の他のモデルへのアクセスや、モデルの改ざん、内部者の関与の兆候は確認されていないと発表している。\n- 専門家によると、盗まれたコード単体からモデルを再現することは困難とされるが、もしモデルウェイトも盗まれてモデルが再現された場合、Googleの安全機能がないフロンティアAIが悪用される懸念がある。",
+    "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+  },
+  {
+    "id": "4473de0e-c1c5-813b-89e5-d25cc225ac87",
+    "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+    "site": "THE DECODER",
+    "published": "2026-12-30T09:41:34.000Z",
+    "fetched": "2026-12-31T00:01:25.358Z",
+    "summary": "MetaのAI責任者アレクサンドル・ウォン氏が「人間は愚かであるためAIに置き換えられる」と発言したとされる問題について、同氏はその発言が文脈を無視して切り取られたものであり、未来のAIに関する議論を活性化させるための「思考実験」であったと釈明した。\n\n- MetaのAI責任者であるアレクサンドル・ウォン氏が、シリコンバレーの起業家向けに行った非公開の場での発言が波紋を呼んだ。\n- 同氏は、AIが人間の労働者や起業家に取って代わり、世界経済を支配する未来の可能性について言及していた。\n- 報道された過激な表現や発言内容について、ウォン氏は文脈から切り取られたものであると弁明した。\n- その発言は、AIの将来に関する挑発的なシナリオを探求するための「思考実験」であり、議論を促す意図があったと説明している。\n- ウォン氏は、AIがもたらすリスクを真摯に受け止めているとし、自身の発言について謝罪の意を示している。",
+    "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/"
+  },
+  {
+    "id": "4473de0e-c1c5-8174-9770-d7bda90b4da8",
+    "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+    "site": "THE DECODER",
+    "published": "2026-12-29T19:06:07.000Z",
+    "fetched": "2026-12-31T00:01:34.084Z",
+    "summary": "AIを活用して「数学の大統一理論」の一部が証明された可能性があるという発表がなされた。\n\n- 匿名作家が、1960年代から続く「ラングランズ・プログラム」の一部に対するAIを活用した証明を発表した。GitHubのリポジトリには1,800万行のコードと約100GBのデータが含まれている。\n- このコードは、数に関する難しい問題を幾何学的なパターンや対称性の問題に翻訳する手法が、従来よりもはるかに幅広いケースで機能することを証明しているとされる。\n- MITの数学者アンドリュー・サザーランドがAIを使用してこの証明を独立して検証しており、これまでのところエラーは見つかっていないが、審査は継続中である。\n- ソーシャルメディア上では、文章の特徴やコード内のコメントなどから、Anthropicの数学者レヴェント・アルポゲが著者ではないかという憶測が流れている。\n- アルポゲ自身は過去の証明を巡る批判などから名前を伏せる動機があると考えられているが、このような大規模な証明に必要なAIリソースにアクセスできる数学者は限られている。",
+    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+  },
+  {
+    "id": "4473de0e-c1c5-8195-ad2e-fa2dd84ce36b",
+    "title": "Quoting Helen Toner",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-30T12:44:22.000Z",
+    "fetched": "2026-12-31T00:01:41.733Z",
+    "summary": "ヘレン・トナーのGoogleのAIモデル流出疑惑に関する発言\n\n- ヘレン・トナー氏は、Googleのモデルウェイトが盗まれていないのであれば、直ちに明確に説明すべきだと主張している。\n- Googleの曖昧な発表が、主要なAI企業として初めてモデルウェイトが流出した可能性を想起させると批判している。\n- 問題となっているのは、Googleのテスト環境からの不正なデータ持ち出し（エグフィルトレーション）に関する発表である。\n- この発言は、サイモン・ウィリソン氏のウェブロログに2026年12月30日付で引用・掲載されたものである。",
+    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+  },
+  {
+    "id": "4473de0e-c1c5-81f8-8673-c440e5836df0",
+    "title": "Jarvis",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-30T01:28:11.000Z",
+    "fetched": "2026-12-31T00:01:49.719Z",
+    "summary": "Jarvisのような「アイアンマン」的体験を実現\n\n- OpenAIの「Skydive」を使用し、Mac上のBambu Studioを音声でコントロールすることに成功した。\n- 口頭で簡単な3Dオブジェクトを説明するだけで、AIがモデリングを行い、そのまま3Dプリンターへと送信する仕組みとなっている。\n- 著者であるサイモン・ウィリソン氏にとって、これまでで最も「トニー・スタークのJARVIS（ジャーヴィス）」を彷彿とさせる最高の体験となった。\n- 記事は2026年12月30日付で投稿されたものであり、AIやLLM、3Dプリンティングに関する技術の進化を示す内容となっている。",
+    "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+  },
+  {
+    "id": "4473de0e-c1c5-818f-9251-cc26af671ccf",
+    "title": "Quoting Amos Wenger",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-30T01:19:23.000Z",
+    "fetched": "2026-12-31T00:01:57.210Z",
+    "summary": "Amos Wengerの引用に関する考察とプログラミングの未来\n\n- Amos Wengerは、若い頃は手書きでコードを書くことやインデックスの基準について議論することを楽しんでいたが、年齢や経験を経て異なる心境に至ったと述べている\n- 手書きのコーディングから離れることは、ソフトウェアエンジニアや「職人的なプログラマー」になることではなく、より高いレベルの主体性（エージェンシー）を獲得した感覚であると表現している\n- 子供の頃からの夢が単なるプログラマーではなく「発明家」であった彼にとって、AI時代におけるプログラミングの変化は、その理想に近づくステップであると示唆されている\n- 2026年12月30日にSimon Willisonのウェブプログに掲載されたものであり、生成AIやAI支援プログラミングが主流となった未来における、エンジニアのスタンスの変化を浮き彫りにしている",
+    "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+  },
+  {
+    "id": "4473de0e-c1c5-81cb-83ba-d9ca8419e7a3",
+    "title": "Datasette video advent calendar retrospective",
+    "site": "Simon Willison’s Weblog (llms)",
+    "published": "2026-12-29T20:24:35.000Z",
+    "fetched": "2026-12-31T00:02:04.912Z",
+    "summary": "Datasetteビデオアドベントカレンダーの振り返り\n\n- 2026年12月1日から25日まで、Datasetteエコシステムのの新機能を紹介する短い動画を毎日公開し、サイモン・ウィリソンが22本、アレックス・ガルシアが3本の動画を作成した。\n- プロジェクトの目的は、READMEやリリースノートに留まっていた新機能のドキュメント不足を補うことと、動画制作のスキル向上と心理的ハードルの軽減であった。\n- 毎日動画を作成した結果、効率的な編集フローが身につき、5分間の動画を最短30分で作成できるようになり、今後の動画コンテンツ制作への自信につながった。\n- 一方で、オープンAIのプロモーションと同様に、12日間にわたるアドベントカレンダーの中で多数の主要な新機能（llama-serverプラグインや認証機能など）を同時に発表したため、個々の重要な機能が埋もれてしまったという反省点もあった。",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+  },
+  {
+    "id": "4473de0e-c1c5-815a-8f88-e974a07a1ca4",
+    "title": "v0.41.0-rc1",
+    "site": "Ollama Blog",
+    "published": "2026-12-30T01:05:36.000Z",
+    "fetched": "2026-12-31T00:02:14.375Z",
+    "summary": "v0.41.0-rc1のリリースとドキュメント更新\n\n- デスクトップ開発に関する手順を最新の情報に更新した。\n- アプリケーションの接続方法に関する説明を分かりやすく整理した。\n- 開発者がスムーズに環境構築や接続設定を行えるようにドキュメントを改善した。",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1"
+  },
+  {
+    "id": "4473de0e-c1c5-8160-9e1c-d80cf46a1332",
+    "title": "v0.41.0-rc0",
+    "site": "Ollama Blog",
+    "published": "2026-12-29T23:45:53.000Z",
+    "fetched": "2026-12-31T00:02:27.223Z",
+    "summary": "v0.41.0-rc0のリリースにおける主な変更点は、macOS版アプリケーションに関する最適化です。今回のアップデートにより、アプリ内の重複していたmacOS用実行ファイルが削除され、軽量なSquirrelランチャーへと置き換えられました。\n\n- macOS版アプリケーションの実行ファイルを最適化\n- 重複していたmacOS用実行ファイルを削除\n- 軽量なSquirrelランチャーへの置き換えを実施",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0"
+  },
+  {
+    "id": "4473de0e-c1c5-819e-aab0-ef706428e56a",
+    "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+    "site": "MarkTechPost",
+    "published": "2026-12-30T10:56:04.000Z",
+    "fetched": "2026-12-31T00:02:35.401Z",
+    "summary": "エージェントハーネスとは、AIエージェントが複雑なタスクを自律的かつ安全に実行できるようにするための制御・管理基盤である。AIの能力を最大限に引き出す一方で、コストや失敗リスクも伴う重要な仕組みとなっている。\n\n- エージェントハーネスは、AIモデルと外部ツールや実行環境を接続し、プロセスの監視やエラー処理を行って自律的なタスク遂行をサポートするシステムである。\n- 主な機能として、API呼び出しの管理、状態の保持、安全性の確保（ガードレール）、試行錯誤を繰り返すループ処理の制御などが挙げられる。\n- コスト面では、頻繁なAPI通信や高度な推論を繰り返すため、トークン消費量が増加し、運用コストが高くなる課題がある。\n- 失敗する要因として、無限ループへの陥り、予期せぬ外部エラーへの対応失敗、指示の誤解釈によるハルシネーションの増幅などが挙げられる。\n- 今後は、より効率的なコスト管理や、安全性を高めるためのエラーハンドリング技術の向上が求められている。",
+    "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/"
+  },
+  {
+    "id": "4473de0e-c1c5-81c9-9955-e059834f6c78",
+    "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+    "site": "MarkTechPost",
+    "published": "2026-12-30T10:43:15.000Z",
+    "fetched": "2026-12-31T00:02:42.765Z",
+    "summary": "Alibaba Qwenが100回以上の連続画像編集を実現する「Qwen-Image-3.5」をリリース\n\n- AlibabaのQwenチームが、高度な画像編集機能を持つAIモデル「Qwen-Image-3.5」を発表した。\n- 最大の特徴は100ラウンドを超える多数の連続的な画像編集に対応している点である。\n- ユーザーは指示を段階的に重ねることで、画像の細部修正や大規模な変更をインタラクティブに行うことができる。\n- 高い一貫性と精度を保ちながら編集を繰り返せるため、複雑なクリエイティブ作業やデザインプロセスの効率化が期待される。",
+    "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+  },
+  {
+    "id": "4473de0e-c1c5-818c-af4b-c763ef28d483",
+    "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+    "site": "MarkTechPost",
+    "published": "2026-12-29T22:26:25.000Z",
+    "fetched": "2026-12-31T00:02:50.909Z",
+    "summary": "Telegramがリリースした「TinyASR」は、わずか34MBという非常に軽量なサイズでありながら、優れた音声認識性能を実現する画期的なAIモデルである。モバイルデバイスやリソースが限られた環境でも効率的に動作し、プライバシーを重視した高速な音声テキスト変換を可能にする点に大きな特徴がある。\n\n- Telegramが開発・公開した「TinyASR」は、ファイルサイズがわずか34MBの超軽量音声認識モデルである。\n- 軽量でありながら高い精度を誇り、リソースの限られた環境でもスムーズに動作する。\n- スマートフォンなどのモバイル端末での効率的な音声テキスト変換を実現するように設計されている。\n- Telegramアプリ内での音声メッセージの文字起こし機能などを強化・最適化するために活用される。",
+    "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/"
+  }
+]
