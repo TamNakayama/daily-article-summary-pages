@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/LLM記事まとめ 2026/12/31</title>
+<style>
+  body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #ffffff; color: #222; }
+  h1 { font-size: 1.4em; }
+  .card { background: #f5f5f5; border-radius: 8px; padding: 16px; margin-bottom: 16px; scroll-margin-top: calc(var(--nav-h, 104px) + 8px); }
+  .badge { display: inline-block; background: #4a6fa5; color: #fff; font-size: 0.75em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .card h2 { font-size: 1.1em; margin: 4px 0; }
+  .card h2 a { color: #1a1a1a; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { font-size: 0.95em; line-height: 1.6; color: #444; white-space: pre-line; }
+  footer { margin-top: 32px; font-size: 0.8em; color: #999; text-align: center; }
+  .date-nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; background: #ffffff; border-bottom: 1px solid #ddd; padding: 8px 0; margin-bottom: 16px; flex-wrap: wrap; }
+  .date-nav-title { font-weight: bold; margin-right: auto; }
+  .date-nav button { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav button:disabled { opacity: 0.35; cursor: default; }
+  .date-nav input[type="text"] { width: 110px; text-align: center; border: 1px solid #ccc; border-radius: 4px; padding: 4px; font-size: 0.9em; }
+  .date-nav-calendar-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 1em; }
+  .date-nav-calendar-wrap .calendar-icon { pointer-events: none; }
+  .date-nav .monthly-link { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: 4px 10px; font-size: 1em; color: #222; text-decoration: none; white-space: nowrap; }
+  .date-nav .monthly-link:hover { background: #f5f5f5; }
+  @media (pointer: coarse) {
+    .date-nav-calendar-wrap { display: none; }
+  }
+  @media (max-width: 600px) {
+    .date-nav-title { display: none; }
+    .date-nav input[type="text"] { width: 100px; }
+  }
+</style>
+</head>
+<body>
+<header class="date-nav">
+  <span class="date-nav-title">AI/LLM記事まとめ</span>
+  <button id="prev-btn" aria-label="前日へ">◀</button>
+  <input id="date-input" type="text" value="2026-12-31" inputmode="numeric" placeholder="YYYY-MM-DD">
+  <span class="date-nav-calendar-wrap">
+    <span class="calendar-icon" aria-hidden="true">📅</span>
+    <input id="date-picker" type="date" aria-label="カレンダーで選択" style="position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; margin:0; padding:0; border:0; opacity:0; cursor:pointer;">
+  </span>
+  <button id="next-btn" aria-label="翌日へ">▶</button>
+  <a id="monthly-link" class="monthly-link" href="../topics/index.html" target="_blank" rel="noopener" aria-label="月次一覧（新しいタブで開きます）" title="月次一覧（新しいタブで開きます）">月次一覧<span class="ext" aria-hidden="true"> ↗</span></a>
+</header>
+<h1>2026/12/31</h1>
+<section class="day-summary" id="day-summary" style="background: #eef2f8; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.9em;">
+  <p style="margin: 4px 0;">全 12 件</p>
+  <p style="margin: 4px 0;">THE DECODER 8件 / MarkTechPost 4件</p>
+  <p style="margin: 4px 0;">よく出た語: agents(2), claude(2)</p>
+</section>
+
+    <div class="card" id="a-4483de0e-c1c5-8152-884e-c5a1c7eb6a34">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/" target="_blank" rel="noopener">Frontier Radar #6: Thinking in the age of its technological reproducibility</a></h2>
+      <p>Frontier Radar #6：技術的複製時代における思考<br><br><ul><li>数学者のレヴェント・アルポゲとAIの「Claude」が、リーマン予想の形式的検証済みの証明を発表したが、その偉業は彼に喪失感ももたらした。</li><li>AIが人間の知的作業を代行するようになる中で、アーティストやプログラマー、数学者たちが現在直面している葛藤と不安を描いている。</li><li>本記事は、THE DECODERの有料会員向けニュースレター「Frontier Radar（旧KI-Radar）」の第6号として掲載されたエッセイである。</li><li>AIの進化によって私たちが愛する仕事そのものが代替されていく未来において、誰が「考えるための時間」を確保し続けられるのかという根本的な問いを投げかけている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4483de0e-c1c5-811f-93d7-e4f2eff6cea5">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/" target="_blank" rel="noopener">Claude made a biology problem more complicated than it needed to be, critics say</a></h2>
+      <p>AnthropicのAI「Claude」が生物学の仮説「Claude Conjecture #163」において、細胞内のタンパク質の局在などの重要な生物学的制約を見落とし、問題を必要以上に複雑にしたと批判されています。<br><br><ul><li>AnthropicのAIエージェントは、科学論文やゲノムデータ、3Dタンパク質構造を分析し、「Claude Conjectures」と呼ばれる数百の予備的な生物学的仮説を開発しました。</li><li>問題となった仮説は、小さなバクテリアの酵素「YgiC」が、単独で多様な化学的ビルディングブロックの長い鎖をタンパク質「YgiB」に結合させることができるというものです。</li><li>批判者による新しい分析では、Claudeが細胞内におけるこれら2つのタンパク質の正確な位置（局在）などの重要な生物学的制約を見落としていたことが指摘されています。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4483de0e-c1c5-8165-832b-d6ba7b55ed98">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/" target="_blank" rel="noopener">Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human</a></h2>
+      <p>AIチェイサー「Pangram」の判定が、たった1語の変更によって「100%AI製」から「完全な人間製」に真逆の結果へと変わってしまう脆弱性が指摘されました。信頼性が重視されるAI検出ツールの限界を示す事例となっています。<br><br><ul><li>AIテキスト検出ツール「Pangram」が、同じ文章のわずか1箇所の単語の変更で、判定結果が100%AIから100%人間に急変した。</li><li>Xユーザーによるテストでは、「Claude」や「ChatGPT」という単語が含まれているとAIと判定され、「Chrome」に変更すると人間と判定された。</li><li>単語の置き換えだけでなく、「fingerprinting」を「tracking」に変えたり、カンマ（,）を削除したりするだけでも判定が覆ることが確認された。</li><li>Anthropic社の従業員が自身の謝罪文について「100%AI製」と誤判定されたことを受け、検出ツールの信頼性に対する疑問が改めて浮き彫りになった。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4483de0e-c1c5-81b9-b8f1-d9dacc764197">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/" target="_blank" rel="noopener">Anthropic fends off hackers as CEO Dario Amodei pledges to make security its &quot;top priority&quot;</a></h2>
+      <p>Anthropic社、ハッカーからのサイバー攻撃を防衛し、セキュリティを最優先課題へ<br><br><ul><li>Anthropic社はハッカーからの攻撃を防ぐことに成功したが、CEOのダリオ・アモデイ氏は「攻撃を防げるかどうかには運の要素も大きい」と述べ、現状のセキュリティ体制に強い危機感を示している。</li><li>同社は過去数ヶ月にわたり優秀な開発者をセキュリティ部門へ異動させており、1月からはセキュリティを新年の「最優先事項」としてその取り組みをさらに強化する方針である。</li><li>AI企業のセキュリティが脆弱であれば、ライバル国に最先端モデルを盗まれて模倣されてしまい、民主主義国がAI開発で築いた地政学的優位性や知的財産が無価値になってしまうという批判にアモデイ氏は同意している。</li><li>アモデイ氏は、モデル開発のスピードが多少落ちることになったとしても、業界全体がセキュリティへの投資を大幅に増やすべきだと強く訴えている。</li><li>Googleでは攻撃者が「Gemini 4 Hydrogen and Carbon」のコードを持ち去ったことが判明しており、モデルの重みが盗まれたか公式には発表されていないものの、Googleの沈黙からその流出が懸念されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4483de0e-c1c5-81f0-a820-d9a199d23061">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/" target="_blank" rel="noopener">Washington's latest encryption warning names the algorithms companies should replace first</a></h2>
+      <p>ワシントンからの最新の暗号警告：企業が最初に対処すべきアルゴリズム<br><br><ul><li>2026年12月30日、米国の5つの機関（ODNI、ONCD、NSA、CISA、NIST）が共同声明を発表し、企業が機密データを保護するために最優先で置き換えるべき暗号アルゴリズムを名指しした。</li><li>米国主要研究室での数学的発見が従来の公開鍵暗号アルゴリズムにリスクをもたらすため、ポスト量子暗号（PQC）への移行をさらに加速させるよう強く求めている。</li><li>特に早急な対応が必要なグループとして、DSA、古いDiffie-Hellmanグループ（IKEグループ22、23、24など）、ペアリングベースの楕円曲線アルゴリズムが挙げられ、これらは最も脆弱とされている。</li><li>P-384およびP-521を除く素体上の楕円曲線アルゴリズム（EC DH P-256、EC DSA P-256、Ed25519など）も対象であり、特に楕円曲線は日常的なユーザーのセキュリティの大部分を支えているため重要視されている。</li><li>政府機関は、企業に対して承認された代替手段への即座の切り替え、または移行完了までの間に追加の保護層やセーフガードを導入してリスクを相殺するよう推奨している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4483de0e-c1c5-8181-b769-ff48e65120b2">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/" target="_blank" rel="noopener">Medical journal NEJM AI makes AI checks a standard part of peer review</a></h2>
+      <p>医学誌「NEJM AI」は論文の査読体制を改革し、外部専門家による査読の最低数を2件から1件に減らすとともに、論文のチェックプロセスにAIを標準導入することを発表しました。この変更は、論文投稿数の急増に対して査読を行う専門家の確保が困難になっていることが背景にあります。<br><br><ul><li>2027年より医学誌「NEJM AI」は、査読プロセスの一部としてAIによる論文チェックを標準化し、外部専門家による査読の最低数を2件から1件に削減する。</li><li>編集者は査読の効率化を図るため、統計学的エラーや見落とされた交絡因子などを発見する目的でAIを活用する。</li><li>著者プライバシー保護のため、未公開原稿の保存やモデル学習への使用が契約で禁止された、ライセンス済みの企業向けAIツールのみを使用する。</li><li>AIが判断を下すことは禁止されており、信頼性の低いレビューや偏見を防ぐため、編集者が自ら原稿を評価した上で複数のAIシステムを利用する。</li><li>採択の最終決定は常に人間の編集者が行い、査読プロセスを迅速化しつつも専門的な判断の質を担保する仕組みをとっている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4483de0e-c1c5-8125-b26d-f7b885e7ed9b">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/" target="_blank" rel="noopener">Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers</a></h2>
+      <p>イーロン・マスク氏のAI企業（SpaceX/xAI）が、自社のチャットボット「Grok」の訓練に競合他社Anthropicの「Claude」の回答を不正利用していたことが報じられました。<br><br><ul><li>イーロン・マスク氏のAI企業が、Anthropicのチャットボット「Claude」の回答データを無断で使用し、自社の「Grok」を1年以上かけて訓練していたことが内部文書や関係者の証言で判明した。</li><li>Anthropicの利用規約では他社AIの訓練目的での利用が禁止されており、アクセスをブロックされたSpaceXのエンジニアは、個人アカウントやサードパーティ経由で回避を試みていた。</li><li>Anthropic側の抗議を受けて不正な訓練プロジェクトは中止されたが、Anthropicがマスク氏のデータセンターの計算能力に対して月額30億ドルを支払うビジネス上の関係があるため、公の争いには発展しなかった。</li><li>この問題により、AI業界における他社モデルの出力を学習に流用する「蒸留」やデータ抽出をめぐる倫理的・法的な課題が再び浮き彫りとなっている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4483de0e-c1c5-81ba-8c5b-ec9971d44c63">
+      <span class="badge">THE DECODER</span>
+      <h2><a href="https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/" target="_blank" rel="noopener">When AI agents call, South Korea says it's OK to hang up</a></h2>
+      <p>韓国政府が、AIエージェントによる自動発信や問い合わせの急増に対応するため、公務員がAIからの電話を途中で切ることを容認する緊急ガイドラインを導入した。AIの普及に伴う行政サービスの圧迫を防ぐための措置である。<br><br><ul><li>韓国で個人向けAIアシスタントアプリの利用者が急増し、政府の窓口やヘルプライン業務が追いつかなくなる事態が発生している。</li><li>公務員は、AIエージェントが繰り返し電話をかけたり、長時間回線を占有したり、暴言を吐いたり、AIであることを名乗らなかったりした場合に、自身の判断で電話を切ることが認められた。</li><li>電話を切っても、担当者の人事評価や対応満足度のスコアに悪影響は及ばない仕組みとなっている。</li><li>本人確認が必要な場合は原則として市民本人が直接電話をかける必要があるが、人命や身体の安全に関わる緊急事態では、身元確認なしで直ちに対応と転送を行う。</li><li>韓国政府は全面的なAI禁止ではなく、AIの明示や悪用防止フィルターの導入をプロバイダーに求めているほか、来年には法的地位や責任の所在を明確にする追加対策を予定している。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4483de0e-c1c5-81a0-9f4d-f09f805deb3c">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/31/ai-in-2027/" target="_blank" rel="noopener">AI in 2027: What to Expect, and How We Got Here From 2020</a></h2>
+      <p>2027年のAI展望と2020年からの急速な進化の軌跡<br><br><ul><li>2020年以降、AI技術は基盤モデルの巨大化やマルチモーダル化を背景に、実験段階から実用・社会実装のフェーズへと急激に移行した。</li><li>2027年には、AIが人間の日常的な知的作業の大部分を自律的に遂行できるようになり、経済や労働環境に不可逆的な変革をもたらすと予想される。</li><li>計算能力（コンピュート）の劇的な向上と高品質なデータの枯渇問題に対する新たなアプローチが、この数年間の技術革新を支える原動力となった。</li><li>AIの高度化に伴い、誤情報の拡散、雇用の急変、セキュリティの脅威といった社会的・倫理的な課題への対策が急務となっている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4483de0e-c1c5-816f-8b8e-e1d98c014666">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/" target="_blank" rel="noopener">Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models</a></h2>
+      <p>AlibabaのQwenが、リアルタイム音声対話や音声認識（ASR）、音声合成（TTS）を実現する新しい音声モデル「Qwen-Audio-4 Live」を発表しました。このモデルは、高度な音声処理技術を活用し、より自然でスムーズな人間とAIのインタラクションを提供することを目指しています。<br><br><ul><li>AlibabaのQwenチームが、音声処理に特化した最新モデル「Qwen-Audio-4 Live」をリリースした。</li><li>本モデルには、高精度な音声認識（ASR）機能と、自然な発話が可能な音声合成（TTS）機能が搭載されている。</li><li>リアルタイムでの音声対話に対応しており、よりインタラクティブでスムーズなユーザー体験を実現する。</li><li>音声とテキストの処理能力を統合することで、多様なアプリケーションやマルチモーダルなAIシステムへの応用が期待されている。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4483de0e-c1c5-8139-b0d8-e0eac3cf7122">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/" target="_blank" rel="noopener">15 Best Agent Harnesses Compared: Same Model, Different Bill</a></h2>
+      <p>15のエージェントハーネスの比較：同じモデルでもコストや性能が異なる理由<br><br><ul><li>同じAIモデルを使用しても、組み合わせるエージェントハーネス（制御・実行フレームワーク）によって、コストや処理効率に大きな差が生じる。</li><li>各ハーネスの特性を理解し、タスクに適したツールを選ぶことで、無駄なAPIコストを削減しつつパフォーマンスを最大化できる。</li><li>エージェントの自律性やエラー処理能力、プロンプトの管理方法はハーネスごとに異なり、開発における重要な選定基準となる。</li><li>実用的なAIシステムを構築する上では、単に高性能なモデルを選ぶだけでなく、適切なハーネス環境の比較検討が不可欠である。</li></ul></p>
+    </div>
+
+    <div class="card" id="a-4483de0e-c1c5-81f6-8f95-d2e2fa4cd25c">
+      <span class="badge">MarkTechPost</span>
+      <h2><a href="https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/" target="_blank" rel="noopener">Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents</a></h2>
+      <p>Google Cloudがコーディングエージェント向けのコードグラフ「SpannerCG」をオープンソース化<br><br><ul><li>Google Cloudが、AIコーディングエージェントの能力を向上させるための新しいツール「SpannerCG」をオープンソースとして公開した。</li><li>SpannerCGは、ソースコードの構造や依存関係を視覚的・構造的に把握できる「コードグラフ」として機能する。</li><li>複雑な大規模コードベースにおいても、AIエージェントが正確な文脈を理解し、効率的にコードの検索や編集を行えるように設計されている。</li><li>近年急速に発展しているAIを活用したソフトウェア開発において、エージェントの精度向上と開発プロセスの自動化を大きく前進させる技術として期待されている。</li></ul></p>
+    </div>
+<footer>要約モデル: gemini-3.5-flash-lite</footer>
+<script>
+(function () {
+  // 固定ナビの高さを --nav-h に反映する（記事アンカーで開いたときに、カードの上端がナビに隠れないようにする）
+  var nav = document.querySelector('.date-nav');
+  if (nav) {
+    var updateNavHeight = function () {
+      document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    };
+    updateNavHeight();
+    if (window.ResizeObserver) new ResizeObserver(updateNavHeight).observe(nav);
+  }
+
+  var CURRENT_DATE = "2026-12-31";
+  var ARTICLES_PATH_PREFIX = '';
+  var API_URL = 'https://api.github.com/repos/TamNakayama/daily-article-summary-pages/contents/articles';
+  var CACHE_KEY = 'dateNavList';
+  var TOPICS_PATH_PREFIX = '../topics/';
+  var CURRENT_MONTH = CURRENT_DATE.slice(0, 7);
+
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var dateInput = document.getElementById('date-input');
+  var datePicker = document.getElementById('date-picker');
+  var monthlyLink = document.getElementById('monthly-link');
+
+  var dateList = [];
+  var prevDate = null;
+  var nextDate = null;
+
+  function disableAllNav() {
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+  }
+
+  function goTo(date) {
+    location.href = ARTICLES_PATH_PREFIX + date + '.html';
+  }
+
+  // 入力値を YYYY-MM-DD に揃える。判定できなければ null（テンプレートリテラル内のため、バックスラッシュを使わない書き方にする）
+  function normalizeDateInput(value) {
+    var v = String(value).normalize('NFKC').trim();
+    if (/^[0-9]{8}$/.test(v)) {
+      return v.slice(0, 4) + '-' + v.slice(4, 6) + '-' + v.slice(6, 8);
+    }
+    if (/^[0-9]{4}[-/][0-9]{2}[-/][0-9]{2}$/.test(v)) {
+      return v.replace(/[/]/g, '-');
+    }
+    return null;
+  }
+
+  function validateAndGo(value) {
+    var date = normalizeDateInput(value);
+    if (date === CURRENT_DATE) { dateInput.value = CURRENT_DATE; return; }
+    if (date === null || dateList.indexOf(date) === -1) {
+      alert('指定した日付のページは存在しません');
+      dateInput.value = CURRENT_DATE;
+      return;
+    }
+    goTo(date);
+  }
+
+  function initNav(list) {
+    dateList = list.slice().sort();
+    var minDate = dateList[0];
+    var maxDate = dateList[dateList.length - 1];
+    prevDate = dateList.filter(function (d) { return d < CURRENT_DATE; }).pop() || null;
+    nextDate = dateList.filter(function (d) { return d > CURRENT_DATE; }).shift() || null;
+
+    prevBtn.disabled = !prevDate;
+    nextBtn.disabled = !nextDate;
+    if (datePicker && minDate && maxDate) {
+      datePicker.min = minDate;
+      datePicker.max = maxDate;
+    }
+  }
+
+  function loadDateList() {
+    var cached = sessionStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        initNav(JSON.parse(cached));
+        return;
+      } catch (e) { /* キャッシュ破損時はfetchへフォールバック */ }
+    }
+    fetch(API_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var list = data
+          .filter(function (f) { return f && f.name && f.name.endsWith('.html'); })
+          .map(function (f) { return f.name.replace('.html', ''); });
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify(list));
+        initNav(list);
+      })
+      .catch(function (err) {
+        console.error('date-nav: list fetch failed', err);
+        disableAllNav();
+      });
+  }
+
+  function setMonthlyLink(label, href) {
+    var text = label + '（新しいタブで開きます）';
+    // 前提: <a> の最初の子ノードがラベルのテキストノード（<a>月次一覧<span>…</span></a>）
+    monthlyLink.firstChild.nodeValue = label;
+    monthlyLink.href = href;
+    monthlyLink.setAttribute('aria-label', text);
+    monthlyLink.title = text;
+  }
+
+  function loadMonthly() {
+    fetch(TOPICS_PATH_PREFIX + 'index.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var months = ((data && data.months) || []).map(function (m) { return m.month; });
+        if (months.indexOf(CURRENT_MONTH) !== -1) {
+          setMonthlyLink('月次', TOPICS_PATH_PREFIX + CURRENT_MONTH + '.html');
+        }
+      })
+      .catch(function (err) {
+        console.error('monthly-link: index.json fetch failed', err);
+      });
+  }
+
+  prevBtn.addEventListener('click', function () { if (prevDate) goTo(prevDate); });
+  nextBtn.addEventListener('click', function () { if (nextDate) goTo(nextDate); });
+
+  dateInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') validateAndGo(dateInput.value.trim());
+  });
+  dateInput.addEventListener('blur', function () { validateAndGo(dateInput.value.trim()); });
+  // 数字キーパッド（Return キーなし）向け: 数字だけ8桁になったら自動で移動する。日付一覧の取得前・失敗時は何もしない
+  dateInput.addEventListener('input', function (e) {
+    if (e.isComposing) return;
+    if (dateList.length === 0) return;
+    if (/^[0-9]{8}$/.test(dateInput.value.normalize('NFKC').trim())) {
+      validateAndGo(dateInput.value.trim());
+    }
+  });
+  // フォーカス時に全選択する（数字キーパッドで打ち直しやすくする）。iOS Safari はフォーカス直後のタップでキャレットを置き直し、選択が解除されることがあるため、タイマーでかけ直す
+  dateInput.addEventListener('focus', function () {
+    dateInput.select();
+    setTimeout(function () { dateInput.setSelectionRange(0, dateInput.value.length); }, 0);
+  });
+
+  datePicker.addEventListener('change', function () {
+    if (datePicker.value) validateAndGo(datePicker.value);
+  });
+
+  disableAllNav();
+  loadDateList();
+  loadMonthly();
+})();
+</script>
+</body>
+</html>
